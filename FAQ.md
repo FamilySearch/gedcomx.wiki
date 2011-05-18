@@ -1,1 +1,3 @@
-Placeholder for the FAQ. [[Home]]
+Placeholder for the FAQ. 
+
+[Go Home](Home)
