@@ -1,0 +1,1 @@
+Placeholder for the FAQ. [GEDCOM X Home](Home)
