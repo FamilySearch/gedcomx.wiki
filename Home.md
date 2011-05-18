@@ -1,1 +1,3 @@
-Welcome to the gedcomx wiki!
+Welcome to the GEDCOM X wiki!
+
+* [[FAQ]]
