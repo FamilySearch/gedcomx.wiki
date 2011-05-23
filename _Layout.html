@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <title>GEDCOM X: {{page.title}}</title>
+
+    <link rel="stylesheet" href="./css/reset.css" media="screen" />
+    <link rel="stylesheet" href="./css/layout.css" media="screen" />
+    <!--[if gte IE 8]><link rel="stylesheet" href="./css/ie8.css" media="screen" /><![endif]-->
+    <!--[if IE 7]><link rel="stylesheet" href="./css/ie7.css" media="screen" /><![endif]-->
+    <!--[if lte IE 6]><link rel="stylesheet" href="./css/ie6.css" media="screen" /><![endif]-->
+    <!--[if lte IE 8]><script src="https://html5shiv.googlecode.com/svn/trunk/html5.js"></script><![endif]-->
+
+    <link rel="stylesheet" href="./css/oquirrh-theme.css" media="screen">
+    <!--[if IE 7]><link rel="stylesheet" href="./css/oquirrh-theme-ie7.css" media="screen"><![endif]-->
+    <!--[if IE 6]><link rel="stylesheet" href="./css/oquirrh-theme-ie6.css" media="screen"><![endif]-->
+    <link rel="stylesheet" href="./css/oquirrh-theme-print.css" media="print">
+
+</head>
+
+<body id="page1" class="">
+<div id="header" class="wrap">
+  <header id="site-nav" class="clearfix">
+    <nav id="primary-nav">
+      <ul class="clearfix">
+        <li><a href="/" title="GEDCOM X - Home">Home</a></li>
+        <li><a href="#" title="About GEDCOM X">About</a></li>
+        <li><a href="#" title="GEDCOM X Specification Documents">Specs</a></li>
+      </ul>
+    </nav>
+  </header>
+</div>
+
+<div class="wrap">
+    <article id="subject" class="clearfix">
+        <h1 class="clear">{{page.title}}</h1>
+
+
+        <div class="feature-content clearfix">
+            <div class="column fiveeighty bigmargin">
+                {{page.content}}
+            </div>
+            <div class="column threehundred last">
+                navigation bar
+            </div>
+        </div>
+    </article>
+</div>
+<footer id="page-footer">
+  <p>Last Modified: <strong>{{page.date}}</strong> by <strong>{{page.author}}</strong></p>
+  <p>
+    <a rel="license" href="http://creativecommons.org/licenses/by-sa/3.0/"><img alt="Creative Commons License" style="border-width:0" src="http://i.creativecommons.org/l/by-sa/3.0/80x15.png" /></a><br />
+    Copyright &copy; <script type="text/javascript" language="javascript">d = new Date;document.write(d.getFullYear());</script> <span xmlns:cc="http://creativecommons.org/ns#" property="cc:attributionName">Intellectual Reserve, Inc.</span><br/>
+    Licensed under a <a rel="license" href="http://creativecommons.org/licenses/by-sa/3.0/">Creative Commons Attribution-ShareAlike 3.0 Unported License</a>.
+  </p>
+</footer>
+<a target="_blank" href="https://help.familysearch.org/help/feedback" id="showfeedback" class="global-feedback" title="Feedback">Feedback</a>
+</body>
+</html>

@@ -1,0 +1,269 @@
+/*body { border-top: 5px solid red; }*/
+h1 { padding: 0.0625em 0 0.5em 0; }
+h2 { padding: 0.20833333em 0 0.54166667em 0; }
+h3 { line-height: 1.75em; padding: 0.28571429em 0 0.57142857em 0; }
+h4 { padding: 0.38888889em 0 0.61111111em 0; }
+h5 { padding: 0 0 1.125em 0; }
+h6 { padding: 0 0 1.28571429em 0; }
+button {
+	width: auto;
+	overflow: visible;
+	white-space: nowrap;
+	border: 0;
+	}
+ol {
+	padding-left: 2.4em;
+	}
+/* The <legend> tag gets some extra padding in IE6/7 for some reason. weirdness. */
+fieldset legend {
+	margin-left: -7px;
+	}
+input.form-button { padding: 0.5em; }
+.panel-full, .panel-blank {
+	width: 98.1em;
+	}
+.panel-pad, .panel {
+	width: 94.1em;
+	}
+/*.slcol-right {
+	padding: 8.5em 6em 24em 6em;
+	}*/
+.homecol-left h1 { padding: 0.20833333em 0 0.54166667em 0; }
+.homecol-left .context-nav li { margin-right: 1.4em; }
+.home .form-submit { padding:5px 12px;position:relative;top:6px; }
+#marketingbox {
+	width: 94.5em;
+	}
+#marketingbox .market-right {
+	/*width: 29.7em;*/
+	}
+.marketingbox {
+	margin: -0.5em 0 3.7em 0;
+	}
+.marketingbox .browse-by-region {
+	height: auto;
+	padding-bottom: 1.07692308em;
+	}
+
+/* Columns */
+.inner {
+	width: 94.1em;
+	}
+.cc-featured-row {
+	width: 64.1em;
+	}
+
+/* Forms */
+a.button-like {
+	line-height: 2.2em;
+	}
+#sign-in-form input.form-text {
+	float: none;
+	}
+#sign-in-form-lg input.form-text {
+	float: none;
+	}
+#sign-in-form-lg .form-button {
+	margin: 0 0 2em 8.4em;
+	}
+#group-visit-form label.form-label {
+	margin: 0.5em 2em 0 0;
+	}
+#group-visit-form input.form-text {
+	width: 20.6em;
+	}
+#group-visit-form select.form-select { width:4.8em; }
+#group-visit-form input.form-text {	width: 20.7em; }
+#group-visit-form textarea { width: 21.2em; }
+#group-visit-form input.form-number { width: 5.7em; }
+#group-visit-form input.form-date { width: 8.2em; }
+#group-visit-form input.form-time { width: 5.7em; }
+/* adding 'width: auto;' and 'overflow: visible;' fixes double padding issue in IE6/7 */
+#group-visit-form .form-button { margin: 0.25em 0 0 16.1em; overflow: visible; padding: 0.5em 1.7em; width: auto; }
+
+/*.form-forgot-password {
+	margin: 1em 0 0 7.25em;
+	}*/
+#record-search #record-search-button {
+	width: 6.8em;
+	margin-top: 1.7em;
+	}
+.filter-form .type-a .form-text { width: 13.6em; }
+/*.filter-form .type-b { width: 6.5em; }
+.filter-form .type-d .form-text { width: 10.1em; }
+.filter-form .onefifty { width: 12.5em; }*/
+.filter-form .onefifty { width: 12.5em; }
+
+.onefourone-left div.onesixty {
+	white-space: normal;
+	}
+form.news-results-filter .filter-field {
+	padding-bottom: 0.1em;
+	white-space: nowrap;
+	}
+	
+
+.new-search .exact .checkbox {
+  top: 19px;
+}
+
+.new-search .matchallexact .checkbox {
+  top: 1px;
+}
+
+	
+
+/* Main Library page */
+.librarySidebar{
+	padding-bottom:4em;
+}
+
+/* Forms - Request Consultation */
+h2#requestConsultationHeading{
+	 margin-left:17.0em;
+}
+#consultationRequestPopup #contact-mail-page span{
+	margin-left:8.70em;
+}
+#consultationRequestPopup #contact-mail-page input.form-submit{
+	margin-top:1em;
+	overflow:visible;
+}
+
+#get_started ul {
+	padding-left: 2em;
+	list-style-image: url('../images/bullet_arrow.gif');
+	}
+.lib-schedule-table td.lib-schedule-key {
+	padding-right: 2em;
+	width: 12.5em;
+	color: #ABA7A3;
+	white-space: nowrap;
+	}
+
+/* Forms - Group Visit Form */
+#group-visit-form textarea.form-text {
+	width: 23.72em;
+	}
+/* Account settings page adjustments */
+#form .sidebar{
+	padding-top:6.8em;
+	padding-left:1.12em;
+}
+#form .section-divider{
+	margin-top:2.96em;
+	margin-bottom:1.92em;
+	margin-left:16.02em;
+}
+#form div.text p,#form div.text-link p{
+	margin-left:0.2em;
+}
+#form div select{
+	margin-left:0.3em;
+}
+#form label{
+	margin-top:0.68em;
+	margin-right:2em;
+}
+#form .text label,#form .text-link label{
+	margin-top:0.56em;
+}
+#form .text-above{
+	margin-top:2.70em;
+}
+#form div.text-link{
+	margin-top:-0.12em;
+}
+#form div.text{
+	margin-top:0.18em;
+}
+#form div.select{
+	margin-top:1.12em;
+}
+#form .select label{
+	margin-top:0.32em;
+}
+#form .option-list-above{
+	margin-top:1.72em;
+}
+#form .form-item ul{
+	margin-left:0.3em;
+}
+#form .form-item ul label{
+	margin-left:0.18em;
+	position:relative;
+	top:-0.2em;
+}
+#form .form-item ul li{
+	margin-top:0.44em;
+}
+#form .form-button {
+	margin-top:0.92em;
+	margin-left:16em;
+}
+#form .form-bottom-link{
+	position:relative;
+	bottom:0.56em;
+}
+
+.results-narrow .result-type-list li a {
+	width: 11.67777777em;
+	}
+.result-type-list li a.selected .indicator, .result-type-list li a.selected:hover .indicator {
+	background: url('') top left no-repeat;
+	}
+.result-type-list li a.active .indicator {
+	background: url('../images/icon_notch_refine_active.gif') top left no-repeat;
+	}
+
+/* Buttons */
+.button-large, .button-small {
+	font-size: 100%;
+	}
+.button-large span strong {
+	height: 24px;
+	}
+.button-small span strong {
+	height: 22px;
+	}
+/* Find a Family History Center button */
+#findFHC {
+	position: relative;
+	top: .4em;
+	}
+
+.versal-lg {
+	padding: 0 0.25em 0.05em 0;
+	margin: 0;
+	line-height: 1em;
+	}
+.versal-sm {
+	position: relative;
+	top: -0.1em;
+	line-height: 1em;
+	}
+.modal-inner p {
+	line-height: 1.4em;
+	}
+/*error page*/
+.section-error #footer #footer_tree_l {
+	bottom:-4px;
+	padding-top:0;
+}
+
+/* Shadow stuff */
+/* Required IE fixes
+================================================*/
+/* Serve gif images to IE/Win pre version 7 */
+* html .i1,
+* html .i2 {background-image:url(../cbb_stuff/images/borders.gif);}
+* html .bt,
+* html .bt div,
+* html .bb,
+* html .bb div {background-image:url(../cbb_stuff/images/box.gif);}
+/* Set a height to fix up some rendering issues. */
+* html .i1,
+* html .i3 {height:1px;}
+
+/* Give the absolutely positioned box a width (including IE 7)*/
+.one {width:70%;}

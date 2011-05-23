@@ -1,0 +1,21 @@
+/*
+
+@style             Oquirrh Theme
+@site              http://familysearch.org
+@version           IE6 Only
+@css-for           IE 6 Win32
+@media             screen
+@date              2010-08-23
+@lastmodified      2010-08-23 12:23
+*/
+
+
+#primary-nav ul { display:inline; } /* Fixes Double Margin Float Bug */
+#primary-nav a { /* No height specified fixes implied width bug, resets padding for positioning */
+	height:auto;padding:auto;padding-bottom:11px;margin-bottom:3px; 
+	border-color:#f0f1e8; /* Transparent keyword not supported in IE6 */
+}
+
+.hook {margin-top:-40px;}
+#page-footer-decor { z-index:10; } /* Brings footer nav, family, and tree to the foreground */
+.decor.vii, .decor.xi { display:none; } /* Hide Alpha Transparency PNGs */
