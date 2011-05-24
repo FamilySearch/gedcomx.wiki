@@ -26,27 +26,45 @@
 
 </head>
 
-<body>
+<body class="home">
 
-  <div id="container">
+  <div class="container">
     <header>
-      <p>Gedcom<span class="x">X</span></p>
+      <div id="header" class="column first last span-20">
+        <div id="site-name" class="column first span-5 prepend-1 append-1"><a href="src/main/webapp/index.html">Gedcom<strong>X</strong></a></div>
+        <div id="primary" class="column span-13 last">
+          <ul class="navigation">
+            <li id="nav-about"><a href="about.html">About</a></li>
+            <li id="nav-documentation"><a href="documentation.html">Documentation</a></li>
+            <li id="nav-code"><a href="code.html">Code</a></li>
+            <li id="nav-community"><a href="community.html">Community</a></li>
+          </ul>
+        </div>
+        <div id="secondary" class="column span-18 append-1 prepend-1 first last">
+          <ul class="navigation">
+            <li><a href="#">a long subnav name</a></li>
+            <li><a href="#">subnav2</a></li>
+            <li><a href="#">subnav3</a></li>
+          </ul>
+        </div>
+      </div>
     </header>
-    <div id="main" role="main">
-      <div class="subtitle" style="margin-top: 0px;">
-        <a href="#">About</a>&nbsp;&nbsp;|&nbsp;&nbsp;<a href="#">Documentation</a>&nbsp;&nbsp;|&nbsp;&nbsp;<a href="#">Schemas</a>
-      </div>
+    <div id="main" class="column first last span-20">
+      <h1>{{page.title}}</h1>
 
-      <div id="content">
-        {{page.content}}
-      </div>
+      <hr/>
+
+      {{page.content}}
+      
+      <div class="clear" />
     </div>
     <footer>
-      <p>Last Modified: <strong>{{page.date}}</strong> by <strong>{{page.author}}</strong><br/><br/>
+      <div id="footer">
+        Last Modified: <strong>{{page.date}}</strong> by <strong>{{page.author}}</strong><br/><br/>
         <a rel="license" href="http://creativecommons.org/licenses/by-sa/3.0/"><img alt="Creative Commons License" style="border-width:0" src="http://i.creativecommons.org/l/by-sa/3.0/80x15.png" /></a><br />
         Copyright &copy; <script type="text/javascript" language="javascript">d = new Date;document.write(d.getFullYear());</script> <span xmlns:cc="http://creativecommons.org/ns#" property="cc:attributionName">Intellectual Reserve, Inc.</span><br/>
         Licensed under a <a rel="license" href="http://creativecommons.org/licenses/by-sa/3.0/">Creative Commons Attribution-ShareAlike 3.0 Unported License</a>.
-      </p>
+      </div>
     </footer>
   </div> <!--! end of #container -->
 
