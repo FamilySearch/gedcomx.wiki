@@ -1,0 +1,1019 @@
+/**
+ * HTML5 ✰ Boilerplate
+ *
+ * style.css contains a reset, font normalization and some base styles.
+ *
+ * Credit is left where credit is due.
+ * Much inspiration was taken from these projects:
+ * - yui.yahooapis.com/2.8.1/build/base/base.css
+ * - camendesign.com/design/
+ * - praegnanz.de/weblog/htmlcssjs-kickstart
+ */
+
+
+/**
+ * html5doctor.com Reset Stylesheet (Eric Meyer's Reset Reloaded + HTML5 baseline)
+ * v1.6.1 2010-09-17 | Authors: Eric Meyer & Richard Clark
+ * html5doctor.com/html-5-reset-stylesheet/
+ */
+
+html, body, div, span, object, iframe,
+h1, h2, h3, h4, h5, h6, p, blockquote, pre,
+abbr, address, cite, code, del, dfn, em, img, ins, kbd, q, samp,
+small, strong, sub, sup, var, b, i, dl, dt, dd, ol, ul, li,
+fieldset, form, label, legend,
+table, caption, tbody, tfoot, thead, tr, th, td,
+article, aside, canvas, details, figcaption, figure,
+footer, header, hgroup, menu, nav, section, summary,
+time, mark, audio, video {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  font-size: 100%;
+  font: inherit;
+  vertical-align: baseline;
+}
+
+article, aside, details, figcaption, figure,
+footer, header, hgroup, menu, nav, section {
+  display: block;
+}
+
+blockquote, q { quotes: none; }
+
+blockquote:before, blockquote:after,
+q:before, q:after { content: ""; content: none; }
+
+ins { background-color: #ff9; color: #000; text-decoration: none; }
+
+mark { background-color: #ff9; color: #000; font-style: italic; font-weight: bold; }
+
+del { text-decoration: line-through; }
+
+abbr[title], dfn[title] { border-bottom: 1px dotted; cursor: help; }
+
+table { border-collapse: collapse; border-spacing: 0; }
+
+hr { display: block; height: 1px; border: 0; border-top: 1px solid #ccc; margin: 1em 0; padding: 0; }
+
+input, select { vertical-align: middle; }
+
+
+/**
+ * Font normalization inspired by YUI Library's fonts.css: developer.yahoo.com/yui/
+ */
+
+body { font:13px/1.231 sans-serif; *font-size:small; } /* Hack retained to preserve specificity */
+select, input, textarea, button { font:99% sans-serif; }
+
+/* Normalize monospace sizing:
+   en.wikipedia.org/wiki/MediaWiki_talk:Common.css/Archive_11#Teletype_style_fix_for_Chrome */
+pre, code, kbd, samp { font-family: monospace, sans-serif; }
+
+
+/**
+ * Minimal base styles.
+ */
+
+/* Always force a scrollbar in non-IE */
+html { overflow-y: scroll; }
+
+/* Accessible focus treatment: people.opera.com/patrickl/experiments/keyboard/test */
+a:hover, a:active { outline: none; }
+
+ul, ol { margin-left: 2em; }
+ol { list-style-type: decimal; }
+
+/* Remove margins for navigation lists */
+nav ul, nav li { margin: 0; list-style:none; list-style-image: none; }
+
+small { font-size: 85%; }
+strong, th { font-weight: bold; }
+
+td { vertical-align: top; }
+
+/* Set sub, sup without affecting line-height: gist.github.com/413930 */
+sub, sup { font-size: 75%; line-height: 0; position: relative; }
+sup { top: -0.5em; }
+sub { bottom: -0.25em; }
+
+pre {
+  /* www.pathf.com/blogs/2008/05/formatting-quoted-code-in-blog-posts-css21-white-space-pre-wrap/ */
+  white-space: pre; white-space: pre-wrap; word-wrap: break-word;
+  padding: 15px;
+}
+
+textarea { overflow: auto; } /* www.sitepoint.com/blogs/2010/08/20/ie-remove-textarea-scrollbars/ */
+
+.ie6 legend, .ie7 legend { margin-left: -7px; } 
+
+/* Align checkboxes, radios, text inputs with their label by: Thierry Koblentz tjkdesign.com/ez-css/css/base.css  */
+input[type="radio"] { vertical-align: text-bottom; }
+input[type="checkbox"] { vertical-align: bottom; }
+.ie7 input[type="checkbox"] { vertical-align: baseline; }
+.ie6 input { vertical-align: text-bottom; }
+
+/* Hand cursor on clickable input elements */
+label, input[type="button"], input[type="submit"], input[type="image"], button { cursor: pointer; }
+
+/* Webkit browsers add a 2px margin outside the chrome of form elements */
+button, input, select, textarea { margin: 0; }
+
+/* Colors for form validity */
+input:valid, textarea:valid   {  }
+input:invalid, textarea:invalid {
+   border-radius: 1px; -moz-box-shadow: 0px 0px 5px red; -webkit-box-shadow: 0px 0px 5px red; box-shadow: 0px 0px 5px red;
+}
+.no-boxshadow input:invalid, .no-boxshadow textarea:invalid { background-color: #f0dddd; }
+
+
+/* These selection declarations have to be separate
+   No text-shadow: twitter.com/miketaylr/status/12228805301
+   Also: hot pink! */
+::-moz-selection{ background: #FF5E99; color:#fff; text-shadow: none; }
+::selection { background:#FF5E99; color:#fff; text-shadow: none; }
+
+/* j.mp/webkit-tap-highlight-color */
+a:link { -webkit-tap-highlight-color: #FF5E99; }
+
+/* Make buttons play nice in IE:
+   www.viget.com/inspire/styling-the-button-element-in-internet-explorer/ */
+button {  width: auto; overflow: visible; }
+
+/* Bicubic resizing for non-native sized IMG:
+   code.flickr.com/blog/2008/11/12/on-ui-quality-the-little-things-client-side-image-resizing/ */
+.ie7 img { -ms-interpolation-mode: bicubic; }
+
+/**
+ * You might tweak these..
+ */
+
+body, select, input, textarea {
+  /* #444 looks better than black: twitter.com/H_FJ/statuses/11800719859 */
+  color: #444;
+  /* Set your base font here, to apply evenly */
+  /* font-family: Georgia, serif;  */
+}
+
+/* Headers (h1, h2, etc) have no default font-size or margin; define those yourself */
+h1, h2, h3, h4, h5, h6 { font-weight: bold; }
+
+a, a:active, a:visited { color: #607890; }
+a:hover { color: #036; }
+
+
+/**
+ * Primary styles
+ *
+ * Author: 
+ */
+
+
+/* Styling for above the boxy part of page (Logo, subhead) */
+body {
+	text-align: 		center;
+	background-image: 	url('../img/pageback.jpg');
+	background-repeat: 	repeat-x;
+	background-color: 	#cdcdcd;
+	font-family: 		Palatino, "Palatino Linotype", Georgia, Times, "Times New Roman", serif;
+	font-size:			13px;
+}
+
+.center {
+	text-align:			center;
+}
+
+header {
+	font-family:		Arial, Helvetica, sans-serif;
+	margin: 			0px auto;
+	width: 				980px;
+	background-color: 	transparent;
+	text-align: 		left;
+    vertical-align:     bottom;
+	font-size: 			1.3em;
+	color: 				#477276;
+	height: 			78px;
+}
+header p {
+    font-family: SERIF;
+    font-weight: bold;
+    color: #3e6062;
+    font-size: 3em;
+	text-align: 		left;
+	padding-top:        20px;
+    font-variant: small-caps;
+}
+
+/* Styling for boxy part of page */
+#main {
+	margin: 			0px auto;
+	width: 				980px;
+	text-align: 		center;
+	background-color: 	#FFF;
+	-moz-box-shadow: 	0px 0px 15px #c2d3da;
+	-webkit-box-shadow: 0px 0px 15px #c2d3da;
+	box-shadow: 		0px 0px 15px #c2d3da;
+}
+/* Links by register button */
+div.subtitle {
+	text-align: 		center;
+	margin: 			6px 0px 0px;
+	color: 				#FFFFFF;
+	position: 			relative;
+	font-size: 			1.2em;
+	font-weight: 		bold;
+	font-family: 		"Lucida Grande","Arial Unicode MS", sans-serif;
+	line-height: 		35px;
+	border-bottom: 		1px solid #ada9a4;
+	border-top:			4px solid #ae5012;
+	background-color:	#3e6062;
+	text-transform:		uppercase;
+}
+
+/* Styling for Register Button */
+div.subtitle a, div.subtitle a:visited  {
+	color: 				#FFF;
+	text-decoration: 	none;
+}
+
+div.subtitle a:hover {
+	color: 				#fedfbc;
+	text-decoration: 	none;
+}
+
+/* Main Top Menu */
+#Menu {
+	width: 				980px;
+	text-align: 		center;
+	border-bottom:		1px solid #888;
+}
+#Menu a {
+	font-size: 			1.2em;
+	font-weight: 		bold;
+	width: 				325px;
+	float: 				left;
+	display: 			block;
+	text-decoration: 	none;
+	line-height: 		35px;
+	text-align: 		center;
+	border-left:		1px solid #CCC;
+	color: 				#296b78;
+	font-family: 		"Lucida Grande","Arial Unicode MS", sans-serif;
+}
+#Menu a:hover {
+	color: 				#063c40;
+	background-image:	url('../img/linkHover.jpg');
+	background-repeat: 	repeat-x;
+}
+.noline {
+	border:				none;
+}
+
+/* Banners */
+#Highlights {
+	float: 				left;
+	position: 			relative;
+	width: 				980px;
+	height: 			200px;
+}
+#Highlights div.high {
+	position: 			absolute;
+	left: 				0px;
+	top: 				0px;
+}
+#Highlights h2 {
+	margin: 			55px 0px 0px 570px;
+	font-family: 		"Lucida Grande","Arial Unicode MS", sans-serif;
+	font-weight:		normal;
+	color:				#bf6402;
+}
+#Highlights p {
+	margin-left:		570px;
+	width: 				400px;
+	font-family: 		"Lucida Grande","Arial Unicode MS", sans-serif;
+	color: 				#5A5248;
+
+}
+#controls {
+	position: 			absolute;
+	bottom: 			20px;
+	right: 				20px;
+	z-index: 			5;
+	padding: 			2px 4px;
+	-moz-border-radius: 4px;
+	border-radius: 		4px;
+}
+#controls a {
+	display: 			block;
+	width: 				15px;
+	height: 			15px;
+	background-color: 	#CCC;
+	border: 			1px solid #FFF;
+	float: 				left;
+	margin: 			3px;
+	margin: 			0px 10px;
+
+	filter:				alpha(opacity=80);
+	-moz-opacity:		0.8;
+	-khtml-opacity: 	0.8;
+	opacity: 			0.8;
+
+	-moz-border-radius: 2px;
+	border-radius: 		2px;
+}
+#controls a:hover {
+	border-color: 		#bf6402;
+}
+
+/* Content below the header and above the footer */
+#content {
+	text-align: 		left;
+	margin: 			10px 10px;
+	font-family: 		"Lucida Grande","Arial Unicode MS", sans-serif;
+	font-size: 			1 em;
+	line-height:		18px;
+	color:				#5A5248;
+	position:			relative;
+}
+#content h2{
+	font-size: 			1.2em;
+	color: 				#4C76B0;
+	margin:				16px 0px 8px;
+}
+#content h1 {
+	color: 				#546F4C;
+	font-size: 			1.8em;
+	margin-bottom: 		15px;
+}
+#content h1 a{
+	color: 				#546F4C;
+}
+#content a {
+	color: 				#4C76B0;
+	text-decoration:	none;
+}
+#content a:hover {
+	color: 				#477276;
+	text-decoration:	underline;
+}
+#Sponsors, #SponsorPage {
+	text-align: 		center;
+}
+#Sponsors a{
+	padding: 			0px 20px;
+}
+#Sponsors p {
+	margin-left: 		20px;
+	color: 				#5a5147;
+	font-size: 			1.5em;
+	margin-bottom: 		.5em;
+
+}
+#Sponsors p a.link {
+	text-decoration: 	none;
+	color: 				#5a5147;
+}
+#Sponsors p a.link:hover{
+	color: 				#7c7369;
+}
+#SponsorPage div a{
+	padding: 			0 25px;
+	margin: 			0;
+}
+#SponsorPage a{
+	padding: 			0px 15px;
+}
+#Bottom {
+	height: 			80px;
+	text-align: 		center;
+	background-image: 	url('../img/bottom.jpg');
+	background-repeat:	repeat-x;
+	background-position:bottom;
+}
+.leftSide {
+	float: 				left;
+	margin-left: 		20px;
+	color: 				#5a5147;
+	margin-top: 		50px;
+	font-family: 		"Lucida Grande", "Arial Unicode MS", sans-serif;    /* remove this line to go back to the serif font */
+	font-size:			0.9em;
+}
+.leftSide a {
+	color:				#5a5147;
+	text-decoration:	none;
+}
+.leftSide a:hover {
+	color:				#333;
+	text-decoration:	underline;
+}
+.rightSide {
+	float: 				right;
+	margin-right: 		20px;
+	margin-top: 		50px;
+	text-align: 		right;
+	color: 				#5a5147;
+	font-family: 		"Lucida Grande", "Arial Unicode MS", sans-serif;    /* remove this line to go back to the serif font */
+	font-size:			.9em;
+}
+.rightSide a {
+	color:				#5a5147;
+	text-decoration:	none;
+}
+.rightSide a:hover {
+	color:				#333;
+	text-decoration:	underline;
+}
+.footerLogo {
+	margin-top: 		25px;
+	border: none;
+	outline: none;
+	border: 0px;
+}
+.threeCol {
+	width: 				300px;
+	margin: 			10px;
+	float: 				left;
+}
+.threeColDouble {
+	width: 				620px;
+	float: 				left;
+	margin: 			10px;
+}
+.twoCol {
+	width: 				460px;
+	margin: 			10px;
+	float: 				left;
+}
+
+
+/* Styling for below the boxy part of page (Links, etc) */
+footer {
+	font-family: 		"Lucida Grande", "Arial Unicode MS", sans-serif;   /* remove this line to go back to the serif font */
+	margin: 			0px auto;
+	width: 				980px;
+	background-color: 	transparent;
+	font-size: 			.9em;
+	color: 				#477276;
+	height: 			78px;
+}
+footer a {
+	text-decoration: 	none;
+	color:				#8F8A85;
+}
+footer a:hover {
+	color:				#55524f;
+}
+
+/* Code brought over from existing site's style.css lines 612-887 */
+
+#Schedule {
+	margin-top: 		2em;
+}
+#Schedule div.session {
+	margin-bottom: 		3px;
+	clear: 				both;
+	font-size: 			12px;
+	font-family: 		Arial, Helvetica, sans-serif;
+	color: 				#5c5349;
+}
+#Schedule div.alt {
+	background-color: 	#EEE;
+}
+#Schedule div.session span.classNum {
+	width: 				50px;
+	display: 			block;
+	float: 				left;
+}
+#Schedule div.session span.time {
+	width: 				75px;
+	display: 			block;
+	float: 				left;
+}
+#Schedule div.session span.room {
+	width: 				50px;
+	display: 			block;
+	float: 				left;
+}
+#Schedule div.session span.title {
+	font-weight: 		bold;
+	width: 				430px;
+	display: 			block;
+	float: 				left;
+}
+#Schedule div.session span.level {
+	display: 			block;
+	float: 				left;
+	width: 				120px;
+}
+#Schedule div.session span.presenter {
+	display: 			block;
+	float: 				left;
+	font-style: 		italic;
+	width: 				215px;
+	margin-left: 		5px;
+}
+#content ul.schedTabs {
+	padding: 			1em 0em;
+	margin: 			0em 2em;
+	background-color: 	#ebf0f3;
+	text-align: 		center;
+}
+#content ul.schedTabs li {
+	display: 			inline;
+	font-size: 			15px;
+	font-family: 		Georgia, serif;
+	margin: 			8px 0px;
+	color: 				#a64b04;
+	background-color: 	#dbe4ea;
+	padding: 			1em 2em;
+	cursor: 			pointer;
+}
+#content ul.schedTabs li:hover {
+	background-color: 	#c9d8dd;
+	cursor: 			pointer;
+}
+.keynote-bio img {
+	float: 				left;
+	margin-right: 		15px;
+	margin-bottom: 		15px;
+	height: 			200px;
+	width: 				200px;
+}
+.keynote-bio {
+	margin-bottom: 		35px;
+}
+.keynote-name {
+	font-size: 			14px;
+	font-weight: 		bold;
+	margin-bottom: 		2px;
+}
+.keynote-title {
+	font-weight: 		bold;
+	margin-top: 		0px;
+}
+#keynote-home {
+	clear:				left;
+}
+#keynote-home .speaker {
+	margin-bottom: 		20px;
+	clear: 				left;
+	height: 			126px;
+}
+#keynote-home img {
+	margin-right: 		10px;
+	float: 				left;
+}
+#keynote-home h1 {
+	margin-left: 		10px;
+}
+#keynote-home h2 {
+	color: 				#706055;
+	font-size: 			16px;
+	margin-bottom: 		2px;
+	margin-top: 		0px;
+}
+#keynote-home h2 a {
+	color: 				#706055;
+}
+#keynote-home p {
+	margin-top: 		0px;
+}
+.red {
+	color: 				#F00;
+}
+.NoOutline {
+	border: 			none;
+	outline: 			none;
+	border: 			0px;
+}
+
+/* CSS brought over from existing site's style.css, lines 403-417 for the 'Contact Us' form in the footer */
+
+#Contact{
+	font-family: 		Georgia, serif;
+	display: 			none;
+	position: 			fixed;  /* setting position to 'fixed' makes it so the Contact Us form floats in the same place in the viewport, regardless of scroll position */
+	width: 				400px;
+	height: 			360px;
+	padding: 			20px;
+	background-image: 	url('../img/transparent_white.png');
+	-webkit-border-radius: 10px;
+	-moz-border-radius: 10px;
+	border-radius: 		10px;
+	border: 			1px solid #888;
+	right: 				160px;
+	bottom: 			100px;
+}
+
+/* CSS brought over from existing site's style.css, lines 468-512 for the 'Contact Us' form in the footer */
+#Contact div{
+	border: 			1px solid #999;
+	-webkit-border-radius: 8px;
+	-moz-border-radius: 8px;
+	border-radius: 		8px;
+	background-color: 	#FFF;
+	height: 			360px;
+}
+#Contact h2{
+	text-align: 		center;
+	color: 				#444;
+	margin-top: 		20px;
+	padding-top: 		0px;
+}
+#Contact div table {
+	margin: 			20px;
+}
+#Contact div table td {
+	vertical-align: 	top;
+	color: 				#444;
+}
+#Contact input, #Contact textarea {
+	outline: 			none;
+	border: 			1px solid #999;
+}
+#Contact span.close{
+	position: absolute;
+	right: 25px;
+	top: 23px;
+	display: block;
+}
+#Contact span.close a{
+	color: #888;
+	text-decoration: none;
+	font-weight: bold;
+}
+#Contact span.close a:hover{
+	color: #333;
+}
+#content div.wide p , #content div.wide ul{
+	margin: 15px 20px;
+	font-family: Georgia, serif;
+	font-size: 12px;
+	color: #444;
+}
+.lunch {
+	font-size: 14px;
+	font-weight: bold;
+}
+.lunch-topic {
+	font-style: italic;
+}
+.lunch-sponsor {
+	margin-bottom: 30px;
+}
+#sessions-right-col {
+}
+#sessions-right-col h2 {
+	color: #706055;
+}
+#sessions-right-col h2 a {
+	color: #706055;
+}
+#sessions-right-col h2 a:hover {
+	text-decoration: underline;
+}
+#exhibitors-wrapper {
+	padding-right: 25px;
+	padding-left: 25px;
+}
+#exhibitors-wrapper input {
+	margin-right: 8px;
+	margin-bottom: 3px;
+}
+#exhibitors-wrapper .twoColumn{
+	width: 				400px;
+	float: 				left;
+	margin-right: 30px;
+}
+/* css taken from old site, lines 669 - 714 */
+#content div.section {
+	margin: 0px auto;
+	border: 1px solid #999;
+	width: 800px;
+	background-color: #dae5e9;
+	padding: 10px;
+	font-size: 90%;
+	-webkit-border-radius: 5px;
+	-moz-border-radius: 5px;
+	border-radius: 5px;
+}
+#content div.section h2 {
+	border: 1px solid #999;
+	background-color: #ebf0f3;
+	padding: 2px 10px;
+	position: relative;
+	top: -26px;
+	margin: 0px 0px -10px 0px;
+	width: 50%;
+	-webkit-border-radius: 3px;
+	-moz-border-radius: 3px;
+	border-radius: 3px;
+}
+#content div.section div {
+	float: left;
+	width: 390px;
+	font-weight: bold;
+	color: #444;
+}
+#content div.section div.wide {
+	float: left;
+	width: 795px;
+	font-weight: bold;
+	color: #444;
+}
+#content div.section div.clear {
+	clear: both;
+	float: none;
+}
+#content div.section span {
+	color: #888;
+	font-weight: normal;
+}
+#content div.section span span {
+	color: #C00;
+}
+#content div.wide h2       {
+	font-family: Georgia, serif;
+	font-size: 20px;
+	font-weight: normal;
+	color: #5c5349;
+	margin-top: 0px;
+	padding-top: 0px;
+}
+#content div.wide ul {
+	margin-top: 15px;
+	margin-right: 20px;
+	margin-bottom: 15px;
+	margin-left: 50px;
+}
+#content div.wide p {
+	margin: 15px 20px;
+	font-family: Georgia, serif;
+	font-size: 12px;
+	color: #444;
+}
+
+#content a.boothReg {
+	font-size: 			1.2em;
+	color: 				#4C76B0;
+	text-decoration: 	none;
+	display: 			block;
+	background-color: 	transparent;
+	padding: 			5px 7px;
+	line-height: 		15px;
+	font-weight: 		bold;
+	font-family: 		Georgia, serif;
+	border:				1px solid #BF6402;
+	margin:				0px auto;
+	width:				200px;
+	text-align:			center;
+	-webkit-border-radius: 3px;
+	-moz-border-radius: 3px;
+	border-radius: 3px;
+}
+#content a.boothReg:hover {
+	background-color:	#eee;
+	cursor:				pointer;
+}
+span.error {
+	display: block;
+	color: #a31d1d;
+	font-size: 12px;
+	font-family: Arial, Helvetica, sans-serif;
+}
+p.errors {
+	padding: 15px;
+	background-color: #f9e5e5;
+	width: 785px;
+	margin: 0px auto;
+}
+input.submit {
+	-webkit-border-radius: 3px;
+	-moz-border-radius: 3px;
+	border-radius: 3px;
+	margin: 0px auto;
+	width: 200px;
+	text-align: center;
+}
+a.paper {
+	border: 1px solid #5a5147;
+	text-align:			center;
+	-webkit-border-radius: 6px;
+	-moz-border-radius: 6px;
+	border-radius: 6px;
+	padding: 2px 10px;
+	color: #FFF;
+	background-color: 	#BF6402;
+}
+a.paper:hover {
+	color: #5a5147;
+	text-decoration: none;
+}
+#content div.announcement {
+	width: 436px;
+	min-height: 110px;
+	border: 2px solid #bf6402;
+	padding: 10px;
+	margin-bottom: 1.5em;
+}
+#content  div#expoHall {
+	float: left;
+	width: 180px;
+	color: #4c76b0;
+	font-size: .9em;
+}
+#content div.fhtw {
+	color: #4c76b0;
+	font-size: .9em;
+}
+#content  div#expoHall h4, #content div.fhtw h4 {
+	font-size: 1.3em;
+	color: #4c76b0;
+}
+#content  div#expoHall h4 span, #content div.fhtw h4 span {
+	font-size: 1.3em;
+	font-weight: bold;
+}
+#main #content div.announcement p, #main #content div.fhtw p {
+	color: #55544f;
+	margin: 0px;
+}
+#content div#expoHall a.moreinfo, #main #content a.moreinfo {
+	font-family: 		"Lucida Grande", "Arial Unicode MS", sans-serif;   /* remove this line to go back to the serif font */
+	text-align: center;
+	background-color: #bf6402;
+	display: block;
+	margin-top: 8px;
+	width: 100px;
+	padding: 3px 5px;
+	color: #FFFFFF;
+	font-weight: bold;
+}
+#main #content  div#expoHall a.moreinfo:hover, #main #content a.moreinfo:hover {
+	background-color: #df7602;
+	text-decoration: none;
+}
+#main #content #videoPlayer div{
+	float: right;
+	width: 640px;
+	height: 360px;
+	background-color: #333;
+	text-align: center;
+}
+#main #content #videoPlayer div p {
+	color: #DDD;
+	padding-top: 150px;
+	text-align: center;
+}
+#main #content #videoPlayer p {
+	color: #333;
+	text-align: center;
+	float: right;
+	width: 640px;
+}
+
+#main #content table.schedule {
+	font-size: .9em;
+	padding-right: 10px;
+}
+#main #content table.schedule th{
+	background-color: #c9d8dd;
+	padding: 2px;
+}
+#main #content table.schedule td {
+	padding-bottom: 5px;
+	vertical-align: top;
+}
+dd {
+	margin-left: 30px;
+}
+dt {
+	font-weight: bold;
+	margin-top: 5px;
+}
+#main #content div.dev h2 {
+	color: #4c76b0;
+}
+#content .twoCol form span {
+	color: #c47526;
+	width: 110px;
+	display: block;
+	float: left;
+	font-weight: bold;
+}
+#content .twoCol form input, #content .twoCol form textarea {
+	width: 330px;
+	display: block;
+	float: left;
+	border: 1px solid #cfcac6;
+	margin-top: 5px;
+}
+#content .twoCol form input.submitEmail {
+	margin-left:110px;
+	width: 100px;
+	padding: 3px 10px;
+	text-align: center;
+	background-color: #c47526;
+	color: #FFF;
+	font-weight: bold;
+	border: 1px solid #FFF;
+}
+#content .twoCol form input:hover.submitEmail {
+	border: 1px solid #94581d;
+	cursor: pointer;
+}
+#content #message span {
+	background-color: #ffd2d2;
+	color: #4c7376;
+	font-weight: bold;
+	padding: 5px 10px;
+	text-align: center;
+	width: 400px;
+	display: block;
+}
+.message {
+	color: #fc7376;
+	text-align: center;
+	width: 100%;
+	margin: 0;
+}
+
+
+
+
+/**
+ * Non-semantic helper classes: please define your styles before this section.
+ */
+
+/* For image replacement */
+.ir { display: block; text-indent: -999em; overflow: hidden; background-repeat: no-repeat; text-align: left; direction: ltr; }
+
+/* Hide for both screenreaders and browsers:
+   css-discuss.incutio.com/wiki/Screenreader_Visibility */
+.hidden { display: none; visibility: hidden; }
+
+/* Hide only visually, but have it available for screenreaders: by Jon Neal.
+  www.webaim.org/techniques/css/invisiblecontent/  &  j.mp/visuallyhidden */
+.visuallyhidden { border: 0; clip: rect(0 0 0 0); height: 1px; margin: -1px; overflow: hidden; padding: 0; position: absolute; width: 1px; }
+/* Extends the .visuallyhidden class to allow the element to be focusable when navigated to via the keyboard: drupal.org/node/897638 */
+.visuallyhidden.focusable:active,
+.visuallyhidden.focusable:focus { clip: auto; height: auto; margin: 0; overflow: visible; position: static; width: auto; }
+
+/* Hide visually and from screenreaders, but maintain layout */
+.invisible { visibility: hidden; }
+
+/* The Magnificent Clearfix: Updated to prevent margin-collapsing on child elements.
+   j.mp/bestclearfix */
+.clearfix:before, .clearfix:after { content: "\0020"; display: block; height: 0; overflow: hidden; }
+.clearfix:after { clear: both; }
+/* Fix clearfix: blueprintcss.lighthouseapp.com/projects/15318/tickets/5-extra-margin-padding-bottom-of-page */
+.clearfix { zoom: 1; }
+
+
+
+/**
+ * Media queries for responsive design.
+ *
+ * These follow after primary styles so they will successfully override.
+ */
+
+@media all and (orientation:portrait) {
+  /* Style adjustments for portrait mode goes here */
+
+}
+
+@media all and (orientation:landscape) {
+  /* Style adjustments for landscape mode goes here */
+
+}
+
+/* Grade-A Mobile Browsers (Opera Mobile, Mobile Safari, Android Chrome)
+   consider this: www.cloudfour.com/css-media-query-for-mobile-is-fools-gold/ */
+@media screen and (max-device-width: 480px) {
+
+
+  /* Uncomment if you don't want iOS and WinMobile to mobile-optimize the text for you: j.mp/textsizeadjust */
+  /* html { -webkit-text-size-adjust:none; -ms-text-size-adjust:none; } */
+}
+
+
+/**
+ * Print styles.
+ *
+ * Inlined to avoid required HTTP connection: www.phpied.com/delay-loading-your-print-css/
+ */
+@media print {
+  * { background: transparent !important; color: black !important; text-shadow: none !important; filter:none !important;
+  -ms-filter: none !important; } /* Black prints faster: sanbeiji.com/archives/953 */
+  a, a:visited { color: #444 !important; text-decoration: underline; }
+  a[href]:after { content: " (" attr(href) ")"; }
+  abbr[title]:after { content: " (" attr(title) ")"; }
+  .ir a:after, a[href^="javascript:"]:after, a[href^="#"]:after { content: ""; }  /* Don't show links for images, or javascript/internal links */
+  pre, blockquote { border: 1px solid #999; page-break-inside: avoid; }
+  thead { display: table-header-group; } /* css-discuss.incutio.com/wiki/Printing_Tables */
+  tr, img { page-break-inside: avoid; }
+  @page { margin: 0.5cm; }
+  p, h2, h3 { orphans: 3; widows: 3; }
+  h2, h3{ page-break-after: avoid; }
+}
+
