@@ -10,6 +10,7 @@
 
   <properties>
     <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
+    <gollum.site.sh>${basedir}/gollum-site.sh</gollum.site.sh>
   </properties>
 
   <build>
@@ -30,7 +31,7 @@
           <executable>sh</executable>
           <arguments>
             <argument>-xe</argument>
-            <argument>${basedir}/gollum-site.sh</argument>
+            <argument>${gollum.site.sh}</argument>
             <!--the directory in which to install gems-->
             <argument>${project.build.directory}/gems</argument>
             <!--the directory in which to build the site-->
@@ -78,6 +79,23 @@
           </execution>
         </executions>
       </plugin>
+      <plugin>
+        <groupId>org.mortbay.jetty</groupId>
+        <artifactId>maven-jetty-plugin</artifactId>
+        <version>6.1.26</version>
+        <configuration>
+          <contextPath>/gedcomx</contextPath>
+        </configuration>
+      </plugin>
     </plugins>
   </build>
+
+  <profiles>
+    <profile>
+      <id>local</id>
+      <properties>
+        <gollum.site.sh>${basedir}/gollum-site-local.sh</gollum.site.sh>
+      </properties>
+    </profile>
+  </profiles>
 </project>
