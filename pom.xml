@@ -33,8 +33,6 @@
       <groupId>javax.servlet</groupId>
       <artifactId>jstl</artifactId>
       <version>1.2</version>
-
-      <scope>provided</scope>
     </dependency>
   </dependencies>
 
@@ -143,16 +141,45 @@
 
   <profiles>
     <profile>
+      <!--enable this profile if you just want to run the locally-installed version of gollum-site-->
       <id>local</id>
       <properties>
         <gollum.site.sh>${basedir}/gollum-site-local.sh</gollum.site.sh>
       </properties>
     </profile>
     <profile>
+      <!--profile for enabling deploy to cloudbees PaaS-->
       <id>cloudbees</id>
       <properties>
         <env.label>cloudbees</env.label>
       </properties>
+      <build>
+        <plugins>
+          <plugin>
+            <groupId>com.cloudbees</groupId>
+            <artifactId>bees-maven-plugin</artifactId>
+            <version>1.0-SNAPSHOT</version>
+            <configuration>
+              <!--the bees.gedcom.* properties should be configured in your settings.xml file-->
+              <appid>${bees.gedcom.appid}</appid>
+              <apikey>${bees.gedcom.apikey}</apikey>
+              <secret>${bees.gedcom.secret}</secret>
+            </configuration>
+          </plugin>
+        </plugins>
+      </build>
+      <pluginRepositories>
+        <pluginRepository>
+          <id>bees-plugins-snapshots</id>
+          <url>http://repository-cloudbees.forge.cloudbees.com/public-snapshot/</url>
+          <releases>
+            <enabled>false</enabled>
+          </releases>
+          <snapshots>
+            <enabled>true</enabled>
+          </snapshots>
+        </pluginRepository>
+      </pluginRepositories>
     </profile>
   </profiles>
 </project>
