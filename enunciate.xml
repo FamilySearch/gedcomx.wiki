@@ -1,0 +1,36 @@
+<?xml version="1.0"?>
+<enunciate xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://enunciate.codehaus.org/schemas/enunciate-1.22.xsd"
+    label="gedcomx-all-profiles">
+
+  <api-import pattern="org.gedcomx.**"/>
+
+  <namespaces>
+    <namespace id="gxt" uri="http://gedcomx.org/types"/>
+    <namespace id="gxid" uri="http://gedcomx.org/id/v1"/>
+    <namespace id="gxa" uri="http://gedcomx.org/attribution/v1"/>
+    <namespace id="gxs" uri="http://gedcomx.org/source/v1"/>
+    <namespace id="gxr" uri="http://gedcomx.org/record/v1"/>
+    <namespace id="gxc" uri="http://gedcomx.org/conclusion/v1"/>
+    <namespace id="gxw" uri="http://gedcomx.org/www/v1"/>
+    <namespace id="gxsw" uri="http://gedcomx.org/source/www/v1"/>
+    <namespace id="gxrw" uri="http://gedcomx.org/record/www/v1"/>
+    <namespace id="gxcw" uri="http://gedcomx.org/conclusion/www/v1"/>
+    <namespace id="rdf" uri="http://www.w3.org/1999/02/22-rdf-syntax-ns#"/>
+    <namespace id="dcterms" uri="http://purl.org/dc/terms/"/>
+    <namespace id="dctypes" uri="http://purl.org/dc/dcmitype/"/>
+    <namespace id="xlink" uri="http://www.w3.org/1999/xlink"/>
+    <namespace id="xsi" uri="http://www.w3.org/2001/XMLSchema-instance"/>
+  </namespaces>
+
+  <modules>
+    <!--disable the standard docs module, we're using the gedcomx-support module to generate docs.-->
+    <docs disabled="true"/>
+
+    <c forceEnable="true"/>
+    <obj-c forceEnable="true"/>
+    <java-client generateJsonJar="true"/>
+    <csharp disableCompile="true"/>
+    <ruby forceEnable="true"/>
+  </modules>
+
+</enunciate>

@@ -67,42 +67,7 @@ By breaking the standard into separate profiles, GEDCOM X is aligned with the pr
 [[separation of concerns|http://en.wikipedia.org/wiki/Separation_of_concerns]] that is critical to the
 sustainability of a complex system.
 
-Here are some of the standard GEDCOM X profiles:
-
-### Source Profile ###
-
-The source profile specifies the model for defining genealogical sources and how to reference them.
-
-### Record Profile ###
-
-The record profile specifies the model for indexed record data.
-
-### Conclusion Profile ###
-
-The conclusion profile specifies the model for conclusion data.
-
-### ID Profile ###
-
-The id profile defines how to apply long-term, persistent identifiers to genealogical data.
-
-### Metadata Profile ###
-
-The metadata profile defines how to model "data about genealogical data". This includes concepts such as when the
-data was created, who published the data, and how to cite the data. The metadata profile also defines the
-standard way to apply semantic markup of genealogical data to Web pages.
-
-### Attribution Profile ###
-
-The attribution profile defines how to account for who contributed the data and why (i.e. the proof statement).
-
-### Search Profile ###
-
-The search profile defines how data is formatted into the form of search results.
-
-### WWW Profile(s) ###
-
-The WWW profiles define how to expose genealogical data on the World Wide Web. Certain profiles have their own
-associated WWW profile, e.g. the _record WWW profile_ and the _conclusion WWW profile_.
+To read about the different GEDCOM X profiles, [see the profile documentation](profiles/index.html).
 
 Here for the Long Term
 ----------------------
