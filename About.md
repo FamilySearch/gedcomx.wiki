@@ -67,7 +67,7 @@ By breaking the standard into separate profiles, GEDCOM X is aligned with the pr
 [[separation of concerns|http://en.wikipedia.org/wiki/Separation_of_concerns]] that is critical to the
 sustainability of a complex system.
 
-To read about the different GEDCOM X profiles, [see the profile documentation](profiles/index.html).
+To read about the different GEDCOM X profiles, [[see the profile documentation|Profiles]].
 
 Here for the Long Term
 ----------------------

@@ -11,7 +11,7 @@ Also note that the generated libraries each span the entire GEDCOM X profile sui
 needs to be done to limit the scope of the libraries down onto a per-profile basis.
 
 <div class="get-started column span-20 first last">
-  <a href="profiles/code.html">Get started...</a>
+  <a href="namespaces/code.html">Get started...</a>
 </div>
 
 Managed Libraries

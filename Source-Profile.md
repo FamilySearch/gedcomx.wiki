@@ -1,0 +1,13 @@
+The source profile models genealogical sources.
+
+Namespaces
+----------
+
+The source profile depends on the [source namespace](namespaces/gxs.html), where the source
+data model is defined.
+
+The source data model depends on the [id namespace](namespaces/gxid.html) and the [types namespace](namespaces/gxt.html)
+to define the ids and types of source data.
+
+The source data model also depends on the [attribution namespace](namespaces/gxa.html) to specify attribution
+for the source data.
