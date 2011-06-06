@@ -4,7 +4,8 @@ Quick Links
 -----------
 
 * [[About]]
-* [Profiles](profiles/index.html)
+* [Profiles]
+* [Namespace](namespaces/index.html)
 * [[Code]]
 * [[FAQ]]
 * [[Community]]

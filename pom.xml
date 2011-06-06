@@ -37,6 +37,12 @@
 
     <dependency>
       <groupId>org.gedcomx</groupId>
+      <artifactId>gedcomx-rt-support</artifactId>
+      <version>0.1.0.BUILD-SNAPSHOT</version>
+    </dependency>
+
+    <dependency>
+      <groupId>org.gedcomx</groupId>
       <artifactId>gedcomx-source-www</artifactId>
       <version>0.1.0.BUILD-SNAPSHOT</version>
       <scope>compile</scope>
@@ -155,7 +161,7 @@
           </dependency>
         </dependencies>
         <configuration>
-          <docsDir>${project.build.directory}/${project.build.finalName}/profiles</docsDir>
+          <docsDir>${project.build.directory}/${project.build.finalName}/namespaces</docsDir>
         </configuration>
       </plugin>
       <plugin>
