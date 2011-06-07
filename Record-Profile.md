@@ -14,3 +14,9 @@ for the record data.
 
 The record data model also depends on the [source namespace](namespaces/gxs.html) to define the sources of the
 record data.
+
+Open Issues
+-----------
+
+The open issues for the record profile are managed on the [GitHub issue tracker](https://github.com/FamilySearch/gedcomx/issues?labels=record+profile&state=open)
+
