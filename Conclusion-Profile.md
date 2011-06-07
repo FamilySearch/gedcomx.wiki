@@ -14,3 +14,8 @@ for the conclusion data.
 
 The conclusion data model also depends on the [source namespace](namespaces/gxs.html) to define the sources of the
 conclusion data.
+
+Open Issues
+-----------
+
+Open issues for the conclusion profile are managed on the [GitHub issue tracker](https://github.com/FamilySearch/gedcomx/issues?labels=conclusion+profile&state=open)
