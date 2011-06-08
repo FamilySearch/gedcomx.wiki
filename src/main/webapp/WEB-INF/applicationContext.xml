@@ -60,6 +60,7 @@
         <beans:value>spackest</beans:value>
         <beans:value>tom-cr8on</beans:value>
         <beans:value>mlynsky</beans:value>
+        <beans:value>clarkegj</beans:value>
       </beans:list>
     </beans:property>
   </beans:bean>
