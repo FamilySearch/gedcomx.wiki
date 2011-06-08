@@ -38,27 +38,27 @@
     <dependency>
       <groupId>org.gedcomx</groupId>
       <artifactId>gedcomx-rt-support</artifactId>
-      <version>0.1.0.BUILD-SNAPSHOT</version>
+      <version>0.1.0.RELEASE</version>
     </dependency>
 
     <dependency>
       <groupId>org.gedcomx</groupId>
       <artifactId>gedcomx-source-www</artifactId>
-      <version>0.1.0.BUILD-SNAPSHOT</version>
+      <version>0.1.0.RELEASE</version>
       <scope>compile</scope>
     </dependency>
 
     <dependency>
       <groupId>org.gedcomx</groupId>
       <artifactId>gedcomx-record-www</artifactId>
-      <version>0.1.0.BUILD-SNAPSHOT</version>
+      <version>0.1.0.RELEASE</version>
       <scope>compile</scope>
     </dependency>
 
     <dependency>
       <groupId>org.gedcomx</groupId>
       <artifactId>gedcomx-conclusion-www</artifactId>
-      <version>0.1.0.BUILD-SNAPSHOT</version>
+      <version>0.1.0.RELEASE</version>
       <scope>compile</scope>
     </dependency>
   </dependencies>
@@ -185,6 +185,19 @@
       <id>spring-release</id>
       <name>Spring Framework Release Repository</name>
       <url>http://maven.springframework.org/release</url>
+    </repository>
+    <repository>
+      <id>gedcom-release</id>
+      <name>GEDCOM Release Repository</name>
+      <url>https://repository-gedcom.forge.cloudbees.com/release</url>
+    </repository>
+    <repository>
+      <id>gedcom-snapshot</id>
+      <name>GEDCOM Snapshot Repository</name>
+      <url>https://repository-gedcom.forge.cloudbees.com/snapshot/</url>
+      <snapshots>
+        <enabled>true</enabled>
+      </snapshots>
     </repository>
   </repositories>
 
