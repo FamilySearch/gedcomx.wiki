@@ -4,7 +4,7 @@ A Long Time Coming
 A lot of things have evolved with genealogical technology since the original GEDCOM format
 was specified. Genealogical applications aren't just about making conclusions anymore. Indeed,
 a much more sound research philosophy focuses more on records and evidence than it does
-on making conclusions. Furthermore, with the advent of powerful search engines, sofware as a
+on making conclusions. Furthermore, with the advent of powerful search engines, software as a
 service offerings, and social networking applications, the legacy GEDCOM model just isn't
 going to cut it anymore.
 
@@ -73,7 +73,7 @@ Here for the Long Term
 ----------------------
 
 GEDCOM X is designed for the long-term. Through [[solid design principles|http://en.wikipedia.org/wiki/Solid_%28object-oriented_design%29]]
-and active [[community support|Community]], GEDCOM X is the standard mechanism to estalish a rich and collaborative
+and active [[community support|Community]], GEDCOM X is the standard mechanism to establish a rich and collaborative
 environment for the noble work of genealogical research.
 
 Welcome!
