@@ -3,6 +3,10 @@ allows providers and consumers to focus on their specific needs without having t
 in conformance to the [[interface-segregation|http://en.wikipedia.org/wiki/Interface_segregation_principle]] design principle,
 contributing to the standard being robust and decoupled, thus easier to refactor, change, consume, and implement.
 
+To define each profile, the GEDCOM X domain model is separated into different [namespaces](namespaces/index.html). Each namespace
+defines a set of data types, which may reference data types defined in other namespaces, creating a dependency from one
+namespace to another. Each profile depends on a set of namespaces, and namespaces may also be reusable across profiles.
+
 *   [[Record Profile]]
 
     The record profile models genealogical data as is transcribed from a record.

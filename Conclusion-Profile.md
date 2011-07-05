@@ -6,8 +6,8 @@ Namespaces
 The conclusion profile depends on the [conclusion namespace](namespaces/gxc.html), where the conclusion
 data model is defined.
 
-The conclusion data model depends on the [id namespace](namespaces/gxid.html) and the [types namespace](namespaces/gxt.html)
-to define the ids and types of conclusion data.
+The conclusion data model depends on the [common namespace](namespaces/gx.html) and the [types namespace](namespaces/gxt.html)
+to define the extension points, alternate ids, and types of conclusion data.
 
 The conclusion data model also depends on the [attribution namespace](namespaces/gxa.html) to specify attribution
 for the conclusion data.
