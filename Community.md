@@ -1,7 +1,7 @@
 Quick Links
 -----------
 
-* [[Home|http://gedcomx.org]]
+* [[Home|http://gedcomx.org/Home]]
 * [[Official Repository|https://github.com/FamilySearch/gedcomx]]
 * [[Wiki|https://github.com/FamilySearch/gedcomx/wiki]]
 * [[Issue Tracker|https://github.com/FamilySearch/gedcomx/issues]]

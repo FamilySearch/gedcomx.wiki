@@ -37,12 +37,6 @@
 
     <dependency>
       <groupId>org.gedcomx</groupId>
-      <artifactId>gedcomx-rt-support</artifactId>
-      <version>0.2.0.BUILD-SNAPSHOT</version>
-    </dependency>
-
-    <dependency>
-      <groupId>org.gedcomx</groupId>
       <artifactId>gedcomx-source-www</artifactId>
       <version>0.2.0.BUILD-SNAPSHOT</version>
       <scope>compile</scope>
@@ -58,6 +52,13 @@
     <dependency>
       <groupId>org.gedcomx</groupId>
       <artifactId>gedcomx-conclusion-www</artifactId>
+      <version>0.2.0.BUILD-SNAPSHOT</version>
+      <scope>compile</scope>
+    </dependency>
+
+    <dependency>
+      <groupId>org.gedcomx</groupId>
+      <artifactId>gedcomx-metadata</artifactId>
       <version>0.2.0.BUILD-SNAPSHOT</version>
       <scope>compile</scope>
     </dependency>
@@ -146,7 +147,7 @@
       <plugin>
         <groupId>org.codehaus.enunciate</groupId>
         <artifactId>maven-enunciate-plugin</artifactId>
-        <version>1.23-RC1</version>
+        <version>1.23</version>
         <executions>
           <execution>
             <goals>

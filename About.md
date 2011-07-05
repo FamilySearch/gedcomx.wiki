@@ -5,7 +5,7 @@ A lot of things have evolved with genealogical technology since the original GED
 was specified. Genealogical applications aren't just about making conclusions anymore. Indeed,
 a much more sound research philosophy focuses more on records and evidence than it does
 on making conclusions. Furthermore, with the advent of powerful search engines, software as a
-service offerings, and social networking applications, the legacy GEDCOM model just isn't
+service (SaaS) offerings, and social networking applications, the legacy GEDCOM model just isn't
 going to cut it anymore.
 
 Up through 2010, FamilySearch (who owns the GEDCOM trademark and governs the standard) had been

@@ -9,7 +9,7 @@ Access to these definitions is through GitHub at
 These Java libraries are built and published by [[CloudBees|http://cloudbees.com/]] using
 [[Maven|http://maven.apache.org/]]. The official Maven repositories are also hosted by
 [[CloudBees|http://cloudbees.com/]] ([[release|https://repository-gedcom.forge.cloudbees.com/release/]],
-[[snapshot|https://repository-gedcom.forge.cloudbees.com/snapshot/]]). This
+[[snapshot|https://repository-gedcom.forge.cloudbees.com/snapshot/]]). The
 [[JavaDocs|http://en.wikipedia.org/wiki/Javadoc]] for the Java API are published to
 [[the static site|http://x.gedcom.cloudbees.net/java/apidocs]].
 
@@ -22,8 +22,8 @@ limited to defining the base GEDCOM X data structures (classes, structs, etc.) a
 a way to serialize and deserialize the structures to/from XML or JSON.
 
 Note that since these libraries are generated from source code, they are in a somewhat raw form.
-Also note that the generated libraries each span the entire GEDCOM X profile suite--work still
-needs to be done to limit the scope of the libraries down onto a per-profile basis.
+Also note that the generated libraries each span the entire [[GEDCOM X profile suite|Profiles]]--work still
+needs to be done to limit the scope of the libraries to a per-profile basis.
 
 <div class="get-started column span-20 first last">
   <a href="namespaces/code.html">Get started...</a>
