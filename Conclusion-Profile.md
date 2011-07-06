@@ -1,5 +1,10 @@
 The conclusion profile models genealogical conclusion data.
 
+Developers Guide
+----------------
+
+To get started with development using the conclusion model, see the [[developers guide|Conclusion Developers Guide]].
+
 Namespaces
 ----------
 
