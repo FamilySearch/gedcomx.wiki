@@ -24,7 +24,7 @@ GEDCOM X is the industry standard for facilitating each of these activities.
 The Conceptual Model
 --------------------
 
-<img src="gedcomx_conceptual_model.png" width="800" alt="GEDCOM X Conceptual Model"/>
+![GEDCOM X Conceptual Model](gedcomx_conceptual_model.png)
 
 Consider the depiction above, illustrating how GEDCOM X can be used to facilitate genealogy work.
 
