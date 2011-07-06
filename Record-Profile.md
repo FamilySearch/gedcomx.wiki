@@ -1,5 +1,10 @@
 The record profile models genealogical data as is transcribed from a record.
 
+Developers Guide
+----------------
+
+To get started with development using the record model, see the [[developers guide|Record Developers Guide]].
+
 Namespaces
 ----------
 
@@ -14,14 +19,6 @@ for the record data.
 
 The record data model also depends on the [source namespace](namespaces/gxs.html) to define the sources of the
 record data.
-
-Data Model
-----------
-
-The following is a [[UML|http://en.wikipedia.org/wiki/Unified_Modeling_Language]] diagram of the record model.
-To see it closer, click on the image.
-
-<a href="record-uml.png"><img src="record-uml.png" width="800" alt="Record UML"/></a>
 
 Open Issues
 -----------
