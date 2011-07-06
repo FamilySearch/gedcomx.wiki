@@ -1,5 +1,10 @@
 The source profile models genealogical sources.
 
+Developers Guide
+----------------
+
+To get started with development using the source model, see the [[developers guide|Source Developers Guide]].
+
 Namespaces
 ----------
 
