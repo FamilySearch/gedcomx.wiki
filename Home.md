@@ -81,7 +81,7 @@ To read about the different GEDCOM X profiles, [[see the profile documentation|P
 Getting Started
 ---------------
 
-To learn how to produce and consume GEDCOM X from your application, take a look at [[Code]].
+To learn how to produce and consume GEDCOM X from your application, take a look at the [[Developers Guide]].
 
 To read the documentation on the GEDCOM X domain and its different profiles and namespaces, try starting at [[Profiles]].
 
