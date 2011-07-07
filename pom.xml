@@ -38,28 +38,28 @@
     <dependency>
       <groupId>org.gedcomx</groupId>
       <artifactId>gedcomx-source-www</artifactId>
-      <version>0.2.0.BUILD-SNAPSHOT</version>
+      <version>0.2.0.RELEASE</version>
       <scope>compile</scope>
     </dependency>
 
     <dependency>
       <groupId>org.gedcomx</groupId>
       <artifactId>gedcomx-record-www</artifactId>
-      <version>0.2.0.BUILD-SNAPSHOT</version>
+      <version>0.2.0.RELEASE</version>
       <scope>compile</scope>
     </dependency>
 
     <dependency>
       <groupId>org.gedcomx</groupId>
       <artifactId>gedcomx-conclusion-www</artifactId>
-      <version>0.2.0.BUILD-SNAPSHOT</version>
+      <version>0.2.0.RELEASE</version>
       <scope>compile</scope>
     </dependency>
 
     <dependency>
       <groupId>org.gedcomx</groupId>
       <artifactId>gedcomx-metadata</artifactId>
-      <version>0.2.0.BUILD-SNAPSHOT</version>
+      <version>0.2.0.RELEASE</version>
       <scope>compile</scope>
     </dependency>
   </dependencies>
@@ -203,6 +203,13 @@ Licensed under a <a rel="license" href="http://creativecommons.org/licenses/by-s
           <contextPath>/gedcomx</contextPath>
         </configuration>
       </plugin>
+      <plugin>
+        <!--skip deploy (this artifact isn't deployed in the normal way.)-->
+        <artifactId>maven-deploy-plugin</artifactId>
+        <configuration>
+          <skip>true</skip>
+        </configuration>
+      </plugin>
     </plugins>
   </build>
 
@@ -251,7 +258,7 @@ Licensed under a <a rel="license" href="http://creativecommons.org/licenses/by-s
             <executions>
               <execution>
                 <id>deploy-fs-internal</id>
-                <phase>package</phase>
+                <phase>deploy</phase>
                 <goals>
                   <goal>exec</goal>
                 </goals>
