@@ -505,6 +505,7 @@ body.advisories #nav-advisories,body.community #nav-community,body.blog #nav-blo
 	background-color: #67acff;
 }
 #main pre {
+    max-height: 600px;
 	overflow: auto;
 }
 
