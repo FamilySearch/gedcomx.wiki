@@ -77,5 +77,6 @@
 
   <oauth:resource id="github" type="authorization_code" clientId="${github.clientId}" clientSecret="${github.clientSecret}"
                   bearerTokenMethod="query" accessTokenUri="https://github.com/login/oauth/access_token"
-                  userAuthorizationUri="https://github.com/login/oauth/authorize" bearerTokenName="access_token" clientAuthenticationScheme="form"/>
+                  userAuthorizationUri="https://github.com/login/oauth/authorize" bearerTokenName="access_token" clientAuthenticationScheme="form"
+                  preEstablishedRedirectUri="${github.redirectUri}"/>
 </beans:beans>
