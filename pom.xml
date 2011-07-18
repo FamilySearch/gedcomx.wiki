@@ -280,7 +280,7 @@ Licensed under a <a rel="license" href="http://creativecommons.org/licenses/by-s
       <!--profile for enabling deploy to cloudbees PaaS-->
       <id>cloudbees</id>
       <properties>
-        <env.label>cloudbees</env.label>
+        <env.label>prod</env.label>
       </properties>
       <build>
         <plugins>
