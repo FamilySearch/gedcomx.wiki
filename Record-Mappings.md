@@ -19,7 +19,7 @@ Event Place|EVENT_PLACE| `record.event[]{primary=true}.place.original` |
 Residence|PR_RESIDENCE| `record.event[]{`EventType.residence`}.place.original` | 
 Gender|PR_SEX_CODE| `record.persona[]{principal=true}.gender.original` | 
 Age|PR_AGE_IN_YEARS| `record.persona[]{principal=true}.gender.original` | 
-Race|PR_RACE_OR_COLOR| `record.persona[]{principal=true}.characteristic[]{CharacteristicType.race}.original`| 
+Race|PR_RACE_OR_COLOR| `record.persona[]{principal=true}.characteristic[]{CharacteristicType.race}.original` | 
 Birth Date|PR_BIRTH_DATE| `record.event[]{EventType.birth}.date.original` (Principal role in event is handled in template e.g. `record.persona[]{principal=true}.eventRole[].event{principal=true}` If `record.type=RecordType.birth` then `event.isPrimary=true`.  This pattern follows for other events as well) | 
 Birthplace|PR_BIRTH_PLACE| `record.event[]{EventType.birth}.place.original` | 
 Christening Date|PR_CHR_DATE| `record.event[]{EventType.christening}.date.original`| 
