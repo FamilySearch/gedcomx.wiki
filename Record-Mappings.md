@@ -93,7 +93,7 @@ Spouse's Titles & Terms|SPOUSE_NAME_TITLES| |
 Spouse's Residence|SPOUSE_RESIDENCE| | 
 Other Name(s)|OTHER_NAMES| | 
 Informant's Name|INFORMANT_NAME| This is a new person on the record i.e. `record.persona[].name[].original` and the person has a role description of "informant" i.e `record.persona[].eventRole[].description="Informant"` |
-Informant's Locality|INFORMANT_LOCALITY| Give the informant a residence event and make this the place i.e. `record.event[]{EventType.residence}.place.original` | 
+Informant's Locality|INFORMANT_LOCALITY| Not sure what this is.  Is it where the informant lives?  If so, give the informant a residence event and make this the place i.e. `record.event[]{EventType.residence}.place.original` | 
 Reference Number|REF_ID| | 
 Volume|VOLUME_TITLE| | 
 Page|PAGE| | 
