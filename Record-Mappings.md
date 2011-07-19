@@ -80,7 +80,7 @@ Burial Place|PR_BURIAL_PLACE| |
 Cemetery|CEMETERY_NAME| `record.event[]{EventType.burial}.place.part[]{PlacePartType.cemetery}.original` | 
 Funeral Home|FUNERAL_HOME| should this be its own characteristic ala `record.persona[].characteristic[]{CharacteristicType.funeral_home}` or should it be part of the burial place ala `record.event[]{EventType.burial}.place.part[]{PlacePartType.mortuary}.original`? | 
 Funeral Home Place|FUNERAL_HOME_PLACE| If FUNERAL_HOME was its own characteristic, then this could be the place i.e. `record.persona[].characteristic[]{CharacteristicType.funeral_home}.place.original` | 
-Obituary|PR_OBITUARY_NOTICE| What goes in this field--is it the full text of the obituary, or is it the citation to which newspaper it was published in and on what date? Either way, it is probably just a field on the record i.e. `record.field[]{type="PR_OBITUARY_NOTICE"}.original` | 
+Obituary|PR_OBITUARY_NOTICE| What goes in this field?--is it the full text of the obituary, or is it the citation to which newspaper it was published in and on what date? Either way, it is probably just a field on the record i.e. `record.field[]{type="PR_OBITUARY_NOTICE"}.original` | 
 Father's Name|PR_FTHR_NAME| | 
 Father's Titles & Terms|PR_FTHR_NAME_TITLES| | 
 Father's Birthplace|PR_FTHR_BIRTH_PLACE| | 
