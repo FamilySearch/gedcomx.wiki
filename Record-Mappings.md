@@ -10,13 +10,13 @@ Birth, Baptism, or Christening Records
 
 Field | Field Id | Mapping | Notes
 ------|----------|---------|------
-Name | PR_NAME | `record.persona[].name[].original` |
-Also Known As|PR_NAME_AKA| `record.persona[].name[].original` (`NameType.also_known_as`)| 
-Titles & Terms|PR_NAME_TITLES|I'm confused by this--In Oreo, we had "prefix" titles and "suffix" titles.  `record.persona.name[].parts[].original` (`NamePartType.prefix` or `NamePartType.suffix` | 
+Name | PR_NAME | `record.persona[]{principal=true}.name[]{NameType.name}.original` |
+Also Known As|PR_NAME_AKA| `record.persona[]{principal=true}.name[]{NameType.also_known_as}.original` | 
+Titles & Terms|PR_NAME_TITLES|I'm confused by this--In Oreo, we had "prefix" titles and "suffix" titles.  `record.persona[]{principal=true}.name[].parts[]{`NamePartType.prefix` or `NamePartType.suffix`}.original` | 
 Event|EVENT_TYPE|`record.event[].type | 
 Event Date|EVENT_DATE| `record.event[].date.original` | 
 Event Place|EVENT_PLACE| `record.event[].place.original` | 
-Residence|PR_RESIDENCE| `record.event[].place.original` (`EventType.residence`) | 
+Residence|PR_RESIDENCE| `record.event[]{`EventType.residence`}.place.original` | 
 Gender|PR_SEX_CODE| | 
 Age|PR_AGE_IN_YEARS| | 
 Race|PR_RACE_OR_COLOR| | 
