@@ -39,12 +39,12 @@ Paternal Grandmother's Name|PR_PGNDM_NAME| (follow pattern in PR_NAME)  |
 Maternal Grandfather's Name|PR_MGNDF_NAME| (follow pattern in PR_NAME)  | 
 Maternal Grandmother's Name|PR_MGNDM_NAME| (follow pattern in PR_NAME)  | 
 Other Name(s)|OTHER_NAMES| `record.persona[]{principal=true}.name[]{NameType.other}.original` | 
-Reference Number|REF_ID| `record.field[].original` | 
+Reference Number|REF_ID| `record.field[]{fieldId="REF_ID"}.original` | 
 Volume|VOLUME_TITLE| `record.field[]{fieldId="VOLUME_TITLE"}.original`| 
 Page|PAGE| `record.field[]{fieldId="PAGE"}.original` | 
 Sheet Letter|SHEET_LTR| `record.field[]{fieldId="SHEET_LTR"}.original` | 
-Line Number|LINE_NBR| `record.field[]{{fieldId="LINE_NBR"}}.original` | 
-Film Number|FILM_NUMBER| `record.field[]{{fieldId="FILM_NUMBER"}}.original` | 
+Line Number|LINE_NBR| `record.field[]{{fieldId="LINE_NBR"}.original` | 
+Film Number|FILM_NUMBER| `record.field[]{{fieldId="FILM_NUMBER"}.original` | 
 Digital Folder Number|DIGITAL_GS_NUMBER| `record.field[]{fieldId="DIGITAL_GS_NUMBER"}.original` | 
 Image Number|IMAGE_NBR| `record.field[]{fieldId="IMAGE_NBR"}.original`| 
 
