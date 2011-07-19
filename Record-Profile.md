@@ -5,6 +5,8 @@ Developers Guide
 
 To get started with development using the record model, see the [[developers guide|Record Developers Guide]].
 
+To see some examples of how to create structured record data for common records, see [[Record Mappings]].
+
 Namespaces
 ----------
 
