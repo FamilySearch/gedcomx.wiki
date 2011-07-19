@@ -66,21 +66,21 @@ Age|PR_AGE_IN_YEARS| |
 Marital Status|PR_MARITAL_STATUS| `record.persona[]{principal=true}.characteristic[]{CharacteristicType.marital_status}.original` | 
 Previous Spouse|PR_PREV_WF_NAME| (Follow pattern in PR_NAME, set up relationship in template) | 
 Nationality|PR_NATIONALITY| `record.persona[]{principal=true}.characteristic[]{CharacteristicType.national_origin}.original` | 
-Ethnicity|PR_ETHNICITY| Do we need to add ethnicity to our list of characteristics? | 
+Ethnicity|PR_ETHNICITY| Do we need to add ethnicity to our list of characteristic types? | 
 Race|PR_RACE_OR_COLOR| | 
 Occupation|PR_OCCUPATION| | 
 Birth Date|PR_BIRTH_DATE| | 
 Birthplace|PR_BIRTH_PLACE| | 
 Death Date|PR_DEATH_DATE| | 
 Death Place|PR_DEATH_PLACE| | 
-Death Age|PR_DEATH_AGE_IN_YEARS| | 
-Estimated Birth Year|PR_ESTIMATED_BIRTH_YEAR| | 
+Death Age|PR_DEATH_AGE_IN_YEARS| same as PR_AGE_IN_YEARS | 
+Estimated Birth Year|PR_ESTIMATED_BIRTH_YEAR| `record.event[]{EventType.birth}.date.part[]{DatePartType.year}.normalized` (or `interpreted`, if done by a user) | 
 Burial Date|PR_BURIAL_DATE| | 
 Burial Place|PR_BURIAL_PLACE| | 
-Cemetery|CEMETERY_NAME| | 
-Funeral Home|FUNERAL_HOME| | 
-Funeral Home Place|FUNERAL_HOME_PLACE| | 
-Obituary|PR_OBITUARY_NOTICE| | 
+Cemetery|CEMETERY_NAME| `record.event[]{EventType.burial}.place.part[]{PlacePartType.cemetery}.original` | 
+Funeral Home|FUNERAL_HOME| should this be its own characteristic ala `record.persona[].characteristic[]{CharacteristicType.funeral_home}` or should it be part of the burial place ala `record.event[]{EventType.burial}.place.part[]{PlacePartType.mortuary}.original`? | 
+Funeral Home Place|FUNERAL_HOME_PLACE| If FUNERAL_HOME was its own characteristic, then this could be the place i.e. `record.persona[].characteristic[]{CharacteristicType.funeral_home}.place.original` | 
+Obituary|PR_OBITUARY_NOTICE| What goes in this field--is it the full text of the obituary, or is it the citation to which newspaper it was published in and on what date? Either way, it is probably just a field on the record i.e. `record.field[]{type="PR_OBITUARY_NOTICE"}.original` | 
 Father's Name|PR_FTHR_NAME| | 
 Father's Titles & Terms|PR_FTHR_NAME_TITLES| | 
 Father's Birthplace|PR_FTHR_BIRTH_PLACE| | 
@@ -92,8 +92,8 @@ Spouse's Name|SPOUSE_NAME| |
 Spouse's Titles & Terms|SPOUSE_NAME_TITLES| | 
 Spouse's Residence|SPOUSE_RESIDENCE| | 
 Other Name(s)|OTHER_NAMES| | 
-Informant's Name|INFORMANT_NAME| | 
-Informant's Locality|INFORMANT_LOCALITY| | 
+Informant's Name|INFORMANT_NAME| This is a new person on the record i.e. `record.persona[].name[].original` and the person has a role description of "informant" i.e `record.persona[].eventRole[].description="Informant"` |
+Informant's Locality|INFORMANT_LOCALITY| Give the informant a residence event and make this the place i.e. `record.event[]{EventType.residence}.place.original` | 
 Reference Number|REF_ID| | 
 Volume|VOLUME_TITLE| | 
 Page|PAGE| | 
