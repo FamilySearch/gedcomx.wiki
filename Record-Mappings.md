@@ -12,41 +12,41 @@ Field | Field Id | Mapping | Notes
 ------|----------|---------|------
 Name | PR_NAME | `record.persona[]{principal=true}.name[]{NameType.name}.original` |
 Also Known As|PR_NAME_AKA| `record.persona[]{principal=true}.name[]{NameType.also_known_as}.original` | 
-Titles & Terms|PR_NAME_TITLES|I'm confused by this--In Oreo, we had "prefix" titles and "suffix" titles.  `record.persona[]{principal=true}.name[].parts[]{`NamePartType.prefix` or `NamePartType.suffix`}.original` | 
+Titles & Terms|PR_NAME_TITLES|I'm confused by this--In Oreo, we had "prefix" titles and "suffix" titles.  `record.persona[]{principal=true}.name[].parts[]{NamePartType.prefix/NamePartType.suffix}.original` | 
 Event|EVENT_TYPE|`record.event[].type | 
 Event Date|EVENT_DATE| `record.event[].date.original` | 
 Event Place|EVENT_PLACE| `record.event[].place.original` | 
 Residence|PR_RESIDENCE| `record.event[]{`EventType.residence`}.place.original` | 
-Gender|PR_SEX_CODE| | 
-Age|PR_AGE_IN_YEARS| | 
-Race|PR_RACE_OR_COLOR| | 
-Birth Date|PR_BIRTH_DATE| | 
-Birthplace|PR_BIRTH_PLACE| | 
-Christening Date|PR_CHR_DATE| | 
-Christening Place|PR_CHR_PLACE| | 
-Christening Age|PR_CHR_AGE_IN_YEARS| | 
-Father's Name|PR_FTHR_NAME| | 
-Father's Titles & Terms|PR_FTHR_NAME_TITLES| | 
-Father's Birthplace|PR_FTHR_BIRTH_PLACE| | 
-Father's Age|PR_FTHR_AGE_IN_YEARS| | 
-Father's Occupation|PR_FTHR_OCCUPATION| | 
-Mother's Name|PR_MTHR_NAME| | 
-Mother's Titles & Terms|PR_MTHR_NAME_TITLES| | 
-Mother's Birthplace|PR_MTHR_BIRTH_PLACE| | 
-Mother's Age|PR_MTHR_AGE_IN_YEARS| | 
-Paternal Grandfather's Name|PR_PGNDF_NAME| | 
-Paternal Grandmother's Name|PR_PGNDM_NAME| | 
-Maternal Grandfather's Name|PR_MGNDF_NAME| | 
-Maternal Grandmother's Name|PR_MGNDM_NAME| | 
-Other Name(s)|OTHER_NAMES| | 
-Reference Number|REF_ID| | 
-Volume|VOLUME_TITLE| | 
-Page|PAGE| | 
-Sheet Letter|SHEET_LTR| | 
-Line Number|LINE_NBR| | 
-Film Number|FILM_NUMBER| | 
-Digital Folder Number|DIGITAL_GS_NUMBER| | 
-Image Number|IMAGE_NBR| | 
+Gender|PR_SEX_CODE| `record.persona[]{principal=true}.gender.original` | 
+Age|PR_AGE_IN_YEARS| `record.persona[]{principal=true}.gender.original` | 
+Race|PR_RACE_OR_COLOR| `record.persona[]{principal=true}.characteristic[]{CharacteristicType.race}.original`| 
+Birth Date|PR_BIRTH_DATE| `record.event[]{EventType.birth}.date.original` (Principal role in event is handled in template e.g. `record.persona[]{principal=true}.eventRole[].event{principal=true}` | 
+Birthplace|PR_BIRTH_PLACE| `record.event[]{EventType.birth}.place.original`| 
+Christening Date|PR_CHR_DATE| `record.event[]{EventType.christening}.date.original`| 
+Christening Place|PR_CHR_PLACE| `record.event[]{EventType.christening}.place.original`| 
+Christening Age|PR_CHR_AGE_IN_YEARS| `record.persona[]{principal=true}.age.original` (assumes this is a christening record.  If not, we have a model deficiency and "age" needs to have an "at event" reference) | 
+Father's Name|PR_FTHR_NAME| `record.persona[].name[]{NameType.name}.original` (relationship to principal is created in template) | 
+Father's Titles & Terms|PR_FTHR_NAME_TITLES| (follow pattern in PR_NAME) | 
+Father's Birthplace|PR_FTHR_BIRTH_PLACE| (follow pattern in PR_BIRTH_PLACE) | 
+Father's Age|PR_FTHR_AGE_IN_YEARS| (follow pattern in PR_AGE--age is still relative to primary event of the record) | 
+Father's Occupation|PR_FTHR_OCCUPATION| `record.persona[].characteristic[]{CharacteristicType.occupation}.original` | 
+Mother's Name|PR_MTHR_NAME| (follow pattern in PR_NAME) | 
+Mother's Titles & Terms|PR_MTHR_NAME_TITLES| (follow pattern in PR_NAME_TITLES) | 
+Mother's Birthplace|PR_MTHR_BIRTH_PLACE| (follow pattern in PR_BIRTH_PLACE) | 
+Mother's Age|PR_MTHR_AGE_IN_YEARS| (follow pattern in PR_AGE) | 
+Paternal Grandfather's Name|PR_PGNDF_NAME| (follow pattern in PR_NAME) | 
+Paternal Grandmother's Name|PR_PGNDM_NAME| (follow pattern in PR_NAME)  | 
+Maternal Grandfather's Name|PR_MGNDF_NAME| (follow pattern in PR_NAME)  | 
+Maternal Grandmother's Name|PR_MGNDM_NAME| (follow pattern in PR_NAME)  | 
+Other Name(s)|OTHER_NAMES| `record.persona[]{principal=true}.name[]{NameType.other}.original` | 
+Reference Number|REF_ID| `record.field[]{FieldType = some QName for "Reference Number"?}.original` | 
+Volume|VOLUME_TITLE| `record.field[]{FieldType = some QName for "Volume Title"?}.original`| 
+Page|PAGE| `record.field[]{FieldType = some QName for "Page"?}.original` | 
+Sheet Letter|SHEET_LTR| `record.field[]{FieldType = some QName for "Sheet Letter"?}.original` | 
+Line Number|LINE_NBR| `record.field[]{FieldType = some QName for "Line Number"?}.original` | 
+Film Number|FILM_NUMBER| `record.field[]{FieldType = some QName for "Film Number"?}.original` | 
+Digital Folder Number|DIGITAL_GS_NUMBER| `record.field[]{FieldType = some QName for "Digital Folder Number"?}.original` | 
+Image Number|IMAGE_NBR| `record.field[]{FieldType = some QName for "Image Number"?}.original`| 
 
 Death and Burial Records
 ------------------------
