@@ -13,9 +13,9 @@ Field | Field Id | Mapping | Notes
 Name | PR_NAME | `record.persona[]{principal=true}.name[]{NameType.name}.original` |
 Also Known As|PR_NAME_AKA| `record.persona[]{principal=true}.name[]{NameType.also_known_as}.original` | 
 Titles & Terms|PR_NAME_TITLES|I'm confused by this--In Oreo, we had "prefix" titles and "suffix" titles.  `record.persona[]{principal=true}.name[].parts[]{NamePartType.prefix/NamePartType.suffix}.original` | 
-Event|EVENT_TYPE|`record.event[].type` | 
-Event Date|EVENT_DATE| `record.event[].date.original` | 
-Event Place|EVENT_PLACE| `record.event[].place.original` | 
+Event|EVENT_TYPE|`record.event[]{primary=true}.type` (when producing a record from a template, this is tricky and takes special processing) | 
+Event Date|EVENT_DATE| `record.event[]{primary=true}.date.original` | 
+Event Place|EVENT_PLACE| `record.event[]{primary=true}.place.original` | 
 Residence|PR_RESIDENCE| `record.event[]{`EventType.residence`}.place.original` | 
 Gender|PR_SEX_CODE| `record.persona[]{principal=true}.gender.original` | 
 Age|PR_AGE_IN_YEARS| `record.persona[]{principal=true}.gender.original` | 
