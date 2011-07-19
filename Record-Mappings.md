@@ -21,7 +21,7 @@ Gender|PR_SEX_CODE| `record.persona[]{principal=true}.gender.original` |
 Age|PR_AGE_IN_YEARS| `record.persona[]{principal=true}.gender.original` | 
 Race|PR_RACE_OR_COLOR| `record.persona[]{principal=true}.characteristic[]{CharacteristicType.race}.original`| 
 Birth Date|PR_BIRTH_DATE| `record.event[]{EventType.birth}.date.original` (Principal role in event is handled in template e.g. `record.persona[]{principal=true}.eventRole[].event{principal=true}` If `record.type=RecordType.birth` then `event.isPrimary=true`.  This pattern follows for other events as well) | 
-Birthplace|PR_BIRTH_PLACE| `record.event[]{EventType.birth}.place.original`| 
+Birthplace|PR_BIRTH_PLACE| `record.event[]{EventType.birth}.place.original` | 
 Christening Date|PR_CHR_DATE| `record.event[]{EventType.christening}.date.original`| 
 Christening Place|PR_CHR_PLACE| `record.event[]{EventType.christening}.place.original`| 
 Christening Age|PR_CHR_AGE_IN_YEARS| `record.persona[]{principal=true}.age.original` (assumes this is a christening record.  If not, we have a model deficiency and "age" needs to have an "at event" reference) | 
