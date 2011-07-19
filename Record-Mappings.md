@@ -68,28 +68,6 @@ Previous Spouse|PR_PREV_WF_NAME| (Follow pattern in PR_NAME, set up relationship
 Nationality|PR_NATIONALITY| `record.persona[]{principal=true}.characteristic[]{CharacteristicType.national_origin}.original` | 
 Ethnicity|PR_ETHNICITY| Do we need to add ethnicity to our list of characteristics? | 
 Race|PR_RACE_OR_COLOR| | 
-Name|PR_NAME| | 
-Also Known As|PR_NAME_AKA| | 
-Titles & Terms|PR_NAME_TITLES| | 
-Event|EVENT_TYPE| | 
-Event Date|EVENT_DATE| | 
-Event Place|EVENT_PLACE| | 
-Residence|PR_RESIDENCE| | 
-Street Address|PR_ADDRESS_STREET| | 
-Gender|PR_SEX_CODE| | 
-Age|PR_AGE_IN_YEARS| | 
-Marital Status|PR_MARITAL_STATUS| | 
-Previous Spouse|PR_PREV_WF_NAME| | 
-Nationality|PR_NATIONALITY| | 
-Ethnicity|PR_ETHNICITY| | 
-Race|PR_RACE_OR_COLOR| | 
-Name|PR_NAME| | 
-Also Known As|PR_NAME_AKA| | 
-Titles & Terms|PR_NAME_TITLES| | 
-Event|EVENT_TYPE| | 
-Event Date|EVENT_DATE| | 
-Event Place|EVENT_PLACE| | 
-Residence|PR_RESIDENCE| | 
 Occupation|PR_OCCUPATION| | 
 Birth Date|PR_BIRTH_DATE| | 
 Birthplace|PR_BIRTH_PLACE| | 
