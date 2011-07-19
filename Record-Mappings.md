@@ -10,8 +10,8 @@ Birth, Baptism, or Christening Records
 
 Field | Field Id | Mapping | Notes
 ------|----------|---------|------
-Name | PR_NAME | `record.persona[0].name[0].original` |
-Also Known As|PR_NAME_AKA| | 
+Name | PR_NAME | `record.persona[].name[].original` |
+Also Known As|PR_NAME_AKA| record.persona[].name[].original (NameType.also_known_as)| 
 Titles & Terms|PR_NAME_TITLES| | 
 Event|EVENT_TYPE| | 
 Event Date|EVENT_DATE| | 
