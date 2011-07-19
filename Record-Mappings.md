@@ -12,11 +12,11 @@ Field | Field Id | Mapping | Notes
 ------|----------|---------|------
 Name | PR_NAME | `record.persona[].name[].original` |
 Also Known As|PR_NAME_AKA| `record.persona[].name[].original` (`NameType.also_known_as`)| 
-Titles & Terms|PR_NAME_TITLES| | 
-Event|EVENT_TYPE| | 
-Event Date|EVENT_DATE| | 
-Event Place|EVENT_PLACE| | 
-Residence|PR_RESIDENCE| | 
+Titles & Terms|PR_NAME_TITLES|I'm confused by this--In Oreo, we had "prefix" titles and "suffix" titles.  `record.persona.name[].parts[].original` (`NamePartType.prefix` or `NamePartType.suffix` | 
+Event|EVENT_TYPE|`record.event[].type | 
+Event Date|EVENT_DATE| `record.event[].date.original` | 
+Event Place|EVENT_PLACE| `record.event[].place.original` | 
+Residence|PR_RESIDENCE| `record.event[].place.original` (`EventType.residence`) | 
 Gender|PR_SEX_CODE| | 
 Age|PR_AGE_IN_YEARS| | 
 Race|PR_RACE_OR_COLOR| | 
