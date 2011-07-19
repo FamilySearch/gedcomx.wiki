@@ -13,7 +13,7 @@ Field | Field Id | Mapping | Notes
 Name | PR_NAME | `record.persona[]{principal=true}.name[]{NameType.name}.original` |
 Also Known As|PR_NAME_AKA| `record.persona[]{principal=true}.name[]{NameType.also_known_as}.original` | 
 Titles & Terms|PR_NAME_TITLES|I'm confused by this--In Oreo, we had "prefix" titles and "suffix" titles.  `record.persona[]{principal=true}.name[].parts[]{NamePartType.prefix/NamePartType.suffix}.original` | 
-Event|EVENT_TYPE|`record.event[].type | 
+Event|EVENT_TYPE|`record.event[].type` | 
 Event Date|EVENT_DATE| `record.event[].date.original` | 
 Event Place|EVENT_PLACE| `record.event[].place.original` | 
 Residence|PR_RESIDENCE| `record.event[]{`EventType.residence`}.place.original` | 
@@ -39,14 +39,14 @@ Paternal Grandmother's Name|PR_PGNDM_NAME| (follow pattern in PR_NAME)  |
 Maternal Grandfather's Name|PR_MGNDF_NAME| (follow pattern in PR_NAME)  | 
 Maternal Grandmother's Name|PR_MGNDM_NAME| (follow pattern in PR_NAME)  | 
 Other Name(s)|OTHER_NAMES| `record.persona[]{principal=true}.name[]{NameType.other}.original` | 
-Reference Number|REF_ID| `record.field[]{FieldType = some QName for "Reference Number"?}.original` | 
-Volume|VOLUME_TITLE| `record.field[]{FieldType = some QName for "Volume Title"?}.original`| 
-Page|PAGE| `record.field[]{FieldType = some QName for "Page"?}.original` | 
-Sheet Letter|SHEET_LTR| `record.field[]{FieldType = some QName for "Sheet Letter"?}.original` | 
-Line Number|LINE_NBR| `record.field[]{FieldType = some QName for "Line Number"?}.original` | 
-Film Number|FILM_NUMBER| `record.field[]{FieldType = some QName for "Film Number"?}.original` | 
-Digital Folder Number|DIGITAL_GS_NUMBER| `record.field[]{FieldType = some QName for "Digital Folder Number"?}.original` | 
-Image Number|IMAGE_NBR| `record.field[]{FieldType = some QName for "Image Number"?}.original`| 
+Reference Number|REF_ID| `record.field[].original` | 
+Volume|VOLUME_TITLE| `record.field[]{fieldId="VOLUME_TITLE"}.original`| 
+Page|PAGE| `record.field[]{fieldId="PAGE"}.original` | 
+Sheet Letter|SHEET_LTR| `record.field[]{fieldId="SHEET_LTR"}.original` | 
+Line Number|LINE_NBR| `record.field[]{{fieldId="LINE_NBR"}}.original` | 
+Film Number|FILM_NUMBER| `record.field[]{{fieldId="FILM_NUMBER"}}.original` | 
+Digital Folder Number|DIGITAL_GS_NUMBER| `record.field[]{fieldId="DIGITAL_GS_NUMBER"}.original` | 
+Image Number|IMAGE_NBR| `record.field[]{fieldId="IMAGE_NBR"}.original`| 
 
 Death and Burial Records
 ------------------------
