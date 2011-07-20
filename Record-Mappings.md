@@ -87,7 +87,7 @@ Father's Birthplace|PR_FTHR_BIRTH_PLACE| |
 Father's Occupation|PR_FTHR_OCCUPATION| | 
 Mother's Name|PR_MTHR_NAME| | 
 Mother's Titles & Terms|PR_MTHR_NAME_TITLES| | 
-Additional Relatives|PR_ADDL_RELATIVES_IND| | 
+Additional Relatives|PR_ADDL_RELATIVES_IND| What goes in here?  This is a very strange field. | 
 Spouse's Name|SPOUSE_NAME| | 
 Spouse's Titles & Terms|SPOUSE_NAME_TITLES| | 
 Spouse's Residence|SPOUSE_RESIDENCE| | 
@@ -128,12 +128,12 @@ Birth Date|PR_BIRTH_DATE| |
 Birthplace|PR_BIRTH_PLACE| | 
 Marriage Date|MARRIAGE_DATE| | 
 Marriage Place|MARRIAGE_PLACE| | 
-Marriage Registration Place|MARRIAGE_REGISTRATION_PLACE| | 
-Marriage Type|MARRIAGE_TYPE| | 
-Intended Marriage Date|INTENDED_MARRIAGE_DATE| | 
-Intended Marriage Place|INTENDED_MARRIAGE_PLACE| | 
-Marriage Date Note|NOTE_MARRIAGE_DATE| | 
-Marriage Place Note|NOTE_MARRIAGE_PLACE| | 
+Marriage Registration Place|MARRIAGE_REGISTRATION_PLACE| `record.event[]{EventType.marriage_registration}.place.original` | 
+Marriage Type|MARRIAGE_TYPE| What kind of data is this?  Possibly just a field: `record.field[]{fieldId="MARRIAGE_TYPE"}.original` | 
+Intended Marriage Date|INTENDED_MARRIAGE_DATE| ???Should we add `EventType.intended_marriage`??? `record.event[]{EventType.intended_marriage}.date.original` | 
+Intended Marriage Place|INTENDED_MARRIAGE_PLACE| `record.event[]{EventType.intended_marriage}.place.original`| 
+Marriage Date Note|NOTE_MARRIAGE_DATE| Is this a "marriage notice"?  If so: `record.event[]{EventType.marriage_notice}.date.original`| 
+Marriage Place Note|NOTE_MARRIAGE_PLACE| `record.event[]{EventType.intended_marriage}.place.original`| 
 Estimated Birth Year|PR_ESTIMATED_BIRTH_YEAR| | 
 Father's Name|PR_FTHR_NAME| | 
 Father's Titles & Terms|PR_FTHR_NAME_TITLES| | 
@@ -146,7 +146,7 @@ Paternal Grandfather's Name|PR_PGNDF_NAME| |
 Paternal Grandmother's Name|PR_PGNDM_NAME| | 
 Maternal Grandfather's Name|PR_MGNDF_NAME| | 
 Maternal Grandmother's Name|PR_MGNDM_NAME| | 
-Additional Relatives|PR_ADDL_RELATIVES_IND| | 
+Additional Relatives|PR_ADDL_RELATIVES_IND| ??? Again, what is this ??? | 
 Spouse's Name|SPOUSE_NAME| | 
 Spouse's Titles & Terms|SPOUSE_NAME_TITLES| | 
 Spouse's Residence|SPOUSE_RESIDENCE| | 
@@ -157,7 +157,7 @@ Spouse's Previous Husband|SPOUSE_PREV_HS_NAME| |
 Spouse's Race |SPOUSE_RACE_OR_COLOR| | 
 Spouse's Birth Date|SPOUSE_BIRTH_DATE| | 
 Spouse's Birthplace|SPOUSE_BIRTH_PLACE| | 
-Spouse's Estimated Birth Year|SPOUSE_ESTIMATED_BIRTH_YEAR| | 
+Spouse's Estimated Birth Year|SPOUSE_ESTIMATED_BIRTH_YEAR| `record.event[]{EventType.birth}.date.part[]{DatePartType.year}.original` | 
 Spouse's Father|SPOUSE_FTHR_NAME| | 
 Spouse's Father's Titles & Terms |SPOUSE_FTHR_NAME_TITLES| | 
 Spouse's Mother|SPOUSE_MTHR_NAME| | 
@@ -280,16 +280,16 @@ Marital Status|PR_MARITAL_STATUS| |
 Nationality|PR_NATIONALITY| | 
 Ethnicity|PR_ETHNICITY| | 
 Race|PR_RACE_OR_COLOR| | 
-Alien or Citizen|PR_CITIZEN_US_IND| | 
-Foreign Born|PR_NATIVITY_OTHER_COUNTRIES| | 
+Alien or Citizen|PR_CITIZEN_US_IND| Add a new QName and make it a characteristic?  `record.persona[].characteristic[]{CharacteristicType.citizen}.original`| 
+Foreign Born|PR_NATIVITY_OTHER_COUNTRIES| `record.field[]{fieldId="PR_NATIVITY_OTHER_COUNTRIES"}.original`| 
 Occupation|PR_OCCUPATION| | 
 Relationship to Head of Household|PR_RELATIONSHIP_TO_HEAD| | 
-Religion|PR_RELIGION| | 
-Military Regiment|PR_REGIMENT| | 
-Military Rank|PR_RANK| | 
-Company or Battery|PR_COMPANY| | 
-Arrival Year|PR_ARRIVAL_YEAR| | 
-Military Service Location|PR_MILITARY_SERVICE_LOCATION| | 
+Religion|PR_RELIGION| `record.persona[]{principal=true}.characteristic[]{CharacteristicType.religious_affiliation}.original`| 
+Military Regiment|PR_REGIMENT| persona characteristic.  Need new characteristic type? | 
+Military Rank|PR_RANK| persona characteristic.  Need new characteristic type? | 
+Company or Battery|PR_COMPANY| Characteristic.  Need new characteristic type? | 
+Arrival Year|PR_ARRIVAL_YEAR| `record.event[]{EventType.immigration}.date.part[]{DatePartType.year}.original`| 
+Military Service Location|PR_MILITARY_SERVICE_LOCATION| `record.event[]{EventType.military_service}.place.original`| 
 Father's Name|PR_FTHR_NAME| | 
 Father's Titles & Terms|PR_FTHR_NAME_TITLES| | 
 Father's Birthplace|PR_FTHR_BIRTH_PLACE| | 
@@ -323,25 +323,25 @@ Spouse's Paternal Grandmother's Name|SPOUSE_PGNDM_NAME| |
 Spouse's Maternal Grandfather's Name|SPOUSE_MGNDF_NAME| | 
 Spouse's Maternal Grandmother's Name|SPOUSE_MGNDM_NAME| | 
 Other Name(s)|OTHER_NAMES| | 
-File Name|FILE_NAME| | 
-Court|COURT_NAME| | 
-Court Folder Name|FOLDER_LABEL| | 
+File Name|FILE_NAME| field | 
+Court|COURT_NAME| field | 
+Court Folder Name|FOLDER_LABEL| field | 
 Clerk's Locality|CLERKS_LOCALITY| | 
 Estimated Precinct Locality|EVENT_PRECINCT_LOCALITY_EST| | 
 Enumeration Place|EVENT_ENUMERATION_PLACE| | 
-Family Number|HOUSEHOLD_ID| | 
-Document Number|DOCUMENT_NUMBER| | 
-Reference Number|REF_ID| | 
-Volume|VOLUME_TITLE| | 
-Page|PAGE| | 
-Sheet Letter|SHEET_LTR| | 
-Line Number|LINE_NBR| | 
-Film Number|FILM_NUMBER| | 
-Digital Folder Number|DIGITAL_GS_NUMBER| | 
-Image Number|IMAGE_NBR| | 
-First Image Number|IMAGE_START| | 
-Last Image Number|IMAGE_END| | 
-Number of Images|NUMBER_OF_IMAGES| | 
+Family Number|HOUSEHOLD_ID| `record.field[]{type=FieldType.household_id, fieldId="HOUSEHOLD_ID"}.original`| 
+Document Number|DOCUMENT_NUMBER| field | 
+Reference Number|REF_ID| field | 
+Volume|VOLUME_TITLE| field | 
+Page|PAGE| field | 
+Sheet Letter|SHEET_LTR| field | 
+Line Number|LINE_NBR| field | 
+Film Number|FILM_NUMBER| field | 
+Digital Folder Number|DIGITAL_GS_NUMBER| field | 
+Image Number|IMAGE_NBR| field | 
+First Image Number|IMAGE_START| What kind of data goes in here? | 
+Last Image Number|IMAGE_END| What kind of data goes in here? | 
+Number of Images|NUMBER_OF_IMAGES| field | 
 
 Probate Records
 ---------------
@@ -446,7 +446,7 @@ Other Name(s)|OTHER_NAMES| |
 Reference Number|REF_ID| | 
 Volume|VOLUME_TITLE| | 
 Page|PAGE| | 
-NARA Publication Title|NARA_PUBLICATION_TITLE| | 
+NARA Publication Title|NARA_PUBLICATION_TITLE| The fields here and below could be used to create a proper bibliographic citation for the record.  We ought to consider this. | 
 NARA Publication Number|NARA_PUBLICATION_NUMBER| | 
 NARA Roll Number|NARA_ROLL_NUMBER| | 
 Film Number|FILM_NUMBER| | 
