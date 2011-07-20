@@ -287,7 +287,7 @@ Relationship to Head of Household|PR_RELATIONSHIP_TO_HEAD| |
 Religion|PR_RELIGION| `record.persona[]{principal=true}.characteristic[]{CharacteristicType.religious_affiliation}.original`| 
 Military Regiment|PR_REGIMENT| persona characteristic.  Need new characteristic type? | 
 Military Rank|PR_RANK| persona characteristic.  Need new characteristic type? | 
-Company or Battery|PR_COMPANY| Characteristic.  Need new characteristic type? | 
+Company or Battery|PR_COMPANY| persona characteristic.  Need new characteristic type? | 
 Arrival Year|PR_ARRIVAL_YEAR| `record.event[]{EventType.immigration}.date.part[]{DatePartType.year}.original`| 
 Military Service Location|PR_MILITARY_SERVICE_LOCATION| `record.event[]{EventType.military_service}.place.original`| 
 Father's Name|PR_FTHR_NAME| | 
