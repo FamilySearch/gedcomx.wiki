@@ -35,34 +35,8 @@
 
   <authentication-manager/>
 
-  <!--
-    uncomment to enable team-based permissions when github fixex their bug.
-    <beans:bean id="github-permission-filter" class="org.gedcomx.security.GithubTeamPermissionFilter">
-      <beans:property name="resource" ref="github"/>
-    </beans:bean>
-  -->
-
-  <beans:bean id="github-permission-filter" class="org.gedcomx.security.GithubListBasedPermissionFilter">
+  <beans:bean id="github-permission-filter" class="org.gedcomx.security.GithubTeamPermissionFilter">
     <beans:property name="resource" ref="github"/>
-    <beans:property name="authorizedGithubUsers">
-      <beans:list>
-        <beans:value>stoicflame</beans:value>
-        <beans:value>carpentermp</beans:value>
-        <beans:value>dkohlert</beans:value>
-        <beans:value>jeffph</beans:value>
-        <beans:value>lyonrw</beans:value>
-        <beans:value>misbach</beans:value>
-        <beans:value>ynchaustira</beans:value>
-        <beans:value>brenthale</beans:value>
-        <beans:value>gechols</beans:value>
-        <beans:value>ianstiles</beans:value>
-        <beans:value>Murteas</beans:value>
-        <beans:value>spackest</beans:value>
-        <beans:value>tom-cr8on</beans:value>
-        <beans:value>mlynsky</beans:value>
-        <beans:value>clarkegj</beans:value>
-      </beans:list>
-    </beans:property>
   </beans:bean>
 
   <beans:bean id="oauth-redirect-strategy" class="org.gedcomx.security.ExplanationPageRedirectStrategy"/>
@@ -78,5 +52,5 @@
   <oauth:resource id="github" type="authorization_code" clientId="${github.clientId}" clientSecret="${github.clientSecret}"
                   bearerTokenMethod="query" accessTokenUri="https://github.com/login/oauth/access_token"
                   userAuthorizationUri="https://github.com/login/oauth/authorize" bearerTokenName="access_token" clientAuthenticationScheme="form"
-                  preEstablishedRedirectUri="${github.redirectUri}"/>
+                  preEstablishedRedirectUri="${github.redirectUri}" scope="repo"/>
 </beans:beans>
