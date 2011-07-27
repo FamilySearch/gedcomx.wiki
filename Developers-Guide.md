@@ -1,6 +1,7 @@
 * [[Profiles]]
 * [Namespaces](namespaces/index.html)
 * [[Code]]
+* [[File Format]]
 
 Introduction
 ------------

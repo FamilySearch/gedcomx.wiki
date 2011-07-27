@@ -5,9 +5,11 @@ No, a new parser is needed. But there is a lossless conversion from legacy GEDCO
 
 **Does GEDCOM X define a file format so I can save my data on my computer and work with it using my favorite applications?**
 
-Yep. And it's designed to address the major issues with legacy GEDCOM such as the lack of an evidence model, insufficient
+[[Yep|File Format]]. And it's designed to address the major issues with legacy GEDCOM such as the lack of an evidence model, insufficient
 support for the [[proof standard|https://wiki.familysearch.org/en/Genealogical_Proof_Standard]], and no way to enclose
 multimedia files (e.g. images, audio, video, etc.).
+
+See [[File Format]].
 
 **How do I contribute? What if GEDCOM X is missing something?**
 
@@ -48,7 +50,7 @@ Well...
    system, e.g. "Apple OS X", "Droid X", "X11", and all over the place by the W3C.
 * The "X" is simple, brief, one-syllable, and easy to pronounce.
 
-**Have you heard about BetterGEDCOM? OpenGen?**
+**Have you heard about BetterGEDCOM, OpenGen, ?**
 
 Of course. We've heard about them and many others who are making efforts to standardize genealogical technologies. We applaud
 the work of everybody willing to contribute to the standardization effort, and we hope they will continue to contribute
