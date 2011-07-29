@@ -65,7 +65,7 @@ Age|PR_AGE_IN_YEARS| `record.persona[principal=true].age.original` |
 Marital Status|PR_MARITAL_STATUS| `record.persona[principal=true].characteristic[type=marital_status].original` |
 Previous Spouse|PR_PREV_WF_NAME| (follow pattern in PR_NAME) | set up relationship in template
 Nationality|PR_NATIONALITY| `record.persona[principal=true].characteristic[type=national_origin].original` |
-Ethnicity|PR_ETHNICITY| `record.persona[principal=true].characteristic[type=national_origin].original` | as of 7/27/11, CharacteristicType.ethnicity needs to be added
+Ethnicity|PR_ETHNICITY| `record.persona[principal=true].characteristic[type=national_origin].original` | 
 Race|PR_RACE_OR_COLOR| `record.persona[principal=true].characteristic[type=race].original` |
 Occupation|PR_OCCUPATION| `record.persona[].characteristic[type=occupation].original` |
 Birth Date|PR_BIRTH_DATE| `record.event[type=birth].date.original`| principal role in event is handled in template e.g. `record.persona[principal=true].eventRole[].event[principal=true]`. If `record.type=birth` then `event.primary=true`.  This pattern follows for other events as well.
@@ -77,8 +77,8 @@ Estimated Birth Year|PR_ESTIMATED_BIRTH_YEAR| `record.event[type=birth].date.par
 Burial Date|PR_BURIAL_DATE| `record.event[type=burial].date.original`|
 Burial Place|PR_BURIAL_PLACE| `record.event[type=burial].place.original`|
 Cemetery|CEMETERY_NAME| `record.event[type=burial].place.part[type=cemetery].original` |
-Funeral Home|FUNERAL_HOME| `record.event[type=burial].place.part[type=mortuary].original` | as of 7/27/11 PlacePartType.mortuary still needs to be added.
-Funeral Home Place|FUNERAL_HOME_PLACE| `record.event[type=burial].place.part[type=mortuary].original` | as of 7/27/11 PlacePartType.mortuary still needs to be added.
+Funeral Home|FUNERAL_HOME| `record.event[type=burial].place.part[type=mortuary].original` | 
+Funeral Home Place|FUNERAL_HOME_PLACE| `record.event[type=burial].place.part[type=mortuary].original` | 
 Obituary|PR_OBITUARY_NOTICE| `record.field[type="PR_OBITUARY_NOTICE"].original` | is this full text of the obituary, or is it the citation to which newspaper it was published in and on what date?
 Father's Name|PR_FTHR_NAME| `record.persona[].name[type=name].original` | relationship to principal is created
 Father's Titles & Terms|PR_FTHR_NAME_TITLES| (follow pattern in PR_NAME_TITLES) |
@@ -120,7 +120,7 @@ Age|PR_AGE_IN_YEARS| `record.persona[principal=true].age.original` |
 Marital Status|PR_MARITAL_STATUS| `record.persona[principal=true].characteristic[type=marital_status].original` |
 Previous Spouse|PR_PREV_WF_NAME| (follow pattern in PR_NAME) | set up relationship in template
 Nationality|PR_NATIONALITY| `record.persona[principal=true].characteristic[type=national_origin].original` |
-Ethnicity|PR_ETHNICITY| `record.persona[principal=true].characteristic[type=national_origin].original` | as of 7/27/11, CharacteristicType.ethnicity needs to be added
+Ethnicity|PR_ETHNICITY| `record.persona[principal=true].characteristic[type=national_origin].original` | 
 Race|PR_RACE_OR_COLOR| `record.persona[principal=true].characteristic[type=race].original` |
 Occupation|PR_OCCUPATION| `record.persona[].characteristic[type=occupation].original` |
 Birth Date|PR_BIRTH_DATE| `record.event[type=birth].date.original`| principal role in event is handled in template e.g. `record.persona[principal=true].eventRole[].event[principal=true]`. If `record.type=birth` then `event.primary=true`.  This pattern follows for other events as well.
@@ -129,8 +129,8 @@ Marriage Date|MARRIAGE_DATE| `record.event[type=marriage].date.original`|
 Marriage Place|MARRIAGE_PLACE| `record.event[type=marriage].place.original`|
 Marriage Registration Place|MARRIAGE_REGISTRATION_PLACE| `record.event[type=marriage_registration].place.original` | 
 Marriage Type|MARRIAGE_TYPE| `record.field[fieldId="MARRIAGE_TYPE"].original` | what kind of data is this?
-Intended Marriage Date|INTENDED_MARRIAGE_DATE| `record.event[type=marriage_intent].date.original` | as of 7/27/11, EventType.marriage_intent needs to be added.
-Intended Marriage Place|INTENDED_MARRIAGE_PLACE| `record.event[type=marriage_intent].place.original`| as of 7/27/11, EventType.marriage_intent needs to be added.
+Intended Marriage Date|INTENDED_MARRIAGE_DATE| `record.event[type=marriage_intent].date.original` | 
+Intended Marriage Place|INTENDED_MARRIAGE_PLACE| `record.event[type=marriage_intent].place.original`| 
 Marriage Date Note|NOTE_MARRIAGE_DATE| `record.event[type=marriage_notice].date.original`|
 Marriage Place Note|NOTE_MARRIAGE_PLACE| `record.event[type=marriage_notice].place.original`|
 Estimated Birth Year|PR_ESTIMATED_BIRTH_YEAR| `record.event[type=birth].date.part[type=year].normalized` | use `interpreted` instead of `normalized` if done by a user
@@ -193,7 +193,7 @@ Age|PR_AGE_IN_YEARS| `record.persona[principal=true].age.original` |
 Marital Status|PR_MARITAL_STATUS| `record.persona[principal=true].characteristic[type=marital_status].original` |
 Previous Spouse|PR_PREV_WF_NAME| (follow pattern in PR_NAME) | set up relationship in template
 Nationality|PR_NATIONALITY| `record.persona[principal=true].characteristic[type=national_origin].original` |
-Ethnicity|PR_ETHNICITY| `record.persona[principal=true].characteristic[type=national_origin].original` | as of 7/27/11, CharacteristicType.ethnicity needs to be added
+Ethnicity|PR_ETHNICITY| `record.persona[principal=true].characteristic[type=national_origin].original` | 
 Race|PR_RACE_OR_COLOR| `record.persona[principal=true].characteristic[type=race].original` |
 Occupation|PR_OCCUPATION| `record.persona[].characteristic[type=occupation].original` |
 Birth Date|PR_BIRTH_DATE| `record.event[type=birth].date.original`| principal role in event is handled in template e.g. `record.persona[principal=true].eventRole[].event[principal=true]`. If `record.type=birth` then `event.primary=true`.  This pattern follows for other events as well.
@@ -205,8 +205,8 @@ Marriage Date|MARRIAGE_DATE| `record.event[type=marriage].date.original`|
 Marriage Place|MARRIAGE_PLACE| `record.event[type=marriage].place.original`|
 Marriage Registration Place|MARRIAGE_REGISTRATION_PLACE| `record.event[type=marriage_registration].place.original` |
 Marriage Type|MARRIAGE_TYPE| `record.field[fieldId="MARRIAGE_TYPE"].original` | what kind of data is this?
-Intended Marriage Date|INTENDED_MARRIAGE_DATE| `record.event[type=marriage_intent].date.original` | as of 7/27/11, EventType.marriage_intent needs to be added.
-Intended Marriage Place|INTENDED_MARRIAGE_PLACE| `record.event[type=marriage_intent].place.original`| as of 7/27/11, EventType.marriage_intent needs to be added.
+Intended Marriage Date|INTENDED_MARRIAGE_DATE| `record.event[type=marriage_intent].date.original` | 
+Intended Marriage Place|INTENDED_MARRIAGE_PLACE| `record.event[type=marriage_intent].place.original`| 
 Marriage Date Note|NOTE_MARRIAGE_DATE| `record.event[type=marriage_notice].date.original`|
 Marriage Place Note|NOTE_MARRIAGE_PLACE| `record.event[type=marriage_notice].place.original`|
 Death Date|PR_DEATH_DATE| `record.event[type=death].date.original`|
@@ -216,7 +216,7 @@ Estimated Birth Year|PR_ESTIMATED_BIRTH_YEAR| `record.event[type=birth].date.par
 Burial Date|PR_BURIAL_DATE| `record.event[type=burial].date.original`|
 Burial Place|PR_BURIAL_PLACE| `record.event[type=burial].place.original`|
 Cemetery|CEMETERY_NAME| `record.event[type=burial].place.part[type=cemetery].original` |
-Funeral Home|FUNERAL_HOME| `record.event[type=burial].place.part[type=mortuary].original` | as of 7/27/11 PlacePartType.mortuary still needs to be added.
+Funeral Home|FUNERAL_HOME| `record.event[type=burial].place.part[type=mortuary].original` | 
 Father's Name|PR_FTHR_NAME| `record.persona[].name[type=name].original` | relationship to principal is created
 Father's Titles & Terms|PR_FTHR_NAME_TITLES| (follow pattern in PR_NAME_TITLES) |
 Father's Birthplace|PR_FTHR_BIRTH_PLACE| (follow pattern in PR_BIRTH_PLACE) |
@@ -277,16 +277,16 @@ Gender|PR_SEX_CODE| `record.persona[principal=true].gender.original` |
 Age|PR_AGE_IN_YEARS| `record.persona[principal=true].age.original` |
 Marital Status|PR_MARITAL_STATUS| `record.persona[principal=true].characteristic[type=marital_status].original` |
 Nationality|PR_NATIONALITY| `record.persona[principal=true].characteristic[type=national_origin].original` |
-Ethnicity|PR_ETHNICITY| `record.persona[principal=true].characteristic[type=national_origin].original` | as of 7/27/11, CharacteristicType.ethnicity needs to be added
+Ethnicity|PR_ETHNICITY| `record.persona[principal=true].characteristic[type=national_origin].original` | 
 Race|PR_RACE_OR_COLOR| `record.persona[principal=true].characteristic[type=race].original` |
-Alien or Citizen|PR_CITIZEN_US_IND| `record.persona[].characteristic[type=citizen].original`| as of 7/27/11, CharacteristicType.citizen needs to be added.
+Alien or Citizen|PR_CITIZEN_US_IND| `record.persona[].characteristic[type=citizenship].original`| 
 Foreign Born|PR_NATIVITY_OTHER_COUNTRIES| `record.persona[principal=true].characteristic[type=national_origin].original`|
 Occupation|PR_OCCUPATION| `record.persona[].characteristic[type=occupation].original` |
 Relationship to Head of Household|PR_RELATIONSHIP_TO_HEAD| (set up relationship) |
 Religion|PR_RELIGION| `record.persona[principal=true].characteristic[type=religious_affiliation].original`|
-Military Regiment|PR_REGIMENT| `record.persona[].characteristic[type=military_regiment].original`| as of 7/27/11, CharacteristicType.military_regiment needs to be added.
-Military Rank|PR_RANK| `record.persona[].characteristic[type=military_rank].original`| as of 7/27/11, CharacteristicType.military_rank needs to be added.
-Company or Battery|PR_COMPANY| `record.persona[].characteristic[type=military_company].original`| as of 7/27/11, CharacteristicType.military_company needs to be added.
+Military Regiment|PR_REGIMENT| `record.persona[].characteristic[type=military_regiment].original`| 
+Military Rank|PR_RANK| `record.persona[].characteristic[type=military_rank].original`| 
+Company or Battery|PR_COMPANY| `record.persona[].characteristic[type=military_company].original`| 
 Arrival Year|PR_ARRIVAL_YEAR| `record.event[type=immigration].date.part[type=year].original`|
 Military Service Location|PR_MILITARY_SERVICE_LOCATION| `record.event[type=military_service].place.original`| 
 Father's Name|PR_FTHR_NAME| `record.persona[].name[type=name].original` | relationship to principal is created
@@ -357,9 +357,9 @@ Gender|PR_SEX_CODE| `record.persona[principal=true].gender.original` |
 Age|PR_AGE_IN_YEARS| `record.persona[principal=true].age.original` |
 Marital Status|PR_MARITAL_STATUS| `record.persona[principal=true].characteristic[type=marital_status].original` |
 Occupation|PR_OCCUPATION| `record.persona[].characteristic[type=occupation].original` |
-Military Regiment|PR_REGIMENT| `record.persona[].characteristic[type=military_regiment].original`| as of 7/27/11, CharacteristicType.military_regiment needs to be added.
-Military Service Branch|PR_MILITARY_UNIT| `record.persona[].characteristic[type=military_service_branch].original`| as of 7/27/11, CharacteristicType.military_service_branch needs to be added. |
-Military Rank|PR_RANK| `record.persona[].characteristic[type=military_rank].original`| as of 7/27/11, CharacteristicType.military_rank needs to be added.
+Military Regiment|PR_REGIMENT| `record.persona[].characteristic[type=military_regiment].original`| 
+Military Service Branch|PR_MILITARY_UNIT| `record.persona[].characteristic[type=military_service_branch].original`| 
+Military Rank|PR_RANK| `record.persona[].characteristic[type=military_rank].original`| 
 Intended Marriage Place|INTENDED_MARRIAGE_PLACE| |
 Death Date|PR_DEATH_DATE| `record.event[type=death].date.original`|
 Death Place|PR_DEATH_PLACE| `record.event[type=death].place.original`|
@@ -368,7 +368,7 @@ Estimated Birth Year|PR_ESTIMATED_BIRTH_YEAR| `record.event[type=birth].date.par
 Burial Date|PR_BURIAL_DATE| `record.event[type=burial].date.original`|
 Burial Place|PR_BURIAL_PLACE| `record.event[type=burial].place.original`|
 Cemetery|CEMETERY_NAME| `record.event[type=burial].place.part[type=cemetery].original` |
-Funeral Home|FUNERAL_HOME| `record.event[type=burial].place.part[type=mortuary].original` | as of 7/27/11 PlacePartType.mortuary still needs to be added.
+Funeral Home|FUNERAL_HOME| `record.event[type=burial].place.part[type=mortuary].original` | 
 Father's Name|PR_FTHR_NAME| `record.persona[].name[type=name].original` | relationship to principal is created
 Father's Titles & Terms|PR_FTHR_NAME_TITLES| (follow pattern in PR_NAME_TITLES) |
 Father's Birthplace|PR_FTHR_BIRTH_PLACE| (follow pattern in PR_BIRTH_PLACE) |
@@ -435,9 +435,9 @@ Titles & Terms|PR_NAME_TITLES|`record.persona[principal=true].name[].parts[type=
 Event|EVENT_TYPE|`record.event[primary=true].type`| when producing a record from a template, this is tricky and takes special processing
 Event Date|EVENT_DATE|`record.event[primary=true].date.original`|
 Age|PR_AGE_IN_YEARS| `record.persona[principal=true].age.original` |
-Military Regiment|PR_REGIMENT| `record.persona[].characteristic[type=military_regiment].original`| as of 7/27/11, CharacteristicType.military_regiment needs to be added.
-Military Service Branch|PR_MILITARY_UNIT| `record.persona[].characteristic[type=military_service_branch].original`| as of 7/27/11, CharacteristicType.military_service_branch needs to be added. |
-Company or Battery|PR_COMPANY| `record.persona[].characteristic[type=military_company].original`| as of 7/27/11, CharacteristicType.military_company needs to be added.
+Military Regiment|PR_REGIMENT| `record.persona[].characteristic[type=military_regiment].original`| 
+Military Service Branch|PR_MILITARY_UNIT| `record.persona[].characteristic[type=military_service_branch].original`| 
+Company or Battery|PR_COMPANY| `record.persona[].characteristic[type=military_company].original`| 
 Military Service Location|PR_MILITARY_SERVICE_LOCATION| `record.event[type=military_service].place.original`|
 Death Date|PR_DEATH_DATE| `record.event[type=death].date.original`|
 Death Place|PR_DEATH_PLACE| `record.event[type=death].place.original`|
@@ -463,9 +463,9 @@ Event|EVENT_TYPE|`record.event[primary=true].type`| when producing a record from
 Event Date|EVENT_DATE|`record.event[primary=true].date.original`|
 Event Place|EVENT_PLACE| `record.event[primary=true].place.original` |
 Age|PR_AGE_IN_YEARS| `record.persona[principal=true].age.original` |
-Military Regiment|PR_REGIMENT| `record.persona[].characteristic[type=military_regiment].original`| as of 7/27/11, CharacteristicType.military_regiment needs to be added.
-Military Service Branch|PR_MILITARY_UNIT| `record.persona[].characteristic[type=military_service_branch].original`| as of 7/27/11, CharacteristicType.military_service_branch needs to be added. |
-Company or Battery|PR_COMPANY| `record.persona[].characteristic[type=military_company].original`| as of 7/27/11, CharacteristicType.military_company needs to be added.
+Military Regiment|PR_REGIMENT| `record.persona[].characteristic[type=military_regiment].original`| 
+Military Service Branch|PR_MILITARY_UNIT| `record.persona[].characteristic[type=military_service_branch].original`| 
+Company or Battery|PR_COMPANY| `record.persona[].characteristic[type=military_company].original`| 
 Military Service Location|PR_MILITARY_SERVICE_LOCATION| `record.event[type=military_service].place.original`|
 Estimated Birth Year|PR_ESTIMATED_BIRTH_YEAR| `record.event[type=birth].date.part[type=year].normalized` | use `interpreted` instead of `normalized` if done by a user
 Other Name(s)|OTHER_NAMES| `record.persona[principal=true].name[type=other].original` |
