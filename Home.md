@@ -33,24 +33,21 @@ Consider the depiction above, illustrating how GEDCOM X can be used to facilitat
 Information on an ancestor can be gathered from multiple sources. The depiction above shows three (of the many) possibilities:
 a publication, a photo, and a census. Note the important distinction between the real, physical manifestation of the sources
 and their digital representation. The GEDCOM X domain refers to the former as _physical artifacts_ and the latter as
-_sources_.
+_digital artifacts_.
 
-To make a source useful to genealogical software, there are three different sets of data that can be represented digitally. These
-three sets of data make up the definition of a _source_ in GEDCOM X:
+Both physical artifacts and digital artifacts can be cited as sources for genealogical data. And sources can, in turn, cite
+other sources as the "source of the source". A [JPEG](http://en.wikipedia.org/wiki/Jpeg) image of a birth certificate, for example,
+can cite the certificate itself (the physical artifact) as its source. The concept of the "source of the source" is important to
+measuring the validity and accuracy of genealogical data.
 
-1. The media for the source
-2. The metadata of the source
-3. The contents of the source
-
-The _media_ for the source is the raw digitized version of the physical artifact. This is most often a digital image of a book, census or photo,
-but it could also be an audio or video file.
+GEDCOMX specifies a model for describing a source in terms of its _metadata_ and for transcribing the _contents_ of the source.
 
 The _metadata_ of the source is data "about" the source. Metadata includes things like the title, publisher, publication date, author,
-and (especially important to genealogical research) the bibliographic citation for the source. GEDCOM X uses the
+and (especially important to genealogical research) the bibliographic citation for the source. GEDCOM X uses the terms defined by the
 [[Dublin Core Metadata Initiative|http://dublincore.org/]] to define standard source metadata. The blue elements in the illustration above
 represent the source metadata.
 
-The process of making the contents of the source available is called _indexing_. For example, if the source is a census that lists
+The process of making the _contents_ of the source available is called _indexing_. For example, if the source is a census that lists
 a John Smith born January 1, 1880 then the result of _indexing_ the source will be a piece of structured digital data called a _record_
 that specifies a _persona_ with a name "John Smith" and a birth event with "January 1, 1880" as the text of the date.  Technically, the
 _record_ is also data "about" the source (and hence can be considered source "metadata") but it's useful to distinguish it as a special

@@ -7,6 +7,8 @@ To get started with development using the record model, see the [[developers gui
 
 To see some examples of how to create structured record data for common records, see [[Record Mappings]].
 
+To understand the difference between a _record_ and a _source_, see the answer to the question in the [[FAQ]].
+
 Namespaces
 ----------
 
@@ -25,5 +27,5 @@ record data.
 Open Issues
 -----------
 
-The open issues for the record profile are managed on the [GitHub issue tracker](https://github.com/FamilySearch/gedcomx/issues?labels=record+profile&state=open)
+The open issues for the record profile are managed on the [GitHub issue tracker](https://github.com/FamilySearch/gedcomx/issues?labels=record&state=open)
 

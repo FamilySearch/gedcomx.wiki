@@ -35,3 +35,9 @@ Managed Libraries
 We anticipate there will soon be a set of open-source github projects that will build on top
 of the generated libraries and provide additional functionality for things such as invoking
 remote operations and writing/reading the GEDCOM X file format.
+
+For now, there's only one:
+
+Project|Description
+-------|-----------
+[gedcomx-fileformat-java](https://github.com/FamilySearch/gedcomx-fileformat-java)|Java library for writing and reading the [[GEDCOM X File Format|File Format]].

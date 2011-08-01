@@ -23,4 +23,4 @@ conclusion data.
 Open Issues
 -----------
 
-Open issues for the conclusion profile are managed on the [GitHub issue tracker](https://github.com/FamilySearch/gedcomx/issues?labels=conclusion+profile&state=open)
+Open issues for the conclusion profile are managed on the [GitHub issue tracker](https://github.com/FamilySearch/gedcomx/issues?labels=conclusion&state=open)

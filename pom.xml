@@ -13,6 +13,7 @@
     <gollum.site.sh>${basedir}/gollum-site.sh</gollum.site.sh>
     <env.label>localhost</env.label>
     <gae.version>1.5.1</gae.version>
+    <gedcomx.version>0.3.0.BUILD-SNAPSHOT</gedcomx.version>
   </properties>
 
   <dependencies>
@@ -39,28 +40,28 @@
     <dependency>
       <groupId>org.gedcomx</groupId>
       <artifactId>gedcomx-source-www</artifactId>
-      <version>0.2.0.RELEASE</version>
+      <version>${gedcomx.version}</version>
       <scope>compile</scope>
     </dependency>
 
     <dependency>
       <groupId>org.gedcomx</groupId>
       <artifactId>gedcomx-record-www</artifactId>
-      <version>0.2.0.RELEASE</version>
+      <version>${gedcomx.version}</version>
       <scope>compile</scope>
     </dependency>
 
     <dependency>
       <groupId>org.gedcomx</groupId>
       <artifactId>gedcomx-conclusion-www</artifactId>
-      <version>0.2.0.RELEASE</version>
+      <version>${gedcomx.version}</version>
       <scope>compile</scope>
     </dependency>
 
     <dependency>
       <groupId>org.gedcomx</groupId>
       <artifactId>gedcomx-metadata</artifactId>
-      <version>0.2.0.RELEASE</version>
+      <version>${gedcomx.version}</version>
       <scope>compile</scope>
     </dependency>
   </dependencies>
@@ -160,7 +161,7 @@
           <dependency>
             <groupId>org.gedcomx</groupId>
             <artifactId>enunciate-gedcomx-support</artifactId>
-            <version>0.2.0.RELEASE</version>
+            <version>${gedcomx.version}</version>
           </dependency>
         </dependencies>
         <configuration>

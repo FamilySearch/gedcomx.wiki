@@ -27,7 +27,7 @@ providers, like an online web application.
 
 GEDCOM X is designed to continue to meet the requirements accounted by legacy GEDCOM. This means GEDCOM X
 will provide support for genealogical conclusion data and a file format. But GEDCOM X expands on the original
-scope of legacy GEDCOM to provide support for concepts such as:
+scope of legacy GEDCOM to include concepts such as:
 
 * indexed record data
 * sources and citations
@@ -61,8 +61,8 @@ Not everybody is interested in the entire scope of GEDCOM X. So the GEDCOM X sta
 is divided into distinct components called "profiles". Each profile is designed to meet the needs
 of a well-defined set of related requirements.
 
-For example, record data is defined by the _GEDCOM X Record Profile_, conclusion data is defined
-by the _GEDCOM X Conclusion Profile_, and search data is defined by the _GEDCOM X Search Profile_.
+For example, record data is defined by the [[GEDCOM X Record Profile|Record Profile]], conclusion data is defined
+by the [[GEDCOM X Conclusion Profile|Conclusion Profile]], and search data is defined by the _GEDCOM X Search Profile_.
 By breaking the standard into separate profiles, GEDCOM X is aligned with the principle of
 [[separation of concerns|http://en.wikipedia.org/wiki/Separation_of_concerns]] that is critical to the
 sustainability of a complex system.

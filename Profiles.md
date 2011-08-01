@@ -9,11 +9,11 @@ namespace to another. Each profile depends on a set of namespaces, and namespace
 
 *   [[Record Profile]]
 
-    The record profile models genealogical data as is transcribed from a record.
+    The record profile models genealogical data as is transcribed (i.e. indexed) from an artifact.
 
 *   [[Source Profile]]
 
-    The source profile models genealogical sources.
+    The source profile defines the model for describing genealogical sources in a consistent way.
 
 *   [[Conclusion Profile]]
 

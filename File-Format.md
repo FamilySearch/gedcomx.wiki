@@ -6,9 +6,8 @@ a file on a file system and (2) exchanged in bulk.
 
 The File Format is designed to be robust and flexible enough to be able to encode a broad set of types of
 genealogical data, including [[record|Record Profile]], [[source|Source Profile]], and [[conclusion|Conclusion Profile]]
-data--and the [[metadata|Metadata]] describing such data--as well as binary data like images, audio, or video files.
-Extensibility to the File Format is also provided, allowing for future (or otherwise unrecognized) types of genealogical
-data to be included in the file.
+data, as well as binary data like images, audio, or video files. Extensibility to the File Format is also provided, allowing
+for future (or otherwise unrecognized) types of genealogical data to be included in the file.
 
 The GEDCOM X File Format is an extension of the [[Multipurpose Internet Mail Extensions|http://en.wikipedia.org/wiki/MIME]]
 (MIME) standard as specified by [[RFC 2045|http://tools.ietf.org/html/rfc2045]]. This allows files to be reasonably

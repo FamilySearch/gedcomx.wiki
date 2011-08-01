@@ -6,8 +6,8 @@
 Introduction
 ------------
 
-The GEDCOM X record model provides the data structures that are used for defining the _content_ of a source
-record. For example, a census that lists a John Smith born January 1, 1880 can be _indexed_ to result in structured data
+The GEDCOM X record model provides the data structures that are used for defining the _content_ of an artifact.
+For example, a census that lists a John Smith born January 1, 1880 can be _indexed_ to result in structured data
 called a _record_ that specifies a _persona_ with a name "John Smith" and a birth event with "January 1, 1880" as the
 text of the date.
 
@@ -22,8 +22,8 @@ To see it closer, click on the image.
 The Record
 ----------
 
-The basic building block of the contents of a source is a _record_. The definition of the boundaries of a record is intentionally
-left loose to allow enough flexibility to index a wide variety of sources. For example, a birth certificate might be indexed
+The basic building block of the contents of an artifact is a _record_. The definition of the boundaries of a record is intentionally
+left loose to allow enough flexibility to index a wide variety of artifacts. For example, a birth certificate might be indexed
 to a single record while a census would be indexed to thousands of records.
 
 A record consists of _fields_ that are grouped into logical structures. Thes include _events_ in which _personas_ play a _role_ and
