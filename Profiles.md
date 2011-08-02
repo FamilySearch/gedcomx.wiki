@@ -13,7 +13,12 @@ namespace to another. Each profile depends on a set of namespaces, and namespace
 
 *   [[Source Profile]]
 
-    The source profile defines the model for describing genealogical sources in a consistent way.
+    The source profile defines the model for describing and referencing genealogical sources in a clear and consistent way.
+
+*   [[Metadata Profile]]
+
+    The metadata profile defines the model for describing genealogical resources using common metadata standards
+    like [RDF](http://www.w3.org/TR/2004/REC-rdf-primer-20040210/#rdfxml) and [Dublin Core](http://dublincore.org/).
 
 *   [[Conclusion Profile]]
 

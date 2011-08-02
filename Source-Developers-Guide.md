@@ -29,13 +29,19 @@ The Source Description
 ----------------------
 
 The basic entity for modeling the description of a source is the [source description](namespaces/gxs_el_sourceDescription.html).
-A `source description` is created when an artifact that doesn't carry its own source metadata is cited as a source. Such a
-description should have a [type](namespaces/gxt_sourceType.html) of `physical_artifact` if it doesn't have an online presence
-or, if it _does_ have an online presence, it should have a [type](namespaces/gxt_sourceType.html) of `digital_artifact` and
+A `source description` can be created when an artifact that doesn't carry its own source metadata is cited as a source. Such a
+description should have a [type](namespaces/gxt_sourceType.html) of `physical_artifact` if it doesn't have an online presence.
+If it _does_ have an online presence, it should have a [type](namespaces/gxt_sourceType.html) of `digital_artifact` and
 the `about` attribute of the description should be populated with the URI of the source.
 
 Note that the `source description` defines an attribute named `sources` of type `source reference` which should be used to model
 the concept of the "source of the source", which is important to determine the validity and accuracy of genealogical data.
+
+Note also that most of the definition `source description` is a subset of the definition of the [Dublin Core Metadata
+Description](namespaces/dcterms_dublinCoreMetadata.html) specified in the [[Metadata Profile]]. The two definitions could be used
+as alternate representations of the same resource. The redundancy is noted, but the definition of a `source description` is
+considered useful because it is significantly easier to consume and conforms to the style and principles of the GEDCOM X
+standard.
 
 Referencing Sources
 -------------------

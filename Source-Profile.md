@@ -1,4 +1,4 @@
-The source profile defines the model for describing genealogical sources in a consistent way.
+The source profile defines the model for describing and referencing genealogical sources in a clear and consistent way.
 
 Developers Guide
 ----------------
