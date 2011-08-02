@@ -10,6 +10,14 @@ The GEDCOM X conclusion model provides the data structures that are used for mak
 most common uses of the conclusion model is to build a pedigree. The GEDCOM X conclusion model is designed to encourage
 sound conclusions based on strong evidence.
 
+Data Model
+----------
+
+The following is a [[UML|http://en.wikipedia.org/wiki/Unified_Modeling_Language]] diagram of the conclusion model.
+To see it closer, click on the image.
+
+<a href="conclusion-uml.png"><img src="conclusion-uml.png" width="800" alt="Conclusion UML"/></a>
+
 The Entities
 ------------
 

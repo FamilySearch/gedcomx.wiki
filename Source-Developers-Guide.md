@@ -17,6 +17,14 @@ is used to _describe_ a source in terms of its metadata (e.g. title, bibliograph
 object is used primarily to describe sources that don't carry their own metadata in digital form such as a physical artifact
 or an image on somebody's website.
 
+Data Model
+----------
+
+The following is a [[UML|http://en.wikipedia.org/wiki/Unified_Modeling_Language]] diagram of the source model.
+To see it closer, click on the image.
+
+<a href="source-uml.png"><img src="source-uml.png" width="800" alt="Source UML"/></a>
+
 The Source Description
 ----------------------
 
