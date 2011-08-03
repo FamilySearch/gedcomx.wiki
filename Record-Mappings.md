@@ -1,13 +1,9 @@
 Here are some common records and how their most common fields map to a [record](namespaces/gxr_record.html).
 
-The mapping uses a [XPath](http://www.w3.org/TR/xpath/)-like syntax to denote the mapping to the data structure.
-
-"Field Id" is to be considered as a suggestion. Remember that "field id" is different from the id of the data.
-
 Birth, Baptism, or Christening Records
 --------------------------------------
 
-Field | Field Id | Mapping | Notes
+Field | Label | Mapping | Notes
 ------|----------|---------|------
 Name | PR_NAME | `record.persona[principal=true].name[type=name].original` |
 Also Known As|PR_NAME_AKA| `record.persona[principal=true].name[type=also_known_as].original` |
