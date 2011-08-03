@@ -60,4 +60,4 @@ to an instance of `source description`, but it could also resolve to the actual 
 Source references may be "qualified", or narrowed to point to a particular "piece" of the source. An example of a qualified source
 reference is a bounding box on an image. The `source reference` object defines a `qualifiers` attribute which simply defines a set
 of name-value pairs defining the qualifiers. Known qualifier names are specified by the
-[source qualifier property](namespaces/gxs_sourceQualifierProperty.html) enumeration.
+[source qualifier attribute](namespaces/gxs_sourceQualifierAttribute.html) enumeration.
