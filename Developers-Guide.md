@@ -8,9 +8,12 @@ Introduction
 
 This developers guide is designed to give an introduction to the patterns, conventions, and best practices
 for developers producing and consuming the data defined by GEDCOM X. If you're looking for the developer documentation
-for a specific namespace or profile, those guides are found in a separate space, associated with the profile
-you're interested in. See [[Profiles]] or [Namespaces](namespaces/index.html) for more specifics. If you want
-to get your hands on some actual code, refer to the [[code documentation|Code]].
+for a specific namespace or profile, that's here:
+
+* [[Record Developers Guide]]
+* [[Source Developers Guide]]
+* [[Metadata Developers Guide]]
+* [[Conclusion Developers Guide]]
 
 XML vs. JSON
 ------------
