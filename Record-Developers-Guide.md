@@ -26,7 +26,7 @@ The basic building block of the contents of an artifact is a _record_. The defin
 left loose to allow enough flexibility to index a wide variety of artifacts. For example, a birth certificate might be indexed
 to a single record while a census would be indexed to thousands of records.
 
-A record consists of _fields_ that are grouped into logical structures. Thes include _events_ in which _personas_ play a _role_ and
+A record consists of _fields_ that are grouped into logical structures. These include _events_ in which _personas_ play a _role_ and
 are connected to other personas via _relationships_. For details about the structure of record and to see an example of the
 record in XML and JSON, see the [Record Data Type](namespaces/gxr_record.html).
 
@@ -49,8 +49,8 @@ For more information about persistent identifiers, see the [[general developers 
 
 ### Linking to Sources ###
 
-Records refer to the media from which they were indexed. This is done using [source references](namespaces/gxs_sourceReference.html).
-For more information on data references, see the [[general developers guide|Developers Guide]].
+Records refer to the media from which they were indexed. This is done using [resource references](namespaces/gxr_resourceReference.html).
+For more information on resource references, see the [[general developers guide|Developers Guide]].
 
 Record Collections
 ------------------

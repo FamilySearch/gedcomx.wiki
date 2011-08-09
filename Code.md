@@ -3,15 +3,14 @@ Canonical Java Code
 
 As specified on [[the community page|Community]], the GEDCOM X data model, schemas,
 and interfaces are defined in [[Java|http://en.wikipedia.org/wiki/Java_%28programming_language%29]].
-Access to these definitions is through GitHub at
-[[FamilySearch/gedcomx|https://github.com/FamilySearch/gedcomx]].
+Access to these definitions is through GitHub at [[FamilySearch/gedcomx|https://github.com/FamilySearch/gedcomx]].
 
 These Java libraries are built and published by [[CloudBees|http://cloudbees.com/]] using
 [[Maven|http://maven.apache.org/]]. The official Maven repositories are also hosted by
 [[CloudBees|http://cloudbees.com/]] ([[release|https://repository-gedcom.forge.cloudbees.com/release/]],
 [[snapshot|https://repository-gedcom.forge.cloudbees.com/snapshot/]]). The
 [[JavaDocs|http://en.wikipedia.org/wiki/Javadoc]] for the Java API are published to
-[[the static site|http://x.gedcom.cloudbees.net/java/apidocs]].
+[[the static site|http://www.gedcomx.org/java/apidocs]].
 
 Generated Libraries
 -------------------

@@ -3,8 +3,10 @@ Quick Links
 
 * [[Home|http://gedcomx.org/Home]]
 * [[Official Repository|https://github.com/FamilySearch/gedcomx]]
+* [Blog](http://familysearch.github.com/gedcomx/atom.xml)
 * [[Wiki|https://github.com/FamilySearch/gedcomx/wiki]]
 * [[Issue Tracker|https://github.com/FamilySearch/gedcomx/issues]]
+* [Calendar](http://www.google.com/calendar/embed?src=gedcomx.org_j2q5ncshhtou4fed3mdgrbrpe4%40group.calendar.google.com&ctz=UTC)
 
 Getting Started
 ---------------
@@ -37,11 +39,10 @@ that is used to schedule meetings and other events, available in
 and [HTML](http://www.google.com/calendar/embed?src=gedcomx.org_j2q5ncshhtou4fed3mdgrbrpe4%40group.calendar.google.com&ctz=UTC) formats.
 
 If you feel like you need to ask a question, try submitting a question to [stackoverflow using tag "gedcomx"] (http://stackoverflow.com/questions/tagged/gedcomx)
-or tweet hashtag "#gedcomx".
+or tweet at "#gedcomx".
 
-We don't have a mailing list. At least, not yet. We just haven't needed one yet. If you feel like you'd
-like to take a stab at convincing us that we need one, leave your comment on issue
-[#42](https://github.com/FamilySearch/gedcomx/issues/42)
+We don't have a mailing list. At least, not yet. We just haven't needed one yet. If you feel like you'd like to take a stab
+at convincing us that we need one, leave your comment on [issue #42](https://github.com/FamilySearch/gedcomx/issues/42)
 
 GEDCOM X Development Platform
 -----------------------------

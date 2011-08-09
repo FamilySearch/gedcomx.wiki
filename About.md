@@ -9,9 +9,9 @@ service (SaaS) offerings, and social networking applications, the legacy GEDCOM 
 going to cut it anymore.
 
 Up through 2010, FamilySearch (who owns the GEDCOM trademark and governs the standard) had been
-busy with other important things (like online access to their huge collection of records). But
-around 2010 a lot of notable events (including the sprouting of some impressive standardization
-efforts) came together to raise the priority of a new GEDCOM. By the end of
+busy with other important things, like online access to their huge collection of records. But
+around 2010 a lot of notable events--including the sprouting of some impressive standardization
+efforts--came together to raise the priority of a new GEDCOM. By the end of
 [[RootsTech|http://rootstech.org/]] 2011, it became clear that the community needed
 something new...
 
@@ -62,9 +62,9 @@ is divided into distinct components called "profiles". Each profile is designed 
 of a well-defined set of related requirements.
 
 For example, record data is defined by the [[GEDCOM X Record Profile|Record Profile]], conclusion data is defined
-by the [[GEDCOM X Conclusion Profile|Conclusion Profile]], and search data is defined by the _GEDCOM X Search Profile_.
-By breaking the standard into separate profiles, GEDCOM X is aligned with the principle of
-[[separation of concerns|http://en.wikipedia.org/wiki/Separation_of_concerns]] that is critical to the
+by the [[GEDCOM X Conclusion Profile|Conclusion Profile]], and the standard way to search genealogical data is specified
+by the _GEDCOM X Search Profile_. By breaking the standard into separate profiles, GEDCOM X is aligned with the
+principle of [[separation of concerns|http://en.wikipedia.org/wiki/Separation_of_concerns]] that is critical to the
 sustainability of a complex system.
 
 To read about the different GEDCOM X profiles, [[see the profile documentation|Profiles]].

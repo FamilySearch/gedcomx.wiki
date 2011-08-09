@@ -11,10 +11,6 @@ namespace to another. Each profile depends on a set of namespaces, and namespace
 
     The record profile models genealogical data as is transcribed (i.e. indexed) from an artifact.
 
-*   [[Source Profile]]
-
-    The source profile defines the model for describing and referencing genealogical sources in a clear and consistent way.
-
 *   [[Metadata Profile]]
 
     The metadata profile defines the model for describing genealogical resources using common metadata standards

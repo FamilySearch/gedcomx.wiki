@@ -19,7 +19,7 @@ With the arrival of the Internet and the World Wide Web, genealogists are using 
 * Identify contradictory evidence and alternate theories
 * Share and collaborate on genealogy work
 
-GEDCOM X is the industry standard for facilitating each of these activities.
+GEDCOM X is the industry standard for facilitating these activities.
 
 The Conceptual Model
 --------------------
@@ -31,7 +31,7 @@ Consider the depiction above, illustrating how GEDCOM X can be used to facilitat
 ### Sources and Records ###
 
 Information on an ancestor can be gathered from multiple sources. The depiction above shows three (of the many) possibilities:
-a publication, a photo, and a census. Note the important distinction between the real, physical manifestation of the sources
+a book, a photo, and a census. Note the important distinction between the real, physical manifestation of the sources
 and their digital representation. The GEDCOM X domain refers to the former as _physical artifacts_ and the latter as
 _digital artifacts_.
 
@@ -57,23 +57,23 @@ The green elements in the illustration above represent the record data.
 
 ### Conclusions ###
 
-Genealogical conclusions should be based on sound evidence supported by properly-cited sources. The source _metadata_ can can be used to properly
-cite the evidence for conclusion data and to support the genealogical proof standard. The _record_ data can be used to supply
-conclusion data and to measure its validity. The conclusion data is represented in red above.
+Genealogical conclusions should be based on sound evidence supported by properly-cited sources. The source _metadata_ can can be 
+used to properly cite the evidence for conclusion data and to support the genealogical proof standard. The _record_ data can be 
+used to supply conclusion data and to measure its validity. The conclusion data is represented in red above.
 
 GEDCOM X Profiles
 -----------------
 
 Not everybody is interested in the entire scope of GEDCOM X. So the GEDCOM X standard
 is divided into distinct components called "profiles". Each profile is designed to meet the needs
-of a well-defined set of related requirements. The depiction above illustrates three distinct
-GEDCOM X profiles: the _GEDCOM X Record Profile_ in green, the _GEDCOM X Conclusion Profile_ in red,
-and the _GEDCOM X Source Profile_ in blue. It also illustrates that profiles can reference
-other profiles.
+of a well-defined set of related requirements. The depiction above illustrates two distinct
+GEDCOM X profiles: the [[Record Profile]] in green and the [[Conclusion Profile]] in red.
+The blue pieces are already defined by the [Dublin Core Metadata Initiative](http://dublincore.org/).
 
-There are other GEDCOM X profiles not depicted above. For example, search data is defined by the
-_GEDCOM X Search Profile_ and attribution data is defined by the _GEDCOM X Attribution Profile_.
-To read about the different GEDCOM X profiles, [[see the profile documentation|Profiles]].
+There are other GEDCOM X profiles not depicted above. For example, the standard way to search 
+genealogical data is specified by the _Search Profile_ and the standard way to create and edit
+conclusion via the World Wide Web is specified by the _Conclusion WWW Profile_. To read about the 
+different GEDCOM X profiles, [[see the profile documentation|Profiles]].
 
 Getting Started
 ---------------

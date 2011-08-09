@@ -26,24 +26,19 @@ and relationships consist of conclusions. Examples of conclusions are names, eve
 structure of person and to see an example of the person in XML and JSON, see the [Person Data Type](namespaces/gxc_person.html).
 Likewise for [relationship](namespaces/gxc_relationship.html).
 
-### Person-Relationship References ###
-
-Relationships specify their persons via [person reference](namespaces/gxc_personReference.html). Likewise, persons specify their
-relationships via the [relationship reference](namespaces/gxc_relationshipReference.html). Having references on both entities
-provides for the possibility of data integrity violations. For example, a person could reference a relationship to which that person
-does not belong. In the case of such a violation, the person reference on the relationship should be considered the canonical data.
-
 Source References
 -----------------
 
-Conclusions should be supported by strong evidence. Persons and relationships link to sources via [source references](namespaces/gxs_sourceReference.html).
-For more information on data references, see the [[general developers guide|Developers Guide]].
+Conclusions should be supported by strong evidence. Persons and relationships link to sources via
+[resource references](namespaces/gx_resourceReference.html). For more information on data references, see the
+[[general developers guide|Developers Guide]].
 
 Attribution
 -----------
 
-Each conclusion supports the notion of attribution, allowing for a link to the contributor of the conclusion and an explanation
-as to the reason for making the conclusion. For more information about an attribution, see the [Attribution Data Type](namespaces/gxa_attribution.html).
+Each conclusion supports the notion of attribution, allowing for a link to the contributor of the conclusion and
+an explanation as to the reason for making the conclusion. For more information about an attribution, see the
+[Attribution Data Type](namespaces/gxa_attribution.html).
 
 Record Collections
 ------------------

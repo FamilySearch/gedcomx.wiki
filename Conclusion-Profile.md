@@ -8,17 +8,21 @@ To get started with development using the conclusion model, see the [[developers
 Namespaces
 ----------
 
-The conclusion profile depends on the [conclusion namespace](namespaces/gxc.html), where the conclusion
-data model is defined.
+* [conclusion namespace](namespaces/gxc.html)
 
-The conclusion data model depends on the [common namespace](namespaces/gx.html) and the [types namespace](namespaces/gxt.html)
-to define the extension points, alternate ids, and types of conclusion data.
+  The definition of the model for conclusion data.
 
-The conclusion data model also depends on the [attribution namespace](namespaces/gxa.html) to specify attribution
-for the conclusion data.
+* [common namespace](namespaces/gx.html)
 
-The conclusion data model also depends on the [source namespace](namespaces/gxs.html) to define the sources of the
-conclusion data.
+  The definition of extension points, alternate ids, and resource references.
+
+* [types namespace](namespaces/gxt.html)
+
+  The enumerations of known types of conclusion data.
+
+* [attribution namespace](namespaces/gxa.html)
+
+  The definition of attribution for conclusion data.
 
 Open Issues
 -----------

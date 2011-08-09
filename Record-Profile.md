@@ -12,17 +12,22 @@ To understand the difference between a _record_ and a _source_, see the answer t
 Namespaces
 ----------
 
-The record profile depends on the [record namespace](namespaces/gxr.html), where the record
-data model is defined.
+* [record namespace](namespaces/gxr.html)
 
-The record data model depends on the [common namespace](namespaces/gx.html) and the [types namespace](namespaces/gxt.html)
-to define the extension points, alternate ids, and types of record data.
+  The definition of the model for record data.
 
-The record data model also depends on the [attribution namespace](namespaces/gxa.html) to specify attribution
-for the record data.
+* [common namespace](namespaces/gx.html)
 
-The record data model also depends on the [source namespace](namespaces/gxs.html) to define the sources of the
-record data.
+  The definition of extension points, alternate ids, and resource references.
+
+* [types namespace](namespaces/gxt.html)
+
+  The enumerations of known types of record data.
+
+* [attribution namespace](namespaces/gxa.html)
+
+  The definition of attribution for record data.
+
 
 Open Issues
 -----------

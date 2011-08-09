@@ -13,7 +13,7 @@ See [[File Format]].
 
 **How do I contribute? What if GEDCOM X is missing something?**
 
-Have you seen the [[community documentation|Community]]?
+Have you checked out the [[community documentation|Community]]?
 
 **What licenses govern GEDCOM X?**
 
@@ -22,18 +22,19 @@ a [[Creative Commons Attribution-ShareAlike 3.0 Unported License|http://creative
 
 **What's the governance model for GEDCOM X?**
 
-The standard is currently being governed by [[FamilySearch|http://familysearch.org]], but it's really being driven by
-[[the community|Community]]. The licenses are open and the process is transparent, and we readily
-[[invite any feedback|https://github.com/FamilySearch/gedcomx/issues]] you may have about the governance model.
+The project is being managed in an [open source](http://en.wikipedia.org/wiki/Open_source) manner with
+requirements and contributions being provided by [[the community|Community]]. The licenses are open and the process is 
+transparent, and [[feedback|https://github.com/FamilySearch/gedcomx/issues]] is readily invited. 
+[FamilySearch](http://familysearch.org) is the current admin for the project.
 
-**What if FamilySearch drops the ball again and lets GEDCOM X go stagnant?**
+**What if GEDCOM X goes stagnant like all the other standards efforts?**
 
-It won't.
+It won't. GEDCOM X already has significant adoption from major industry leaders and developers.
 
 **But what if it does?**
 
-Well, the licenses are open. I guess you could fork the project. But you couldn't use the name "GEDCOM", and you'd want
-to seriously consider the danger of community fragmentation.
+Well, the licenses are open; you could fork the project. But you'd want to seriously consider the 
+danger of community fragmentation.
 
 **What's up with the name "GEDCOM X"?**
 
@@ -65,14 +66,11 @@ what is citing it as a source. For example, an online image isn't considered a "
 data that cites it as such.
 
 You'll soon notice that there is no object named "source" in the GEDCOM X model because a source can take the
-form of many different things. There _is_ an object named [source description](namespaces/gxs_el_sourceDescription.html) which
-is used to _describe_ a source in terms of its metadata (e.g. title, bibliographic citation, etc.). The `source description`
-object is used primarily to describe sources that don't carry their own metadata in digital form such as a physical artifact
-or an image on somebody's website.
+form of many different things. To refer to a source that doesn't carry its own metadata--such as a physical
+artifact or an image on a third-party website--a _description_ of the source can be created using common metadata standards
+like [Dublin Core](http://dublincore.org/).
 
 A `record` in the GEDCOM X model is a special type of _digital artifact_ that describes the contents of another artifact. A
 record is the result of _indexing_. One of the primary purposes of the `record` is to be referenced as a source of genealogical
-data, so many of it's fields overlap with that of the `source description` object (e.g. title, biliographic citation, etc.).
-But `record` is not an instance of `source description` it is its own entity, managed under different lifecycle and processes.
-Like other artifacts, a `record` doesn't become a source until it is cited as such. While it isn't unthinkable to create a
-`source description` for a `record`, it generally isn't necessary because a `record` carries its own source metadata.
+data, so part of its definition is the metadata needed to cite it as a source. Like other artifacts, a `record` doesn't become
+a source until it is cited as such.
