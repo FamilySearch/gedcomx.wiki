@@ -68,7 +68,8 @@ Not everybody is interested in the entire scope of GEDCOM X. So the GEDCOM X sta
 is divided into distinct components called "profiles". Each profile is designed to meet the needs
 of a well-defined set of related requirements. The depiction above illustrates two distinct
 GEDCOM X profiles: the [[Record Profile]] in green and the [[Conclusion Profile]] in red.
-The blue pieces are already defined by the [Dublin Core Metadata Initiative](http://dublincore.org/).
+The definition of the blue pieces is defined by the [[Metadata Profile]] using common standards
+such as [Dublin Core](http://dublincore.org/).
 
 There are other GEDCOM X profiles not depicted above. For example, the standard way to search 
 genealogical data is specified by the _Search Profile_ and the standard way to create and edit

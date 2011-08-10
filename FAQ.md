@@ -74,3 +74,7 @@ A `record` in the GEDCOM X model is a special type of _digital artifact_ that de
 record is the result of _indexing_. One of the primary purposes of the `record` is to be referenced as a source of genealogical
 data, so part of its definition is the metadata needed to cite it as a source. Like other artifacts, a `record` doesn't become
 a source until it is cited as such.
+
+**Why does GEDCOM X define two separate models for _record_ data and _conclusion_ data?**
+
+todo: answer

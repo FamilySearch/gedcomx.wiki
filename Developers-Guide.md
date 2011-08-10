@@ -11,9 +11,8 @@ for developers producing and consuming the data defined by GEDCOM X. If you're l
 for a specific namespace or profile, refer to one of the following:
 
 * [[Record Developers Guide]]
-* [[Source Developers Guide]]
-* [[Metadata Developers Guide]]
 * [[Conclusion Developers Guide]]
+* [[Metadata Developers Guide]]
 
 XML vs. JSON
 ------------
@@ -122,6 +121,64 @@ referencing its personas, all within the context of a record:
 
 For more information about URIs and resource references, a good reference is 
 [Architecture of the World Wide Web, Volume One, Section 2.2](http://www.w3.org/TR/webarch/#id-resources)
+
+Source References
+-----------------
+
+Referencing sources is so fundamental to genealogy that _source references_ merit special attention.
+A _source reference_ is a _resource reference_ in which the referenced resource is being cited as
+a source. Source references are critical to being able to evaluate the validity of genealogical data.
+The models for both [[conclusion|Conclusion Profile]] data and [[record|Record Profile]] data use
+source references.
+
+Sources can take the form of many different types of physical and digital resources. Books, census records,
+images, sound recordings, collections, web pages, grave stones, and obituaries are all examples of potential
+sources of genealogical information. As resource references, source references identify these resources using 
+a URI. Source references may also supply information about the type of resource being cited as a source
+using the `rdf:datatype` attribute [as defined by RDF](http://www.w3.org/TR/2004/REC-rdf-concepts-20040210/#section-Datatypes-intro).
+GEDCOM X recognizes the [Dublin Core Type Vocabulary](http://dublincore.org/documents/dcmi-type-vocabulary/) to
+define valid source types and refines it by adding the following types:
+
+Type | Description
+-----|------------
+`http://gedcomx.org/types/record` | A [record](namespaces/gxr_el_record.html).
+`http://gedcomx.org/types/persona` | A [persona](namespaces/gxr_persona.html) in a record.
+`http://gedcomx.org/types/person` | A [conclusion person](namespaces/gxc_el_person.html).
+
+### Source Metadata ###
+
+Certain pieces of information are especially relevant in the proper citation of a source. These
+include things like a [publication date](http://dublincore.org/documents/dcmi-terms/#terms-issued), an
+[author](http://dublincore.org/documents/dcmi-terms/#terms-creator), a [publisher](http://dublincore.org/documents/dcmi-terms/#terms-publisher),
+and (perhaps the most relevant) the [bibliographic citation](http://dublincore.org/documents/dcmi-terms/#terms-bibliographicCitation).
+We refer to these pieces of information as source _metadata_.
+
+Some resources referenced by _source references_ may not resolve to the actual resource being cited but instead
+may resolve to a _description_ of the resource. This is especially relevant when referencing sources that do
+not have a resolvable URI such as physical books or gravestones. GEDCOM X recognizes the `RDF Description` with
+[Dublin Core Terms](http://dublincore.org/documents/dcmi-terms/) to provide a description of the resource.
+
+The [[Metadata Profile]] provides additional detail about describing resources. See also the document
+[Expressing Dublin Core metadata using the Resource Description Framework](http://dublincore.org/documents/2008/01/14/dc-rdf/)
+and note the examples in [Appendix A](http://dublincore.org/documents/2008/01/14/dc-rdf/#app-a).
+
+### Supplying Source Metadata ###
+
+Some resources supply their source metadata as part of their definition. This is true of all the GEDCOM X data
+types such as [record](namespaces/gxr_el_record.html), [persona](namespaces/gxr_persona.html), and
+[person](namespaces/gxc_el_person.html). This _may_ be true of other types of resources, depending on
+whether the resource provider supplies this metadata.
+
+Of particular note are resources that are available on the World Wide Web. [HTML](http://en.wikipedia.org/wiki/Html) web
+pages may supply source metadata using [RDFa](http://www.w3.org/TR/rdfa-in-html/). (As a sidenote, RDFa may
+also be used to supply [[conclusion|Conclusion Profile]] data and [[record|Record Profile]] data embedded into
+an HTML web page.) But even WWW resources that _don't_ have a standard means to supply source metadata as
+part of their representation (e.g. images) may supply it using [HTTP headers](http://en.wikipedia.org/wiki/List_of_HTTP_headers)
+as specified by GEDCOM X.
+
+For more information about supplying metadata using HTTP headers, see [[RDF HTTP Headers]].
+
+For more information about embedding conclusion and/or record data into HTML, see [[RDF Integration]].
 
 Enumerated QName Types
 ----------------------
