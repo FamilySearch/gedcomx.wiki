@@ -1,10 +1,10 @@
 * [[General Developers Guide|Developers Guide]]
 * [[Metadata Profile]]
+* [[GEDCOM X RDF Integration|RDF Integration]]
 * [RDF Namespace](namespaces/rdf.html)
 * [RDF Primer](http://www.w3.org/TR/2004/REC-rdf-primer-20040210/#rdfxml)
 * [Dublin Core Terms Namespace](namespaces/dcterms.html)
 * [Dublin Core Types Namespace](namespaces/dctypes.html)
-* [Dublin Core
 * [[Code]]
 
 Introduction
@@ -29,8 +29,6 @@ being described using a URI. In the case of an [rdf description](namespaces/rdf_
 `rdf:about` attribute. In the case of GEDCOM X-defined elements, the URI of the resource being described is also specified
 with an `rdf:about` attribute.
 
-todo: provide an example showing a metadata bundle with record data and rdf metadata describing the same resource and how they're correlated.
-
 The Dublin Core Metadata Description
 ------------------------------------
 
@@ -42,3 +40,42 @@ describe genealogical resources. This description is defined by the document
 The [DC Description](namespaces/dcterms_dublinCoreMetadata.html) provides elements for each of the
 [Dublin Core Terms](http://dublincore.org/documents/dcmi-terms/). Consistent with the pattern, descriptions use URIs to
 refer to other resources, including descriptions that are included in the same metadata bundle.
+
+GEDCOM X Metadata Descriptions
+------------------------------
+
+The core GEDCOM X namespaces ([types](namespaces/gxt.html), [common](namespaces/gx.html), [record](namespaces/gxr.html), 
+and [conclusion](namespaces/gxc.html)) each supply an [RDF Schema](http://www.w3.org/TR/rdf-schema/) document that defines
+the RDF model for that namespace. By defining the RDF model for GEDCOM X resources, genealogical data can be represented
+as RDF descriptions that can be bundled in an RDF Metadata Bundle. The element of each top-level resource can be used
+as a "shortcut" to define a description without explicitly specifying its type. For example, the following two metadata
+bundles are semantically identical:
+
+<pre class="prettyprint lang-xml">
+&lt;rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+            xmlns:gxr="http://gedcomx.org/record/v1/"&gt;
+  &lt;rdf:Description rdf:ID="12345"&gt;
+    &lt;rdf:type rdf:resource="http://gedcomx.org/record/v1/Record"/&gt;
+    ...
+  &lt;/rdf:Description&gt;
+&lt;/rdf:RDF&gt;
+</pre>
+
+<pre class="prettyprint lang-xml">
+&lt;rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+            xmlns:gxr="http://gedcomx.org/record/v1/"&gt;
+  &lt;gxr:record rdf:ID="12345"&gt;
+    ...
+  &lt;/gxr:record&gt;
+
+&lt;/rdf:RDF&gt;
+</pre>
+
+For details about each top-level resource, see it's [associated documentation](namespaces/index.html).
+
+
+
+
+
+
+

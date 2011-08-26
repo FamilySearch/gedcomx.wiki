@@ -41,12 +41,12 @@ GEDCOM X namespaces group types and elements into a common namespace.
 Local IDs
 ---------
 
-Some data types specify an _id_ attribute which defines a local identifier for that particular piece of data,
-used as a handle to reference it from other data. (See "Data References" below.) The _id_ attribute is
-normally named "id" and is of type [xml:ID](http://www.w3.org/TR/xmlschema-2/#ID).
+Some data types specify an `ID` attribute which defines a local identifier for that particular piece of data,
+used as a handle to reference it from other data. (See "Data References" below.) The `ID` attribute is
+defined within the `http://www.w3.org/1999/02/22-rdf-syntax-ns#` and is of type [xml:ID](http://www.w3.org/TR/xmlschema-2/#ID).
 
-Unless specified otherwise, the _id_ is only reliably unique within a well-defined context specified by the application.
-The _id_ doesn't have to be persistent (although many applications may implement it that way). For implications
+Unless specified otherwise, the `ID` is only reliably unique within a well-defined context specified by the application.
+The `ID` doesn't have to be persistent (although many applications may implement it that way). For implications
 of this, see "Data References" below.
 
 Top-Level Resources
@@ -83,44 +83,46 @@ a conclusion person references the sources that support its conclusions. However
 to data that are not top-level resources. For example, a relationship in a record resource refers to its personas that are 
 defined within the same record.
 
-A [[URI|http://en.wikipedia.org/wiki/Uniform_Resource_Identifier]] is used to reference data.
-
-The standard way to reference data is with an attribute named _href_ on the link element. In XML format, the _href_
-attribute is defined in the `http://www.w3.org/1999/xlink` namespace. For example, a conclusion person linking to its 
-sources:
+Resource references conform to the conventions established by the 
+[Resource Description Framework (RDF)](http://www.w3.org/TR/2004/REC-rdf-primer-20040210/). A 
+[[URI|http://en.wikipedia.org/wiki/Uniform_Resource_Identifier]] is used to reference resources. The URI is provided using an 
+attribute named `resource` on the reference element. In XML format, the `resource` attribute is defined in the 
+`http://www.w3.org/1999/02/22-rdf-syntax-ns#` namespace. For example, a conclusion person linking to its sources:
 
 ```xml
-<person xmlns="http://gedcomx.org/conclusion/v1" xmlns:xlink="http://www.w3.org/1999/xlink">
+<person xmlns="http://gedcomx.org/conclusion/v1" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
   ...
-  <source xlink:href="http://gedcomx.org/source/12345"/>
-  <source xlink:href="http://gedcomx.org/source/67890"/>
+  <source rdf:resource="http://gedcomx.org/source/12345"/>
+  <source rdf:resource="http://gedcomx.org/source/67890"/>
   ...
 </person>
 ```
 
-References to resources that have been assigned a _persistentId_ should use the _persistentId_ as the value of the _href_ attribute.
+References to resources that have been assigned a _persistentId_ should use the _persistentId_ as the value of the _resource_ attribute.
 References to data that do not have a _persistentId_ should be done using a URI fragment. For example, a record relationship
-referencing its personas, all within the context of a record:
+referencing its personas within the context of a record:
 
 ```xml
-<record xmlns="http://gedcomx.org/record/v1" xmlns:xlink="http://www.w3.org/1999/xlink">
+<record xmlns="http://gedcomx.org/record/v1" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
   ...
-  <persona id="12345">
+  <persona rdf:ID="12345">
     ...
   </persona>
-  <persona id="67890">
+  <persona rdf:ID="67890">
     ...
   </persona>
   <relationship>
-    <persona1 xlink:href="#12345"/>
-    <persona2 xlink:href="#67890"/>
+    <persona1 rdf:resource="#12345"/>
+    <persona2 rdr:resource="#67890"/>
   </relationship>
   ...
 </person>
 ```
 
 For more information about URIs and resource references, a good reference is 
-[Architecture of the World Wide Web, Volume One, Section 2.2](http://www.w3.org/TR/webarch/#id-resources)
+[Architecture of the World Wide Web, Volume One, Section 2.2](http://www.w3.org/TR/webarch/#id-resources). For more information
+about RDF, start with the [RDF Primer](http://www.w3.org/TR/2004/REC-rdf-primer-20040210/). For futher details about
+GEDCOM X/RDF integration, see [[RDF Integration]].
 
 Source References
 -----------------
@@ -135,7 +137,9 @@ Sources can take the form of many different types of physical and digital resour
 images, sound recordings, collections, web pages, grave stones, and obituaries are all examples of potential
 sources of genealogical information. As resource references, source references identify these resources using 
 a URI. Source references may also supply information about the type of resource being cited as a source
-using the `rdf:datatype` attribute [as defined by RDF](http://www.w3.org/TR/2004/REC-rdf-concepts-20040210/#section-Datatypes-intro).
+using the `gx:type` attribute (`gx` being the namespace prefix for the `http://gedcomx.org/v1/` namespace). The 
+`gx:type` attribute is a shortcut for the `rdf:type` element that is 
+[defined by RDF](http://www.w3.org/TR/2004/REC-rdf-concepts-20040210/#section-Datatypes-intro).
 GEDCOM X recognizes the [Dublin Core Type Vocabulary](http://dublincore.org/documents/dcmi-type-vocabulary/) to
 define valid source types and refines it by adding the following types:
 
@@ -174,11 +178,17 @@ pages may supply source metadata using [RDFa](http://www.w3.org/TR/rdfa-in-html/
 also be used to supply [[conclusion|Conclusion Profile]] data and [[record|Record Profile]] data embedded into
 an HTML web page.) But even WWW resources that _don't_ have a standard means to supply source metadata as
 part of their representation (e.g. images) may supply it using [HTTP headers](http://en.wikipedia.org/wiki/List_of_HTTP_headers)
-as specified by GEDCOM X.
+as specified by GEDCOM X, or source metadata may also be supplied by requesting an alternate representation
+(e.g. `application/rdf+xml`) of the same resource.
+
+For details about how GEDCOM X integrates into the Resource Description Framework (including information about 
+embedding conclusion and/or record data into HTML), see [[RDF Integration]].
 
 For more information about supplying metadata using HTTP headers, see [[RDF HTTP Headers]].
 
-For more information about embedding conclusion and/or record data into HTML, see [[RDF Integration]].
+For more information about requesting different representations of the same resource (i.e. "content negotiation") learn
+about [REST](http://en.wikipedia.org/wiki/Representational_State_Transfer), and note the document 
+[Best Practice Recipes for Publishing RDF Vocabularies](http://www.w3.org/TR/swbp-vocab-pub/#negotiation)
 
 Enumerated QName Types
 ----------------------
@@ -191,6 +201,10 @@ In order for the model to retain flexibility as more types are added and to prov
 the lists of enumerated types are not fixed. Instead, enumerated types are specified as [QNames](http://en.wikipedia.org/wiki/Qname).
 The `http://gedcomx.org/types` namespace is reserved for the well-known set of enumerated QName types that are defined by the GEDCOM X
 standard. Application developers can extend the set of well-known types by using QNames within a custom namespace.
+
+When QName types are supplied in data, the fully-qualified URI for the QName is used. The fully-qualified URI is simply the
+local part of the QName appended to the namespace URI of the QName. For more discussion about this concept, note the discussion
+in [RDF/XML Syntax Specification, Section 2.1](http://www.w3.org/TR/REC-rdf-syntax/#section-Syntax-intro).
 
 Extension Points
 ----------------
