@@ -44,12 +44,15 @@ Genealogical Resources
 The base type for the definition of genealogical data is the [genealogical resource](namespaces/gx_GenealogicalResource.html).
 The `GenealogicalResource` type defines support for [attribution](namespaces/gx_Attribution.html) metadata
 that supplies the means to support the [proof standard](https://wiki.familysearch.org/en/Genealogical_Proof_Standard) by
-referencing the contributor of the data and an explanation to serve as the proof statement.
+referencing the contributor of the data and an explanation (i.e. the proof statement).
 
 The `GenealogicalResource` type also specifies an `ID` attribute which defines a local identifier for that particular piece of data,
 used as a handle to reference it from other data. (See "Data References" below.) The `ID` attribute is
 defined within the `http://www.w3.org/1999/02/22-rdf-syntax-ns#` namespace and is of type 
 [xml:ID](http://www.w3.org/TR/xmlschema-2/#ID).
+
+The `GenealogicalResource` type also provides support for source references. In other words, sources are a core concept
+that is applied to all genealogical resources. For more information, see "Source References" below.
 
 Unless specified otherwise, the `ID` is only reliably unique within a well-defined context specified by the application.
 The `ID` doesn't have to be persistent (although many applications may implement it that way). For implications
