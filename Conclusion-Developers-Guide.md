@@ -23,26 +23,12 @@ The Entities
 
 The basic building blocks of the the conclusion model are the _person_ and the _relationships_ that link persons. Persons
 and relationships consist of conclusions. Examples of conclusions are names, events, and gender. For details about the
-structure of person and to see an example of the person in XML and JSON, see the [Person Data Type](namespaces/gxc_person.html).
-Likewise for [relationship](namespaces/gxc_relationship.html).
+structure of person and to see an example of the person in XML and JSON, see the [Person Data Type](namespaces/gxc_Person.html).
+Likewise for [relationship](namespaces/gxc_Relationship.html).
 
 Source References
 -----------------
 
 Conclusions should be supported by strong evidence. Persons and relationships link to sources via
-[resource references](namespaces/gx_resourceReference.html). For more information on data references, see the
+[resource references](namespaces/gx_ResourceReference.html). For more information on data references, see the
 [[general developers guide|Developers Guide]].
-
-Attribution
------------
-
-Each conclusion supports the notion of attribution, allowing for a link to the contributor of the conclusion and
-an explanation as to the reason for making the conclusion. For more information about an attribution, see the
-[Attribution Data Type](namespaces/gxa_attribution.html).
-
-Record Collections
-------------------
-
-Records can be grouped into collections. For more information about record collections, see the
-[Record Collection Data Type](namespaces/gxr_recordCollection.html). Records refer to their collections via
-[record collection reference](namespaces/gxr_recordCollectionReference.html).

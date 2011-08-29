@@ -36,14 +36,20 @@ A _data type_ is the definition for a particular piece of GEDCOM X data. For exa
 encapsulates the elements and attributes used to define a GEDCOM X persona. An _element_ definition specifies
 the element name used for an _instance_ of a data type. While the name of the _element_ often matches the
 name of its _type_, this is not always the case, and there can be more than one _element_ of the same type.
-GEDCOM X namespaces group types and elements into a common namespace.
+GEDCOM X namespaces are used to group types and elements into a common namespace.
 
-Local IDs
----------
+Genealogical Resources
+----------------------
 
-Some data types specify an `ID` attribute which defines a local identifier for that particular piece of data,
+The base type for the definition of genealogical data is the [genealogical resource](namespaces/gx_GenealogicalResource.html).
+The `GenealogicalResource` type defines support for [attribution](namespaces/gx_Attribution.html) metadata
+that supplies the means to support the [proof standard](https://wiki.familysearch.org/en/Genealogical_Proof_Standard) by
+referencing the contributor of the data and an explanation to serve as the proof statement.
+
+The `GenealogicalResource` type also specifies an `ID` attribute which defines a local identifier for that particular piece of data,
 used as a handle to reference it from other data. (See "Data References" below.) The `ID` attribute is
-defined within the `http://www.w3.org/1999/02/22-rdf-syntax-ns#` and is of type [xml:ID](http://www.w3.org/TR/xmlschema-2/#ID).
+defined within the `http://www.w3.org/1999/02/22-rdf-syntax-ns#` namespace and is of type 
+[xml:ID](http://www.w3.org/TR/xmlschema-2/#ID).
 
 Unless specified otherwise, the `ID` is only reliably unique within a well-defined context specified by the application.
 The `ID` doesn't have to be persistent (although many applications may implement it that way). For implications
@@ -54,11 +60,11 @@ Top-Level Resources
 
 Each GEDCOM X namespace normally provides a few definitions of top-level _resources_. Resource definitions are 
 _elements_ that are intended to specify the top-level, standalone, uniquely identifiable entities for the 
-namespace. Resources generally define the basic units of persistence for the namespace and as such have 
+namespace. Top-level resources generally define the basic units of persistence for the namespace and as such have 
 identifiers that are unique and consistent across the system or application that hosts them.
 
 To support migration of resources from one system to another, many resource definitions support a list of 
-[alternate ids](namespaces/gx_alternateId.html)that can be used to track their ids in other systems or applications.
+[alternate ids](namespaces/gx_AlternateId.html)that can be used to track their ids in other systems or applications.
 
 Persistent Identifiers
 ----------------------
@@ -206,24 +212,21 @@ When QName types are supplied in data, the fully-qualified URI for the QName is 
 local part of the QName appended to the namespace URI of the QName. For more discussion about this concept, note the discussion
 in [RDF/XML Syntax Specification, Section 2.1](http://www.w3.org/TR/REC-rdf-syntax/#section-Syntax-intro).
 
-Extension Points
-----------------
+Extensibility Support
+---------------------
 
-In order to provide extensibility to the GEDCOM X model, certain data types support the notion of an "extension point".
-An "extension point" is an element on a data type to which any custom element can be added. The element is usually named
-"ext". Caution should be exercised when leveraging extension points because custom elements added at the extension point
-are not guaranteed to be portable across systems or applications.
+In order to provide extensibility and forwards-compatibility to the GEDCOM X model, custom elements and attributes
+can be added to extensible data types. Caution should be exercised when leveraging extension points because custom elements 
+added at the extension point are not guaranteed to be portable across systems or applications.
 
-Consider the following example of an extension point on a name conclusion of a conclusion person:
+Consider the following example of an extension on a name conclusion of a person:
 
 ```xml
 <person xmlns="http://gedcomx.org/conclusion/v1" xmlns:fs="http://familysearch.org/v1">
   ...
   <name>
     ...
-    <ext>
-      <fs:submitter>user:abcde</fs:submitter>
-    </ext>
+    <fs:submitter>user:abcde</fs:submitter>
   </name>
   ...
 </person>
