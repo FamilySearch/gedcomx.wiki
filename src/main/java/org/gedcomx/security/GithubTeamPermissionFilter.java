@@ -16,8 +16,6 @@ import java.util.Map;
 /**
  * Filter that bases the permissions for a user on a specific github team.
  *
- * This filter doesn't work right now because github doesn't let oauth access tokens access team information.
- *
  * @author Ryan Heaton
  */
 public class GithubTeamPermissionFilter extends GithubPermissionFilter {

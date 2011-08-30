@@ -16,6 +16,7 @@ public class ExplanationPageRedirectStrategy implements RedirectStrategy {
 
   public void sendRedirect(HttpServletRequest request, HttpServletResponse response, String url) throws IOException {
     try {
+      request.getSession(true).setAttribute(GithubPermissionFilter.SAVED_REQUEST_ATTRIBUTE, request.getRequestURI());
       request.setAttribute("github-redirect-url", response.encodeRedirectURL(url));
       request.getRequestDispatcher("/github_splash.jsp").forward(request, response);
     }
