@@ -176,7 +176,7 @@ The mechanism by which this "semantic markup" is applied is [RDFa](http://www.w3
 Consider the following HTML snippet which supplies the obituary for an ancestor and applies
 semantic markup:
 
-<pre>
+<pre class="prettyprint lang-xml">
 &lt;div typeof="gxc:Person" xmlns:gxc="http://gedcomx.org/conclusion/v1/" xmlns:gxt="http://gedcomx.org/types/"&gt;
   &lt;h1 property="gxc:name"&gt;&lt;span property="gxc:primaryForm"&gt;&lt;span property="gxc:fullText"&gt;Alma Heaton&lt;/span&gt;&lt;/span&gt;&lt;/h1&gt;
 
