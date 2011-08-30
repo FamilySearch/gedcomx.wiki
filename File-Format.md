@@ -46,10 +46,11 @@ Content-Type: application/x-gedcom-record-v1+xml
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <record id="923ed09a-2ef7-4269-8729-01dfd8c75ab5"
         xmlns="http://gedcomx.org/record/v1"
-        xmlns:xlink="http://www.w3.org/1999/xlink">
+        xmlns:gx="http://gedcomx.org/v1"
+        xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
   <persistentId>https://familysearch.org/pal:/MM9.1.r/KHGK-JMV</persistentId>
   <!-- cite the image as a source for this record-->
-  <source xlink:href="cid:7cb588d7-7367-4cdf-aaa7-c2b5d0ad4ec2"/>
+  <gx:source rdf:resource="cid:7cb588d7-7367-4cdf-aaa7-c2b5d0ad4ec2"/>
 </record>
 
 --Boundary_2_404343994_1311786181077
@@ -59,7 +60,8 @@ Content-Type: application/x-gedcom-conclusion-v1+xml
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <person id="32da4363-0c38-4d65-92dc-f5209d35f91b"
         xmlns="http://gedcomx.org/conclusion/v1"
-        xmlns:xlink="http://www.w3.org/1999/xlink">
+        xmlns:gx="http://gedcomx.org/v1"
+        xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
   <persistentId>https://familysearch.org/pal:/MM9.1.p/KHGK-JMV</persistentId>
   <name>
     <primaryForm>
@@ -67,7 +69,7 @@ Content-Type: application/x-gedcom-conclusion-v1+xml
     </primaryForm>
   </name>
   <!-- cite the record as a source for this person -->
-  <source xlink:href="cid:923ed09a-2ef7-4269-8729-01dfd8c75ab5"/>
+  <gx:source rdf:resource="cid:923ed09a-2ef7-4269-8729-01dfd8c75ab5"/>
 </person>
 
 --Boundary_2_404343994_1311786181077
@@ -92,11 +94,11 @@ Content-Type: application/x-gedcom-conclusion-v1+xml
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <relationship id="31a945bc-3185-41d6-b90d-ba035a13fb6f" type="gxt:couple"
                   xmlns="http://gedcomx.org/conclusion/v1"
-                  xmlns:xlink="http://www.w3.org/1999/xlink"
+                  xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
                   xmlns:gxt="http://gedcomx.org/types">
     <!-- relationship coupling Alma and Marie -->
-    <person1 xlink:href="cid:32da4363-0c38-4d65-92dc-f5209d35f91b"/>
-    <person2 xlink:href="cid:37d25f3d-1323-4686-9913-c336b27d8d16"/>
+    <person1 rdf:resource="cid:32da4363-0c38-4d65-92dc-f5209d35f91b"/>
+    <person2 rdf:resource="cid:37d25f3d-1323-4686-9913-c336b27d8d16"/>
 </relationship>
 
 --Boundary_2_404343994_1311786181077
@@ -155,7 +157,7 @@ Content-Type: application/x-gedcom-record-v1+xml
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <record id="12345"
         xmlns="http://gedcomx.org/record/v1"
-        xmlns:xlink="http://www.w3.org/1999/xlink">
+        xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
   <persistentId>https://familysearch.org/pal:/MM9.1.r/KHGK-JMV</persistentId>
 </record>
 
@@ -166,14 +168,15 @@ Content-Type: application/x-gedcom-conclusion-v1+xml
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <person id="32da4363-0c38-4d65-92dc-f5209d35f91b"
         xmlns="http://gedcomx.org/conclusion/v1"
-        xmlns:xlink="http://www.w3.org/1999/xlink">
+        xmlns:gx="http://gedcomx.org/v1"
+        xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
   <name>
     <primaryForm>
       <fullText>Alma Heaton</fullText>
     </primaryForm>
   </name>
   <!-- cite the record as a source for this person via content id-->
-  <source xlink:href="cid:923ed09a-2ef7-4269-8729-01dfd8c75ab5"/>
+  <gx:source rdf:resource="cid:923ed09a-2ef7-4269-8729-01dfd8c75ab5"/>
 </person>
 
 --Boundary_2_404343994_1311786181077
@@ -183,14 +186,15 @@ Content-Type: application/x-gedcom-conclusion-v1+xml
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <person id="32da4363-0c38-4d65-92dc-f5209d35f91b"
         xmlns="http://gedcomx.org/conclusion/v1"
-        xmlns:xlink="http://www.w3.org/1999/xlink">
+        xmlns:gx="http://gedcomx.org/v1"
+        xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
   <name>
     <primaryForm>
       <fullText>Marie Heaton</fullText>
     </primaryForm>
   </name>
   <!-- cite the record as a source for this person via relative URI-->
-  <source xlink:href="12345"/>
+  <gx:source rdf:resource="12345"/>
 </person>
 
 --Boundary_2_404343994_1311786181077
@@ -200,14 +204,15 @@ Content-Type: application/x-gedcom-conclusion-v1+xml
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <person id="32da4363-0c38-4d65-92dc-f5209d35f91b"
         xmlns="http://gedcomx.org/conclusion/v1"
-        xmlns:xlink="http://www.w3.org/1999/xlink">
+        xmlns:gx="http://gedcomx.org/v1"
+        xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
   <name>
     <primaryForm>
       <fullText>Marie Heaton</fullText>
     </primaryForm>
   </name>
   <!-- cite the record as a source for this person via different URI scheme-->
-  <source xlink:href="https://familysearch.org/pal:/MM9.1.r/KHGK-JMV"/>
+  <gx:source rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#"/>
 </person>
 --Boundary_2_404343994_1311786181077--
 ```
