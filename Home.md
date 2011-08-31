@@ -76,6 +76,12 @@ genealogical data is specified by the _Search Profile_ and the standard way to c
 conclusion via the World Wide Web is specified by the _Conclusion WWW Profile_. To read about the 
 different GEDCOM X profiles, [[see the profile documentation|Profiles]].
 
+GEDCOM X Application Definitions
+--------------------------------
+
+The GEDCOM X specification defines not only the _data models_ used to describe genealogical data, but it also defines a standard
+set of APIs that define how to _manage_ genealogical data. For more information, see the [[WWW Developers Guide]].
+
 Getting Started
 ---------------
 
