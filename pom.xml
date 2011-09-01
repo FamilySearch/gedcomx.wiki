@@ -24,6 +24,12 @@
     </dependency>
 
     <dependency>
+        <groupId>com.google.gdata</groupId>
+        <artifactId>gdata-docs-3.0</artifactId>
+        <version>1.41.5</version>
+    </dependency>
+
+    <dependency>
       <groupId>javax.servlet</groupId>
       <artifactId>servlet-api</artifactId>
       <version>2.3</version>
@@ -233,6 +239,10 @@ Licensed under a <a rel="license" href="http://creativecommons.org/licenses/by-s
       <snapshots>
         <enabled>true</enabled>
       </snapshots>
+    </repository>
+    <repository>
+      <id>mandubian-mvn</id>
+      <url>http://mandubian-mvn.googlecode.com/svn/trunk/mandubian-mvn/repository</url>
     </repository>
   </repositories>
 

@@ -53,4 +53,7 @@
                   bearerTokenMethod="query" accessTokenUri="https://github.com/login/oauth/access_token"
                   userAuthorizationUri="https://github.com/login/oauth/authorize" bearerTokenName="access_token" clientAuthenticationScheme="form"
                   preEstablishedRedirectUri="${github.redirectUri}" scope="repo"/>
+
+  <beans:bean id="applicationForm" class="org.gedcomx.security.ApplicationFormFilter"/>
+
 </beans:beans>
