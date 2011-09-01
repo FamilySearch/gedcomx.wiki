@@ -9,6 +9,7 @@
               http://www.springframework.org/schema/security/oauth2 http://www.springframework.org/schema/security/spring-security-oauth2.xsd">
 
   <http auto-config='true' access-denied-page="/403.html" entry-point-ref="entry-point">
+    <intercept-url pattern="/application" filters="none"/>
     <intercept-url pattern="/css/**" filters="none"/>
     <intercept-url pattern="/img/**" filters="none"/>
     <intercept-url pattern="/js/**" filters="none"/>
