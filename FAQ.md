@@ -42,8 +42,8 @@ Well...
 
 * "GEDCOM X" denotes a clean break from the "legacy" GEDCOM standard and clearly communicates a new revision that is
    different from the old standard in scope and technology.
-* "GEDCOM X" doesn't imply a project-level versioning scheme, making it convenient as an  "umbrella" name for profiles
-   that can each be revisioned independently. (That's why we couldn't use "GEDCOM 7" or something.)
+* "GEDCOM X" doesn't imply a project-level versioning scheme, making it convenient as an  "umbrella" name for sections
+   of the standard that can each be revisioned independently.
 * The "X" is a loosely-coupled reference to "XML", which is a major technology being used to define the standard.
 * The "X" has a generally accepted reference to the 'x' in "next", implying the "next" generation of a genealogical standard.
 * The "X" has a precedent in the genealogical space, e.g. "Generation X".

@@ -17,9 +17,8 @@ leverage the powerful collaboration features that Github provides.
 If you haven't worked with Git yet, now's the time to start! (We promise, you'll never go back.) Github
 has accumulated a lot of great resources on how to get started at [[github:help|http://help.github.com/]].
 Get familiar with the Github [[M.O.|http://en.wiktionary.org/wiki/modus_operandi]], and take particular
-note of how to [[fork a repo|http://help.github.com/fork-a-repo]], how to
-[[send a pull request|http://help.github.com/pull-requests/]], and how to
-[[be social|http://help.github.com/be-social/]].
+note of how to [[fork a repo|http://help.github.com/fork-a-repo]], how to [[send a pull request|http://help.github.com/pull-requests/]],
+and how to [[be social|http://help.github.com/be-social/]].
 
 To get started with Git, we'd recommend [[Pro Git|http://progit.org/]].
 
@@ -72,6 +71,6 @@ Contributing Patches, Proposals, and Extensions
 If GEDCOM X is missing something, please consider making it better! Don't be shy about 
 [[forking the repo|http://help.github.com/fork-a-repo]] and [[sending a pull request|http://help.github.com/pull-requests]].
 Also use the [[issue tracker|https://github.com/FamilySearch/gedcomx/issues]] to open up
-and issue and start a conversation. For larger changes (such as a new GEDCOM X profile), you 
+and issue and start a conversation. For larger changes (such as a new GEDCOM X model or application profile), you
 may need to create a new document on the [[wiki|https://github.com/FamilySearch/gedcomx/wiki]] that defines 
 the formal proposal.

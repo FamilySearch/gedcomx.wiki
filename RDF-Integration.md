@@ -1,5 +1,5 @@
 * [[General Developers Guide|Developers Guide]]
-* [[Metadata Profile]]
+* [[Metadata Model]]
 * [RDF Namespace](namespaces/rdf.html)
 * [RDF Primer](http://www.w3.org/TR/2004/REC-rdf-primer-20040210/#rdfxml)
 * [RDFa Primer](http://www.w3.org/TR/2008/WD-xhtml-rdfa-primer-20080620/)

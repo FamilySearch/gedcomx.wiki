@@ -61,20 +61,18 @@ Genealogical conclusions should be based on sound evidence supported by properly
 used to properly cite the evidence for conclusion data and to support the genealogical proof standard. The _record_ data can be 
 used to supply conclusion data and to measure its validity. The conclusion data is represented in red above.
 
-GEDCOM X Profiles
------------------
+Models and Profiles
+-------------------
 
-Not everybody is interested in the entire scope of GEDCOM X. So the GEDCOM X standard
-is divided into distinct components called "profiles". Each profile is designed to meet the needs
-of a well-defined set of related requirements. The depiction above illustrates two distinct
-GEDCOM X profiles: the [[Record Profile]] in green and the [[Conclusion Profile]] in red.
-The definition of the blue pieces is defined by the [[Metadata Profile]] using common standards
-such as [Dublin Core](http://dublincore.org/).
+GEDCOM X is neatly partitioned in such a way so as to allow developers to easily use the pieces they need without
+having to swallow the entirety of the specification. The data is divided into different
+[[Data Models]] that define the genealogical data types and their properties. The API specifications
+are divided into different [[Application Profiles]] that are intended to address specific sets of
+well-defined requirements and use cases.
 
-There are other GEDCOM X profiles not depicted above. For example, the standard way to search 
-genealogical data is specified by the _Search Profile_ and the standard way to create and edit
-conclusion via the World Wide Web is specified by the _Conclusion WWW Profile_. To read about the 
-different GEDCOM X profiles, [[see the profile documentation|Profiles]].
+To read about the different GEDCOM X data models, [[see the data model documentation|Data Models]].
+
+To read about the API specification, [[try starting with the developer's guide|WWW Developers Guide]].
 
 GEDCOM X Application Definitions
 --------------------------------
@@ -87,6 +85,6 @@ Getting Started
 
 To learn how to produce and consume GEDCOM X from your application, take a look at the [[Developers Guide]].
 
-To read the documentation on the GEDCOM X domain and its different profiles and namespaces, try starting at [[Profiles]].
+To read the documentation on the GEDCOM X domain and its different models and namespaces, try starting at [[Data Models]].
 
 To get involved with the development and enhancement of the GEDCOM X standard, read about the [[Community]].

@@ -1,5 +1,4 @@
 * [[General Developers Guide|Developers Guide]]
-* [[Metadata Profile]]
 * [[GEDCOM X RDF Integration|RDF Integration]]
 * [RDF Namespace](namespaces/rdf.html)
 * [RDF Primer](http://www.w3.org/TR/2004/REC-rdf-primer-20040210/#rdfxml)
@@ -12,9 +11,14 @@ Introduction
 
 The GEDCOM X metadata model provides the data structures that are used for describing genealogical resources using common metadata
 standards like [RDF](http://www.w3.org/TR/2004/REC-rdf-primer-20040210/#rdfxml) and [Dublin Core](http://dublincore.org/). The
-metadata model is used as a bridge between the standard structured genealogical data and the most common industry standards for publishing
-and consuming resource metadata. By supplying these data definitions, the metadata model provides a standard association mechanism and
-it also ensures conformance to well-established industry principles and practices.
+metadata model is a formalization of the common industry standards for publishing and consuming resource metadata. By supplying these
+data definitions, the metadata model provides a standard association mechanism and it also ensures conformance to well-established
+industry principles and practices. Note that the specifications defining the metadata model are industry standards defined by separate
+standards bodies and not by GEDCOM X.
+
+#### Open Issues ####
+
+The open issues for the metadata model are managed on the [GitHub issue tracker](https://github.com/FamilySearch/gedcomx/issues?labels=metadata&state=open)
 
 The RDF Metadata Bundle
 -----------------------

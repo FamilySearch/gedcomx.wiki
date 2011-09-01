@@ -1,5 +1,4 @@
 * [[General Developers Guide|Developers Guide]]
-* [[Record Profile]]
 * [Record Namespace](namespaces/gxr.html)
 * [[Code]]
 
@@ -10,6 +9,10 @@ The GEDCOM X record model provides the data structures that are used for definin
 For example, a census that lists a John Smith born January 1, 1880 can be _indexed_ to result in structured data
 called a _record_ that specifies a _persona_ with a name "John Smith" and a birth event with "January 1, 1880" as the
 text of the date.
+
+#### Open Issues ####
+
+The open issues for the record model are managed on the [GitHub issue tracker](https://github.com/FamilySearch/gedcomx/issues?labels=record&state=open)
 
 Data Model
 ----------

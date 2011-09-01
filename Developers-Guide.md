@@ -1,4 +1,4 @@
-* [[Profiles]]
+* [[Data Models]]
 * [Namespaces](namespaces/index.html)
 * [[Code]]
 * [[File Format]]
@@ -8,11 +8,11 @@ Introduction
 
 This developers guide is designed to give an introduction to the patterns, conventions, and best practices
 for developers producing and consuming the data defined by GEDCOM X. If you're looking for the developer documentation
-for a specific namespace or profile, refer to one of the following:
+for a specific model, refer to one of the following:
 
-* [[Record Developers Guide]]
-* [[Conclusion Developers Guide]]
-* [[Metadata Developers Guide]]
+* [[Record Model]]
+* [[Conclusion Model]]
+* [[Metadata Model]]
 
 XML vs. JSON
 ------------
@@ -139,7 +139,7 @@ Source References
 Referencing sources is so fundamental to genealogy that _source references_ merit special attention.
 A _source reference_ is a _resource reference_ in which the referenced resource is being cited as
 a source. Source references are critical to being able to evaluate the validity of genealogical data.
-The models for both [[conclusion|Conclusion Profile]] data and [[record|Record Profile]] data use
+The models for both [[conclusion|Conclusion Model]] data and [[record|Record Model]] data use
 source references.
 
 Sources can take the form of many different types of physical and digital resources. Books, census records,
@@ -171,7 +171,7 @@ may resolve to a _description_ of the resource. This is especially relevant when
 not have a resolvable URI such as physical books or gravestones. GEDCOM X recognizes the `RDF Description` with
 [Dublin Core Terms](http://dublincore.org/documents/dcmi-terms/) to provide a description of the resource.
 
-The [[Metadata Profile]] provides additional detail about describing resources. See also the document
+The [[Metadata Model]] provides additional detail about describing resources. See also the document
 [Expressing Dublin Core metadata using the Resource Description Framework](http://dublincore.org/documents/2008/01/14/dc-rdf/)
 and note the examples in [Appendix A](http://dublincore.org/documents/2008/01/14/dc-rdf/#app-a).
 
@@ -184,7 +184,7 @@ whether the resource provider supplies this metadata.
 
 Of particular note are resources that are available on the World Wide Web. [HTML](http://en.wikipedia.org/wiki/Html) web
 pages may supply source metadata using [RDFa](http://www.w3.org/TR/rdfa-in-html/). (As a sidenote, RDFa may
-also be used to supply [[conclusion|Conclusion Profile]] data and [[record|Record Profile]] data embedded into
+also be used to supply [[conclusion|Conclusion Model]] data and [[record|Record Model]] data embedded into
 an HTML web page.) But even WWW resources that _don't_ have a standard means to supply source metadata as
 part of their representation (e.g. images) may supply it using [HTTP headers](http://en.wikipedia.org/wiki/List_of_HTTP_headers)
 as specified by GEDCOM X, or source metadata may also be supplied by requesting an alternate representation

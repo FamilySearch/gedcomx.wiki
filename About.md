@@ -30,17 +30,17 @@ will provide support for genealogical conclusion data and a file format. But GED
 scope of legacy GEDCOM to include concepts such as:
 
 * indexed record data
-* sources and citations
+* sound sources and citations
 * search results
 * images, audio, and video
-* change history
+* data audit trails
 * attribution
 * long-term persistent identifiers
 * genealogical metadata
-* genealogical [[microformats|http://en.wikipedia.org/wiki/Microformats]] and semantic markup for web pages
+* genealogical [semantic markup](http://en.wikipedia.org/wiki/Semantic_markup)
 * etc.
 
-The scope of GEDCOM X also includes support for standardization of the _operations_ that can be used to work
+The scope of GEDCOM X also includes support for standardization of the _APIs_ that can be used to work
 with genealogically relevant data. These interfaces are based on [[the same principles that made the World
 Wide Web a success|http://en.wikipedia.org/wiki/Representational_State_Transfer]] and provide a industry-standard
 way to do things like:
@@ -51,23 +51,18 @@ way to do things like:
 * supply genealogical metadata for an online artifact
 * etc.
 
-And it doesn't stop there. We can imagine other things that would fall within the scope of GEDCOM X. And we
-anticipate discovering things that we don't imagine. Yet.
+Models and Profiles
+-------------------
 
-GEDCOM X Profiles
------------------
+GEDCOM X is neatly partitioned in such a way so as to allow developers to easily use the pieces they need without
+having to swallow the entirety of the specification. The data is divided into different
+[[Data Models]] that define the genealogical data types and their properties. The API specifications
+are divided into different [[Application Profiles]] that are intended to address specific sets of
+well-defined requirements and use cases.
 
-Not everybody is interested in the entire scope of GEDCOM X. So the GEDCOM X standard
-is divided into distinct components called "profiles". Each profile is designed to meet the needs
-of a well-defined set of related requirements.
+To read about the different GEDCOM X data models, [[see the data model documentation|Data Models]].
 
-For example, record data is defined by the [[GEDCOM X Record Profile|Record Profile]], conclusion data is defined
-by the [[GEDCOM X Conclusion Profile|Conclusion Profile]], and the standard way to search genealogical data is specified
-by the _GEDCOM X Search Profile_. By breaking the standard into separate profiles, GEDCOM X is aligned with the
-principle of [[separation of concerns|http://en.wikipedia.org/wiki/Separation_of_concerns]] that is critical to the
-sustainability of a complex system.
-
-To read about the different GEDCOM X profiles, [[see the profile documentation|Profiles]].
+To read about the API specification, [[try starting with the developer's guide|WWW Developers Guide]].
 
 Here for the Long Term
 ----------------------
