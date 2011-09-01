@@ -215,6 +215,13 @@ When QName types are supplied in data, the fully-qualified URI for the QName is 
 local part of the QName appended to the namespace URI of the QName. For more discussion about this concept, note the discussion
 in [RDF/XML Syntax Specification, Section 2.1](http://www.w3.org/TR/REC-rdf-syntax/#section-Syntax-intro).
 
+Attribution
+-----------
+
+In order to support the [proof standard](https://wiki.familysearch.org/en/Genealogical_Proof_Standard), all genealogical resources
+support the notion of [attribution](namespaces/gx_Attribution.html) that supplies a reference to the contributor of the data
+and a place to put a proof statement.
+
 Extensibility Support
 ---------------------
 
