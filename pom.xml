@@ -13,7 +13,7 @@
     <gollum.site.sh>${basedir}/gollum-site.sh</gollum.site.sh>
     <env.label>localhost</env.label>
     <gae.version>1.5.1</gae.version>
-    <gedcomx.version>0.4.0</gedcomx.version>
+    <gedcomx.version>0.5.0.BUILD-SNAPSHOT</gedcomx.version>
   </properties>
 
   <dependencies>
@@ -21,12 +21,6 @@
       <groupId>org.springframework.security.oauth</groupId>
       <artifactId>spring-security-oauth</artifactId>
       <version>1.0.0.M3</version>
-    </dependency>
-
-    <dependency>
-        <groupId>com.google.gdata</groupId>
-        <artifactId>gdata-docs-3.0</artifactId>
-        <version>1.41.5</version>
     </dependency>
 
     <dependency>
@@ -239,10 +233,6 @@ Licensed under a <a rel="license" href="http://creativecommons.org/licenses/by-s
       <snapshots>
         <enabled>true</enabled>
       </snapshots>
-    </repository>
-    <repository>
-      <id>mandubian-mvn</id>
-      <url>http://mandubian-mvn.googlecode.com/svn/trunk/mandubian-mvn/repository</url>
     </repository>
   </repositories>
 

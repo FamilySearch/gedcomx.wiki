@@ -83,8 +83,9 @@ set of APIs that define how to _manage_ genealogical data. For more information,
 Getting Started
 ---------------
 
+If you're new here, try the [[Self Guided Tour]] of the project, which is designed to help you feel comfortable participating
+in the project. If you'd rather not go through a tour, the [[Community]] page pretty much summarizes it.
+
 To learn how to produce and consume GEDCOM X from your application, take a look at the [[Developers Guide]].
 
 To read the documentation on the GEDCOM X domain and its different models and namespaces, try starting at [[Data Models]].
-
-To get involved with the development and enhancement of the GEDCOM X standard, read about the [[Community]].
