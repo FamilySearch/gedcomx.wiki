@@ -1,7 +1,7 @@
 * [[General Developers Guide|Developers Guide]]
 * [[GEDCOM X RDF Integration|RDF Integration]]
 * [RDF Namespace](namespaces/rdf.html)
-* [RDF Primer](http://www.w3.org/TR/2004/REC-rdf-primer-20040210/#rdfxml)
+* [RDF Primer](http://www.w3.org/TR/2004/REC-rdf-primer-20040210/)
 * [Dublin Core Terms Namespace](namespaces/dcterms.html)
 * [Dublin Core Types Namespace](namespaces/dctypes.html)
 * [[Code]]
@@ -10,7 +10,7 @@ Introduction
 ------------
 
 The GEDCOM X metadata model provides the data structures that are used for describing genealogical resources using common metadata
-standards like [RDF](http://www.w3.org/TR/2004/REC-rdf-primer-20040210/#rdfxml) and [Dublin Core](http://dublincore.org/). The
+standards like [RDF](http://www.w3.org/TR/2004/REC-rdf-primer-20040210/) and [Dublin Core](http://dublincore.org/). The
 metadata model is a formalization of the common industry standards for publishing and consuming resource metadata. By supplying these
 data definitions, the metadata model provides a standard association mechanism and it also ensures conformance to well-established
 industry principles and practices. Note that the specifications defining the metadata model are industry standards defined by separate
@@ -23,7 +23,7 @@ The open issues for the metadata model are managed on the [GitHub issue tracker]
 The RDF Metadata Bundle
 -----------------------
 
-In accordance with the [RDF specification](http://www.w3.org/TR/2004/REC-rdf-primer-20040210/#rdfxml), the basic entity for
+In accordance with the [RDF specification](http://www.w3.org/TR/2004/REC-rdf-primer-20040210/), the basic entity for
 describing resources is the [rdf:RDF](namespaces/rdf_el_RDF.html) element, which we'll refer to as the "RDF Metadata Bundle".
 The metadata bundle contains a list of [rdf descriptions](namespaces/rdf_RDFMetadata.html) of resources and a list of
 custom (i.e. non-RDF) description elements, such as a [GEDCOM X Record Element](namespaces/gxr_el_record.html).

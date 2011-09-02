@@ -49,3 +49,9 @@ GEDCOM X also defines a standard API for managing genealogical data. We'd love t
 Start with the [[WWW Developers Guide]].
 
 [[Next Stop: Building The Project|Self Guided Tour Building The Project]]
+
+### Migration Paths ###
+
+Check out the [[Migration Paths]] document which will point you to the documentation that is available for migrating to the new
+genealogical data standard. Take particular note of the [[Legacy GEDCOM Migration Path]] which details how GEDCOM 5.5
+structures are handled in the new model.

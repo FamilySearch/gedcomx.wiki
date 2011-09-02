@@ -1,7 +1,7 @@
 * [[General Developers Guide|Developers Guide]]
 * [[Metadata Model]]
 * [RDF Namespace](namespaces/rdf.html)
-* [RDF Primer](http://www.w3.org/TR/2004/REC-rdf-primer-20040210/#rdfxml)
+* [RDF Primer](http://www.w3.org/TR/2004/REC-rdf-primer-20040210/)
 * [RDFa Primer](http://www.w3.org/TR/2008/WD-xhtml-rdfa-primer-20080620/)
 * [Dublin Core Terms Namespace](namespaces/dcterms.html)
 * [Dublin Core Types Namespace](namespaces/dctypes.html)
@@ -11,7 +11,7 @@ Introduction
 ------------
 
 This document explains how the GEDCOM X model integrates into the 
-[Resource Description Framework (RDF)](http://www.w3.org/TR/2004/REC-rdf-primer-20040210/#rdfxml). By providing support for 
+[Resource Description Framework (RDF)](http://www.w3.org/TR/2004/REC-rdf-primer-20040210/). By providing support for
 RDF, GEDCOM X gains some notable benefits, including:
 
 * assurance of conformance to industry-accepted standards

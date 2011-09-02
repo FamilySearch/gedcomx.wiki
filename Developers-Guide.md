@@ -199,21 +199,22 @@ For more information about requesting different representations of the same reso
 about [REST](http://en.wikipedia.org/wiki/Representational_State_Transfer), and note the document 
 [Best Practice Recipes for Publishing RDF Vocabularies](http://www.w3.org/TR/swbp-vocab-pub/#negotiation)
 
-Enumerated QName Types
-----------------------
+Enumerated Types
+----------------
 
 There are a handful of different enumerations of types of genealogical data that are shared across the GEDCOM X domain. Exmaples
 of these enumerated types include event types (birth, death, christening, etc.), relationship types (couple, parent-child, etc.),
 and name part types (given, surname, prefix, suffix, etc.).
 
-In order for the model to retain flexibility as more types are added and to provide a mechanism whereby custom types can be added,
-the lists of enumerated types are not fixed. Instead, enumerated types are specified as [QNames](http://en.wikipedia.org/wiki/Qname).
-The `http://gedcomx.org/types` namespace is reserved for the well-known set of enumerated QName types that are defined by the GEDCOM X
-standard. Application developers can extend the set of well-known types by using QNames within a custom namespace.
+Types are identified by URI. The `http://gedcomx.org/types` namespace is reserved for the well-known sets of types that are defined
+by the GEDCOM X standard. Application developers can extend the set of well-known types by using URIs within a custom namespace.
 
-When QName types are supplied in data, the fully-qualified URI for the QName is used. The fully-qualified URI is simply the
-local part of the QName appended to the namespace URI of the QName. For more discussion about this concept, note the discussion
-in [RDF/XML Syntax Specification, Section 2.1](http://www.w3.org/TR/REC-rdf-syntax/#section-Syntax-intro).
+### User-Defined Types ###
+
+Some applications allow users to supply their own text that describes a type. These types are known as "user-defined types".
+Like known types or custom types, user-defined types are represented in the form of a URI. The URI scheme used is `data:`
+and it is defined by [RFC 2397](http://tools.ietf.org/html/rfc2397). For example, to represent a user-defined characteristic
+type of "Eagle Scout" the URI would be `data:,Eagle%20Scout`.
 
 Attribution
 -----------

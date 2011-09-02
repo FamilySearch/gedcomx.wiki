@@ -18,6 +18,6 @@ namespace to another. Each model depends on a set of namespaces, and namespaces 
 *   [[Metadata Model]]
 
     The metadata model formalizes the mechanism for describing genealogical resources using common metadata standards
-    like [RDF](http://www.w3.org/TR/2004/REC-rdf-primer-20040210/#rdfxml) and [Dublin Core](http://dublincore.org/).
+    like [RDF](http://www.w3.org/TR/2004/REC-rdf-primer-20040210/) and [Dublin Core](http://dublincore.org/).
     Note that the specifications defining the metadata model are industry standards defined by separate standards bodies
     and not by GEDCOM X.
