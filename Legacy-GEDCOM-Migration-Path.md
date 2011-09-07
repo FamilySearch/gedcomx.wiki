@@ -191,7 +191,7 @@ Legacy GEDCOM|GEDCOM X
 -------------|--------
 REPO|rdf:Description
 &nbsp;&nbsp;NAME|rdf:Description/vcard:organization-name
-&nbsp;&nbsp;ADDR|rdf:Description/vcard:addr
+&nbsp;&nbsp;ADDR|rdf:Description/vcard:addr[rdf:resource->rdf:Description]
 &nbsp;&nbsp;PHON|rdf:Description/vcard:tel
 &nbsp;&nbsp;EMAIL|rdf:Description/vcard:email
 &nbsp;&nbsp;FAX|rdf:Description/vcard:tel[type=vcard:Fax]
@@ -254,7 +254,7 @@ Legacy GEDCOM|GEDCOM X
 -------------|--------
 SUBM|rdf:Description[type=foaf:Agent]
 &nbsp;&nbsp;NAME|rdf:Description/foaf:name
-&nbsp;&nbsp;ADDR|rdf:Description/vcard:addr
+&nbsp;&nbsp;ADDR|rdf:Description/vcard:addr[rdf:resource->rdf:Description]
 &nbsp;&nbsp;&lt;MULTIMEDIA_LINK>|(see MULTIMEDIA_LINK)
 &nbsp;&nbsp;LANG|rdf:Description/xml:lang
 &nbsp;&nbsp;RFN|rdf:Description/dc:identifier
@@ -269,84 +269,219 @@ SUBM|rdf:Description[type=foaf:Agent]
 
 #### ADDRESS_STRUCTURE ####
 
-todo:
+Legacy GEDCOM|GEDCOM X
+-------------|--------
+ADDR|rdf:Description[type=vcard:Address]/vcard:street-address
+&nbsp;&nbsp;ADR1|rdf:Description[type=vcard:Address]/vcard:street-address
+&nbsp;&nbsp;ADR2|rdf:Description[type=vcard:Address]/vcard:street-address
+&nbsp;&nbsp;ADR3|rdf:Description[type=vcard:Address]/vcard:street-address
+&nbsp;&nbsp;CITY|rdf:Description[type=vcard:Address]/vcard:locality
+&nbsp;&nbsp;STAE|rdf:Description[type=vcard:Address]/vcard:region
+&nbsp;&nbsp;POST|rdf:Description[type=vcard:Address]/vcard:postal-code
+&nbsp;&nbsp;CTRY|rdf:Description[type=vcard:Address]/vcard:country-name
+PHON|vcard:tel OR foaf:phone
+EMAIL|vcard:email OR foaf:mbox
+FAX|vcard:tel[type=vcard:Fax] OR foaf:phone
+WWW|rdf:about OR foaf:homepage
+
 
 #### ASSOCIATION_STRUCTURE ####
 
-todo:
+Legacy GEDCOM|GEDCOM X
+-------------|--------
+ASSO|gxc:relationship
+&nbsp;&nbsp;RELA|gxc:relationship/gx:type
 
 #### CHANGE_DATE ####
 
-todo:
+Legacy GEDCOM|GEDCOM X
+-------------|--------
+CHAN|rdf:Description OR gx:Attribution
+&nbsp;&nbsp;DATE|rdf:Description/dc:modified OR gx:attribution/gx:modified
+&nbsp;&nbsp;&nbsp;&nbsp;TIME|(covered in `DATE` mapping above)
 
 #### CHILD_TO_FAMILY_LINK ####
 
-todo:
+Legacy GEDCOM|GEDCOM X
+-------------|--------
+FAMC|gxc:relationship[type=gxc:ParentChild]
+&nbsp;&nbsp;PEDI|gxc:relationship[type=gxc:ParentChild]/gxc:characteristic/gx:type
+&nbsp;&nbsp;STAT|n/a todo:
 
 #### EVENT_DETAIL ####
 
-todo:
+Legacy GEDCOM|GEDCOM X
+-------------|--------
+TYPE|gxc:event/gx:type
+DATE|gxc:event/gxc:date
+&lt;PLACE_STRUCTURE>|(see PLACE_STRUCTURE)
+&lt;ADDRESS_STRUCTURE>|n/a todo:
+AGNC|rdf:Description/dc:publisher
+RELI|n/a todo:
+CAUS|n/a todo:
+RESN|rdf:Description/dc:accessRights
+&nbsp;&nbsp;&lt;NOTE_STRUCTURE>|(see NOTE_STRUCTURE)
+&nbsp;&nbsp;&lt;SOURCE_CITATION>|(see SOURCE_CITATION)
+&nbsp;&nbsp;&lt;MULTIMEDIA_LINK>|(see MULTIMEDIA_LINK)
 
 #### FAMILY_EVENT_DETAIL ####
 
-todo:
+Legacy GEDCOM|GEDCOM X
+-------------|--------
+HUSB|gxc:relationship/gxc:person1
+&nbsp;&nbsp;AGE|gxc:person/gxc:characteristic[type=gxt:Age]
+WIFE|gxc:relationship/gxc:person2
+&nbsp;&nbsp;AGE|gxc:person/gxc:characteristic[type=gxt:Age]
+&lt;EVENT_DETAIL>|(see EVENT_DETAIL)
 
 #### FAMILY_EVENT_STRUCTURE ####
 
-todo:
+Legacy GEDCOM|GEDCOM X
+-------------|--------
+ANUL|gxc:relationship[type=gxt:Annulment]
+CENS|gxc:relationship[type=gxt:Census]
+DIV|gxc:relationship[type=gxt:Divorce]
+DIVF|gxc:relationship[type=gxt:DivorceFiling]
+ENGA|gxc:relationship[type=gxt:Engagement]
+MARB|gxc:relationship[type=gxt:MarriageBanns]
+MARC|gxc:relationship[type=gxt:MarriageContract]
+MARR|gxc:relationship[type=gxt:Marriage]
+MARL|gxc:relationship[type=gxt:MarriageLicense]
+RESI|gxc:relationship[type=gxt:Residence]
 
 #### INDIVIDUAL_ATTRIBUTE_STRUCTURE ####
 
-todo:
+Legacy GEDCOM|GEDCOM X
+-------------|--------
+CAST|gxc:characteristic[type=gxt:CasteName]/gxc:value
+DSCR|gxc:characteristic[type=gxt:PhysicalDescription]/gxc:value
+EDUC|gxc:characteristic[type=gxt:ScholasticAchievement]/gxc:value
+IDNO|gxc:characteristic[type=gxt:NationalId]/gxc:value
+NATI|gxc:characteristic[type=gxt:NationalOrigin]/gxc:value
+NCHI|gxc:characteristic[type=gxt:CountOfChildren]/gxc:value
+NMR|gxc:characteristic[type=gxt:CountOfMarriages]/gxc:value
+OCCU|gxc:characteristic[type=gxt:Occupation]/gxc:value
+PROP|gxc:characteristic[type=gxt:Possessions]/gxc:value
+RELI|gxc:characteristic[type=gxt:ReligiousAffiliation]/gxc:value
+RESI|gxc:characteristic[type=gxt:Dwelling]/gxc:value
+SSN|gxc:characteristic[type=gxt:SocialSecurityNumber]/gxc:value
+TITL|gxc:characteristic[type=gxt:TitleOfNobility]/gxc:value
+FACT|gxc:characteristic[type=custom]/gxc:value
 
 #### INDIVIDUAL_EVENT_DETAIL ####
 
-todo:
+Legacy GEDCOM|GEDCOM X
+-------------|--------
+&lt;EVENT_DETAIL>|(see EVENT_DETAIL)
+&nbsp;&nbsp;AGE|gxc:characteristic[type=gxt:Age]/gxc:value
+
 
 #### INDIVIDUAL_EVENT_STRUCTURE ####
 
-todo:
+Legacy GEDCOM|GEDCOM X
+-------------|--------
+BIRT|gxc:event[type=gxt:Birth]/gxc:value
+CHR|gxc:event[type=gxt:Christening]/gxc:value
+DEAT|gxc:event[type=gxt:Death]/gxc:value
+BURI|gxc:event[type=gxt:Burial]/gxc:value
+CREM|gxc:event[type=gxt:CasteName]/gxc:value
+ADOP|gxc:relationship/gxc:characteristic[type=gxt:Adopted]
+BAPM|gxc:event[type=gxt:Baptism]/gxc:value
+BARM|gxc:event[type=gxt:BarMitzvah]/gxc:value
+BASM|gxc:event[type=gxt:BasMitzvah]/gxc:value
+BLES|gxc:event[type=gxt:Blessing]/gxc:value
+CHRA|gxc:event[type=gxt:Christening]/gxc:value
+CONF|gxc:event[type=gxt:Confirmation]/gxc:value
+FCOM|gxc:event[type=gxt:FirstCommunion]/gxc:value
+ORDN|gxc:event[type=gxt:Ordination]/gxc:value
+NATU|gxc:event[type=gxt:Naturalization]/gxc:value
+EMIG|gxc:event[type=gxt:Emigration]/gxc:value
+IMMI|gxc:event[type=gxt:Immigration]/gxc:value
+CENS|gxc:event[type=gxt:Census]/gxc:value
+PROB|gxc:event[type=gxt:Probate]/gxc:value
+WILL|gxc:event[type=gxt:Will]/gxc:value
+GRAD|gxc:event[type=gxt:Graduation]/gxc:value
+RETI|gxc:event[type=gxt:Retirement]/gxc:value
+EVEN|gxc:event[type=custom]/gxc:value
 
 #### LDS_INDIVIDUAL_ORDINANCE ####
 
-todo:
+Not applicable. LDS ordinances are not expressed by the GEDCOM X model, but are expressed by a proprietary model defined by FamilySearch.
 
 #### LDS_SPOUSE_SEALING ####
 
-todo:
+Not applicable. LDS ordinances are not expressed by the GEDCOM X model, but are expressed by a proprietary model defined by FamilySearch.
 
 #### MULTIMEDIA_LINK ####
 
-todo:
+Legacy GEDCOM|GEDCOM X
+-------------|--------
+OBJE|gx:source
+&nbsp;&nbsp;FILE|gx:source/rdf:resource
+&nbsp;&nbsp;&nbsp;&nbsp;FORM|gx:source/gx:type
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;MEDI|n/a (covered in 'FORM' above)
+&nbsp;&nbsp;&nbsp;&nbsp;TITL|n/a todo:
 
 #### NOTE_STRUCTURE ####
 
-todo:
+Legacy GEDCOM|GEDCOM X
+-------------|--------
+NOTE|todo:
 
 #### PERSONAL_NAME_PIECES ####
 
-todo:
+Legacy GEDCOM|GEDCOM X
+-------------|--------
+NPFX|gxc:part[type=gxt:Prefix]/gxc:text
+GIVN|gxc:part[type=gxt:Given]/gxc:text
+NICK|gxc:name[type=gxt:Nickname]/gxc:primaryForm/gxc:fullText
+SPFX|n/a todo:
+SURN|gxc:part[type=gxt:Surname]/gxc:text
+NSFX|gxc:part[type=gxt:Suffix]/gxc:text
 
 #### PERSONAL_NAME_STRUCTURE ####
 
-todo:
+Legacy GEDCOM|GEDCOM X
+-------------|--------
+NAME|gxc:name/gxc:primaryForm/gxc:fullText
+&nbsp;&nbsp;TYPE|gxc:name/gx:type
+&nbsp;&nbsp;NPFX|gxc:name/gxc:primaryForm/gxc:part[type=gxt:Prefix]/gxc:text
+&nbsp;&nbsp;GIVN|gxc:name/gxc:primaryForm/gxc:part[type=gxt:Given]/gxc:text
+&nbsp;&nbsp;NICK|gxc:name[type=gxt:Nickname]/gxc:primaryForm/gxc:fullText
+&nbsp;&nbsp;SPFX|n/a todo:
+&nbsp;&nbsp;SURN|gxc:name/gxc:primaryForm/gxc:part[type=gxt:Surname]/gxc:text
+&nbsp;&nbsp;NSFX|gxc:name/gxc:primaryForm/gxc:part[type=gxt:Suffix]/gxc:text
+&nbsp;&nbsp;FONE|gxc:name/gxc:alternateForm
+&nbsp;&nbsp;ROMN|gxc:name/gxc:alternateForm
 
 #### PLACE_STRUCTURE ####
 
-todo:
+Legacy GEDCOM|GEDCOM X
+-------------|--------
+PLAC|gxc:place/gxc:original
+&nbsp;&nbsp;FORM|n/a
+&nbsp;&nbsp;FONE|n/a
+&nbsp;&nbsp;ROMN|n/a
+&nbsp;&nbsp;MAP|n/a
 
 #### SOURCE_CITATION ####
 
-todo:
+Note that GEDCOM X does not support "inline" sources, so these structures must be described using the SOURCE_RECORD mapping.
+
+Legacy GEDCOM|GEDCOM X
+-------------|--------
+SOUR|gx:source/rdf:resource
 
 #### SOURCE_REPOSITORY_CITATION ####
 
-todo:
+See "REPOSITORY_RECORD".
 
 #### SPOUSE_TO_FAMILY_LINK ####
 
-todo:
+Legacy GEDCOM|GEDCOM X
+-------------|--------
+FAMS|gxc:relationship[type=gxc:Couple]
 
 ### Primitive Elements ###
 
-todo:
+See mappings defined above as needed.
