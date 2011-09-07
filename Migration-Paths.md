@@ -7,3 +7,11 @@ support the new genealogical data standard. Please contribute to this document s
 migration path or by enhancing the existing ones.
 
 * [[GEDCOM 5.5|Legacy GEDCOM Migration Path]]
+* [[GenXML|GenXML Migration Path]]
+* [[GRAMPS|GRAMPS Migration Path]]
+* [[GedML|GedML Migration Path]]
+* [[XGenML|XGenML Migration Path]]
+* [[gdmxml|gdmxml Migration Path]]
+* [[GeniML|GeniML Migration Path]]
+* [[GENTECH|GENTECH Mapping]]
+* [[FamilyML|FamilyML Migration Path]]
