@@ -150,13 +150,13 @@ using the `gx:type` attribute (`gx` being the namespace prefix for the `http://g
 `gx:type` attribute is a shortcut for the `rdf:type` element that is 
 [defined by RDF](http://www.w3.org/TR/2004/REC-rdf-concepts-20040210/#section-Datatypes-intro).
 GEDCOM X recognizes the [Dublin Core Type Vocabulary](http://dublincore.org/documents/dcmi-type-vocabulary/) to
-define valid source types and refines it by adding the following types:
+define valid source types and enhances it by adding the following types:
 
 Type | Description
 -----|------------
-`http://gedcomx.org/types/record` | A [record](namespaces/gxr_el_record.html).
-`http://gedcomx.org/types/persona` | A [persona](namespaces/gxr_persona.html) in a record.
-`http://gedcomx.org/types/person` | A [conclusion person](namespaces/gxc_el_person.html).
+`http://gedcomx.org/record/v1/Record` | A [record](namespaces/gxr_el_record.html).
+`http://gedcomx.org/record/v1/Persona` | A [persona](namespaces/gxr_persona.html) in a record.
+`http://gedcomx.org/conclusion/v1/Person` | A [conclusion person](namespaces/gxc_el_person.html).
 
 ### Source Metadata ###
 
@@ -178,8 +178,8 @@ and note the examples in [Appendix A](http://dublincore.org/documents/2008/01/14
 ### Supplying Source Metadata ###
 
 Some resources supply their source metadata as part of their definition. This is true of all the GEDCOM X data
-types such as [record](namespaces/gxr_el_record.html), [persona](namespaces/gxr_persona.html), and
-[person](namespaces/gxc_el_person.html). This _may_ be true of other types of resources, depending on
+types such as [Record](namespaces/gxr_Record.html), [Persona](namespaces/gxr_Persona.html), and
+[Person](namespaces/gxc_Person.html). This _may_ be true of other types of resources, depending on
 whether the resource provider supplies this metadata.
 
 Of particular note are resources that are available on the World Wide Web. [HTML](http://en.wikipedia.org/wiki/Html) web
@@ -206,7 +206,7 @@ There are a handful of different enumerations of types of genealogical data that
 of these enumerated types include event types (birth, death, christening, etc.), relationship types (couple, parent-child, etc.),
 and name part types (given, surname, prefix, suffix, etc.).
 
-Types are identified by URI. The `http://gedcomx.org/types` namespace is reserved for the well-known sets of types that are defined
+Types are identified by URI. The `http://gedcomx.org/` namespace is reserved for the well-known sets of types that are defined
 by the GEDCOM X standard. Application developers can extend the set of well-known types by using URIs within a custom namespace.
 
 ### User-Defined Types ###

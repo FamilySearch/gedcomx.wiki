@@ -92,10 +92,10 @@ Content-ID: <31a945bc-3185-41d6-b90d-ba035a13fb6f>
 Content-Type: application/x-gedcom-conclusion-v1+xml
 
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<relationship id="31a945bc-3185-41d6-b90d-ba035a13fb6f" type="gxt:couple"
+<relationship id="31a945bc-3185-41d6-b90d-ba035a13fb6f" type="gx:Couple"
                   xmlns="http://gedcomx.org/conclusion/v1"
                   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
-                  xmlns:gxt="http://gedcomx.org/types">
+                  xmlns:gx="http://gedcomx.org/">
     <!-- relationship coupling Alma and Marie -->
     <person1 rdf:resource="cid:32da4363-0c38-4d65-92dc-f5209d35f91b"/>
     <person2 rdf:resource="cid:37d25f3d-1323-4686-9913-c336b27d8d16"/>

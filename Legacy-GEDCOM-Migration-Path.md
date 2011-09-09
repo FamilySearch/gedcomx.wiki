@@ -42,7 +42,7 @@ as follows:
 
 Prefix|Namespace
 ------|---------
-`gxt`|`http://gedcomx.org/types/`
+`gx`|`http://gedcomx.org/`
 `gxc`|`http://gedcomx.org/conclusion/v1/`
 `rdf`|`http://www.w3.org/1999/02/22-rdf-syntax-ns#`
 `rdfs`|`http://www.w3.org/2000/01/rdf-schema#`
@@ -104,9 +104,9 @@ Legacy GEDCOM|GEDCOM X
 FAM| n/a todo:
 &nbsp;&nbsp;RESN|rdf:Description/dc:accessRights
 &nbsp;&nbsp;&lt;FAMILY_EVENT_STRUCTURE>|(see FAMILY_EVENT_STRUCTURE)
-&nbsp;&nbsp;HUSB|gxc:relationship[type=gxt:Couple]/gxc:person1
-&nbsp;&nbsp;WIFE|gxc:relationship[type=gxt:Couple]/gxc:person2
-&nbsp;&nbsp;CHIL|gxc:relationship[type=gxt:ParentChild]/gxc:person2
+&nbsp;&nbsp;HUSB|gxc:relationship[type=gx:Couple]/gxc:person1
+&nbsp;&nbsp;WIFE|gxc:relationship[type=gx:Couple]/gxc:person2
+&nbsp;&nbsp;CHIL|gxc:relationship[type=gx:ParentChild]/gxc:person2
 &nbsp;&nbsp;NCHI| n/a todo:
 &nbsp;&nbsp;SUBM|gxc:relationship/gx:attribution/gx:contributor[rdf:resource->foaf:Agent]
 &nbsp;&nbsp;&lt;LDS_SPOUSE_SEALING>| n/a (LDS ordinances are not expressed by the GEDCOM X model, but are expressed by a proprietary model defined by FamilySearch.)
@@ -133,12 +133,12 @@ INDI| gxc:person
 &nbsp;&nbsp;RESN|rdf:Description/dc:accessRights
 &nbsp;&nbsp;NAME|gxc:person/gxc:name/gxc:primaryForm/gxc:fullText
 &nbsp;&nbsp;&nbsp;&nbsp;TYPE|gxc:person/gxc:name/gx:type
-&nbsp;&nbsp;&nbsp;&nbsp;NPFX|gxc:person/gxc:name/gxc:primaryForm/gxc:part[type=gxt:Prefix]/gxc:text
-&nbsp;&nbsp;&nbsp;&nbsp;GIVN|gxc:person/gxc:name/gxc:primaryForm/gxc:part[type=gxt:Given]/gxc:text
-&nbsp;&nbsp;&nbsp;&nbsp;NICK|gxc:person/gxc:name[type=gxt:Nickname]/gxc:primaryForm/gxc:fullText
+&nbsp;&nbsp;&nbsp;&nbsp;NPFX|gxc:person/gxc:name/gxc:primaryForm/gxc:part[type=gx:Prefix]/gxc:text
+&nbsp;&nbsp;&nbsp;&nbsp;GIVN|gxc:person/gxc:name/gxc:primaryForm/gxc:part[type=gx:Given]/gxc:text
+&nbsp;&nbsp;&nbsp;&nbsp;NICK|gxc:person/gxc:name[type=gx:Nickname]/gxc:primaryForm/gxc:fullText
 &nbsp;&nbsp;&nbsp;&nbsp;SPFX|n/a todo:
-&nbsp;&nbsp;&nbsp;&nbsp;SURN|gxc:person/gxc:name/gxc:primaryForm/gxc:part[type=gxt:Surname]/gxc:text
-&nbsp;&nbsp;&nbsp;&nbsp;NSFX|gxc:person/gxc:name/gxc:primaryForm/gxc:part[type=gxt:Suffix]/gxc:text
+&nbsp;&nbsp;&nbsp;&nbsp;SURN|gxc:person/gxc:name/gxc:primaryForm/gxc:part[type=gx:Surname]/gxc:text
+&nbsp;&nbsp;&nbsp;&nbsp;NSFX|gxc:person/gxc:name/gxc:primaryForm/gxc:part[type=gx:Suffix]/gxc:text
 &nbsp;&nbsp;&nbsp;&nbsp;FONE|gxc:person/gxc:name/gxc:alternateForm
 &nbsp;&nbsp;&nbsp;&nbsp;ROMN|gxc:person/gxc:name/gxc:alternateForm
 &nbsp;&nbsp;&nbsp;&nbsp;&lt;NOTE_STRUCTURE>|(see NOTE_STRUCTURE)
@@ -147,8 +147,8 @@ INDI| gxc:person
 &nbsp;&nbsp;&lt;INDIVIDUAL_EVENT_STRUCTURE>| (see INDIVIDUAL_EVENT_STRUCTURE)
 &nbsp;&nbsp;&lt;INDIVIDUAL_ATTRIBUTE_STRUCTURE>| (see INDIVIDUAL_ATTRIBUTE_STRUCTURE)
 &nbsp;&nbsp;&lt;LDS_INDIVIDUAL_ORDINANCE>| n/a (LDS ordinances are not expressed by the GEDCOM X model, but are expressed by a proprietary model defined by FamilySearch.)
-&nbsp;&nbsp;&lt;CHILD_TO_FAMILY_LINK>|gxc:relationship[type=gxt:ParentChild]/gxc:person2
-&nbsp;&nbsp;&lt;SPOUSE_TO_FAMILY_LINK>|gxc:relationship[type=gxt:Couple]/gxc:person2
+&nbsp;&nbsp;&lt;CHILD_TO_FAMILY_LINK>|gxc:relationship[type=gx:ParentChild]/gxc:person2
+&nbsp;&nbsp;&lt;SPOUSE_TO_FAMILY_LINK>|gxc:relationship[type=gx:Couple]/gxc:person2
 &nbsp;&nbsp;&lt;ASSOCIATION_STRUCTURE>|gxc:relationship[type=custom]/gxc:person1
 &nbsp;&nbsp;ALIA|n/a
 &nbsp;&nbsp;ANCI|n/a
@@ -329,43 +329,43 @@ RESN|rdf:Description/dc:accessRights
 Legacy GEDCOM|GEDCOM X
 -------------|--------
 HUSB|gxc:relationship/gxc:person1
-&nbsp;&nbsp;AGE|gxc:person/gxc:characteristic[type=gxt:Age]
+&nbsp;&nbsp;AGE|gxc:person/gxc:characteristic[type=gx:Age]
 WIFE|gxc:relationship/gxc:person2
-&nbsp;&nbsp;AGE|gxc:person/gxc:characteristic[type=gxt:Age]
+&nbsp;&nbsp;AGE|gxc:person/gxc:characteristic[type=gx:Age]
 &lt;EVENT_DETAIL>|(see EVENT_DETAIL)
 
 #### FAMILY_EVENT_STRUCTURE ####
 
 Legacy GEDCOM|GEDCOM X
 -------------|--------
-ANUL|gxc:relationship[type=gxt:Annulment]
-CENS|gxc:relationship[type=gxt:Census]
-DIV|gxc:relationship[type=gxt:Divorce]
-DIVF|gxc:relationship[type=gxt:DivorceFiling]
-ENGA|gxc:relationship[type=gxt:Engagement]
-MARB|gxc:relationship[type=gxt:MarriageBanns]
-MARC|gxc:relationship[type=gxt:MarriageContract]
-MARR|gxc:relationship[type=gxt:Marriage]
-MARL|gxc:relationship[type=gxt:MarriageLicense]
-RESI|gxc:relationship[type=gxt:Residence]
+ANUL|gxc:relationship[type=gx:Annulment]
+CENS|gxc:relationship[type=gx:Census]
+DIV|gxc:relationship[type=gx:Divorce]
+DIVF|gxc:relationship[type=gx:DivorceFiling]
+ENGA|gxc:relationship[type=gx:Engagement]
+MARB|gxc:relationship[type=gx:MarriageBanns]
+MARC|gxc:relationship[type=gx:MarriageContract]
+MARR|gxc:relationship[type=gx:Marriage]
+MARL|gxc:relationship[type=gx:MarriageLicense]
+RESI|gxc:relationship[type=gx:Residence]
 
 #### INDIVIDUAL_ATTRIBUTE_STRUCTURE ####
 
 Legacy GEDCOM|GEDCOM X
 -------------|--------
-CAST|gxc:characteristic[type=gxt:CasteName]/gxc:value
-DSCR|gxc:characteristic[type=gxt:PhysicalDescription]/gxc:value
-EDUC|gxc:characteristic[type=gxt:ScholasticAchievement]/gxc:value
-IDNO|gxc:characteristic[type=gxt:NationalId]/gxc:value
-NATI|gxc:characteristic[type=gxt:NationalOrigin]/gxc:value
-NCHI|gxc:characteristic[type=gxt:CountOfChildren]/gxc:value
-NMR|gxc:characteristic[type=gxt:CountOfMarriages]/gxc:value
-OCCU|gxc:characteristic[type=gxt:Occupation]/gxc:value
-PROP|gxc:characteristic[type=gxt:Possessions]/gxc:value
-RELI|gxc:characteristic[type=gxt:ReligiousAffiliation]/gxc:value
-RESI|gxc:characteristic[type=gxt:Dwelling]/gxc:value
-SSN|gxc:characteristic[type=gxt:SocialSecurityNumber]/gxc:value
-TITL|gxc:characteristic[type=gxt:TitleOfNobility]/gxc:value
+CAST|gxc:characteristic[type=gx:CasteName]/gxc:value
+DSCR|gxc:characteristic[type=gx:PhysicalDescription]/gxc:value
+EDUC|gxc:characteristic[type=gx:ScholasticAchievement]/gxc:value
+IDNO|gxc:characteristic[type=gx:NationalId]/gxc:value
+NATI|gxc:characteristic[type=gx:NationalOrigin]/gxc:value
+NCHI|gxc:characteristic[type=gx:CountOfChildren]/gxc:value
+NMR|gxc:characteristic[type=gx:CountOfMarriages]/gxc:value
+OCCU|gxc:characteristic[type=gx:Occupation]/gxc:value
+PROP|gxc:characteristic[type=gx:Possessions]/gxc:value
+RELI|gxc:characteristic[type=gx:ReligiousAffiliation]/gxc:value
+RESI|gxc:characteristic[type=gx:Dwelling]/gxc:value
+SSN|gxc:characteristic[type=gx:SocialSecurityNumber]/gxc:value
+TITL|gxc:characteristic[type=gx:TitleOfNobility]/gxc:value
 FACT|gxc:characteristic[type=custom]/gxc:value
 
 #### INDIVIDUAL_EVENT_DETAIL ####
@@ -373,35 +373,35 @@ FACT|gxc:characteristic[type=custom]/gxc:value
 Legacy GEDCOM|GEDCOM X
 -------------|--------
 &lt;EVENT_DETAIL>|(see EVENT_DETAIL)
-&nbsp;&nbsp;AGE|gxc:characteristic[type=gxt:Age]/gxc:value
+&nbsp;&nbsp;AGE|gxc:characteristic[type=gx:Age]/gxc:value
 
 
 #### INDIVIDUAL_EVENT_STRUCTURE ####
 
 Legacy GEDCOM|GEDCOM X
 -------------|--------
-BIRT|gxc:event[type=gxt:Birth]/gxc:value
-CHR|gxc:event[type=gxt:Christening]/gxc:value
-DEAT|gxc:event[type=gxt:Death]/gxc:value
-BURI|gxc:event[type=gxt:Burial]/gxc:value
-CREM|gxc:event[type=gxt:CasteName]/gxc:value
-ADOP|gxc:relationship/gxc:characteristic[type=gxt:Adopted]
-BAPM|gxc:event[type=gxt:Baptism]/gxc:value
-BARM|gxc:event[type=gxt:BarMitzvah]/gxc:value
-BASM|gxc:event[type=gxt:BasMitzvah]/gxc:value
-BLES|gxc:event[type=gxt:Blessing]/gxc:value
-CHRA|gxc:event[type=gxt:Christening]/gxc:value
-CONF|gxc:event[type=gxt:Confirmation]/gxc:value
-FCOM|gxc:event[type=gxt:FirstCommunion]/gxc:value
-ORDN|gxc:event[type=gxt:Ordination]/gxc:value
-NATU|gxc:event[type=gxt:Naturalization]/gxc:value
-EMIG|gxc:event[type=gxt:Emigration]/gxc:value
-IMMI|gxc:event[type=gxt:Immigration]/gxc:value
-CENS|gxc:event[type=gxt:Census]/gxc:value
-PROB|gxc:event[type=gxt:Probate]/gxc:value
-WILL|gxc:event[type=gxt:Will]/gxc:value
-GRAD|gxc:event[type=gxt:Graduation]/gxc:value
-RETI|gxc:event[type=gxt:Retirement]/gxc:value
+BIRT|gxc:event[type=gx:Birth]/gxc:value
+CHR|gxc:event[type=gx:Christening]/gxc:value
+DEAT|gxc:event[type=gx:Death]/gxc:value
+BURI|gxc:event[type=gx:Burial]/gxc:value
+CREM|gxc:event[type=gx:CasteName]/gxc:value
+ADOP|gxc:relationship/gxc:characteristic[type=gx:Adopted]
+BAPM|gxc:event[type=gx:Baptism]/gxc:value
+BARM|gxc:event[type=gx:BarMitzvah]/gxc:value
+BASM|gxc:event[type=gx:BasMitzvah]/gxc:value
+BLES|gxc:event[type=gx:Blessing]/gxc:value
+CHRA|gxc:event[type=gx:Christening]/gxc:value
+CONF|gxc:event[type=gx:Confirmation]/gxc:value
+FCOM|gxc:event[type=gx:FirstCommunion]/gxc:value
+ORDN|gxc:event[type=gx:Ordination]/gxc:value
+NATU|gxc:event[type=gx:Naturalization]/gxc:value
+EMIG|gxc:event[type=gx:Emigration]/gxc:value
+IMMI|gxc:event[type=gx:Immigration]/gxc:value
+CENS|gxc:event[type=gx:Census]/gxc:value
+PROB|gxc:event[type=gx:Probate]/gxc:value
+WILL|gxc:event[type=gx:Will]/gxc:value
+GRAD|gxc:event[type=gx:Graduation]/gxc:value
+RETI|gxc:event[type=gx:Retirement]/gxc:value
 EVEN|gxc:event[type=custom]/gxc:value
 
 #### LDS_INDIVIDUAL_ORDINANCE ####
@@ -432,12 +432,12 @@ NOTE|todo:
 
 Legacy GEDCOM|GEDCOM X
 -------------|--------
-NPFX|gxc:part[type=gxt:Prefix]/gxc:text
-GIVN|gxc:part[type=gxt:Given]/gxc:text
-NICK|gxc:name[type=gxt:Nickname]/gxc:primaryForm/gxc:fullText
+NPFX|gxc:part[type=gx:Prefix]/gxc:text
+GIVN|gxc:part[type=gx:Given]/gxc:text
+NICK|gxc:name[type=gx:Nickname]/gxc:primaryForm/gxc:fullText
 SPFX|n/a todo:
-SURN|gxc:part[type=gxt:Surname]/gxc:text
-NSFX|gxc:part[type=gxt:Suffix]/gxc:text
+SURN|gxc:part[type=gx:Surname]/gxc:text
+NSFX|gxc:part[type=gx:Suffix]/gxc:text
 
 #### PERSONAL_NAME_STRUCTURE ####
 
@@ -445,12 +445,12 @@ Legacy GEDCOM|GEDCOM X
 -------------|--------
 NAME|gxc:name/gxc:primaryForm/gxc:fullText
 &nbsp;&nbsp;TYPE|gxc:name/gx:type
-&nbsp;&nbsp;NPFX|gxc:name/gxc:primaryForm/gxc:part[type=gxt:Prefix]/gxc:text
-&nbsp;&nbsp;GIVN|gxc:name/gxc:primaryForm/gxc:part[type=gxt:Given]/gxc:text
-&nbsp;&nbsp;NICK|gxc:name[type=gxt:Nickname]/gxc:primaryForm/gxc:fullText
+&nbsp;&nbsp;NPFX|gxc:name/gxc:primaryForm/gxc:part[type=gx:Prefix]/gxc:text
+&nbsp;&nbsp;GIVN|gxc:name/gxc:primaryForm/gxc:part[type=gx:Given]/gxc:text
+&nbsp;&nbsp;NICK|gxc:name[type=gx:Nickname]/gxc:primaryForm/gxc:fullText
 &nbsp;&nbsp;SPFX|n/a todo:
-&nbsp;&nbsp;SURN|gxc:name/gxc:primaryForm/gxc:part[type=gxt:Surname]/gxc:text
-&nbsp;&nbsp;NSFX|gxc:name/gxc:primaryForm/gxc:part[type=gxt:Suffix]/gxc:text
+&nbsp;&nbsp;SURN|gxc:name/gxc:primaryForm/gxc:part[type=gx:Surname]/gxc:text
+&nbsp;&nbsp;NSFX|gxc:name/gxc:primaryForm/gxc:part[type=gx:Suffix]/gxc:text
 &nbsp;&nbsp;FONE|gxc:name/gxc:alternateForm
 &nbsp;&nbsp;ROMN|gxc:name/gxc:alternateForm
 

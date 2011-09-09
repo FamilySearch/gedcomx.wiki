@@ -59,8 +59,8 @@ GEDCOM X RDF Schema Definitions
 -------------------------------
 
 The GEDCOM X model fits within RDF and supplies [RDF Schema](http://www.w3.org/TR/rdf-schema/) definitions for its 
-core namespaces, e.g. [types](namespaces/gxt.rdf.xml), [common](namespaces/gx.rdf.xml), [record](namespaces/gxr.rdf.xml), 
-and [conclusion](namespaces/gxc.rdf.xml)). The definitions of the GEDCOM X classes and properties provide the
+core namespaces, e.g. [common](namespaces/gx.rdf.xml), [record](namespaces/gxr.rdf.xml), and
+[conclusion](namespaces/gxc.rdf.xml)). The definitions of the GEDCOM X classes and properties provide the
 context for understanding how genealogical data is understood semantically by computers. By supplying the RDF Schema 
 definitions together with the [XML Schema](http://www.w3.org/XML/Schema) definitions, the GEDCOM X model is clear and 
 well-defined.
@@ -177,17 +177,17 @@ Consider the following HTML snippet which supplies the obituary for an ancestor 
 semantic markup:
 
 <pre class="prettyprint lang-xml">
-&lt;div typeof="gxc:Person" xmlns:gxc="http://gedcomx.org/conclusion/v1/" xmlns:gxt="http://gedcomx.org/types/"&gt;
+&lt;div typeof="gxc:Person" xmlns:gxc="http://gedcomx.org/conclusion/v1/" xmlns:gx="http://gedcomx.org/"&gt;
   &lt;h1 property="gxc:name"&gt;&lt;span property="gxc:primaryForm"&gt;&lt;span property="gxc:fullText"&gt;Alma Heaton&lt;/span&gt;&lt;/span&gt;&lt;/h1&gt;
 
-  &lt;p property="gxc:name" typeof="gxt:also_known_as"&gt;
+  &lt;p property="gxc:name" typeof="gx:AlsoKnownAs"&gt;
     "&lt;span property="gxc:primaryForm"&gt;&lt;span property="gxc:fullText"&gt;Professor of Fun&lt;/span&gt;&lt;/span&gt;"
   &lt;/p&gt;
 
-  &lt;p&gt;Alma Heaton, age 88, &lt;span property="gxc:event" typeof="gxt:death">graduated from this life on &lt;span property="gxc:date">Wednesday, 
+  &lt;p&gt;Alma Heaton, age 88, &lt;span property="gxc:event" typeof="gx:Death">graduated from this life on &lt;span property="gxc:date">Wednesday,
   &lt;span property="gxc:original">October 30, 2002&lt;/span>&lt;/span>&lt;/span>.&lt;/p&gt;
 
-  &lt;p&gt;&lt;span property="gxc:event" typeof="gxt:birth">He was born &lt;span property="gxc:date">on &lt;span property="gxc:original">June 18, 1914&lt;/span>&lt;/span> 
+  &lt;p&gt;&lt;span property="gxc:event" typeof="gx:Birth">He was born &lt;span property="gxc:date">on &lt;span property="gxc:original">June 18, 1914&lt;/span>&lt;/span>
   in &lt;span property="gxc:place">&lt;span property="gxc:original">Kanab, Utah&lt;/span>&lt;/span>&lt;/span> to 
   &lt;a rel="father" href="https://familysearch.org/pal:/MM9.1.p/MMMM-MM9">Israel H.&lt;/a> and 
   &lt;a rel="mother" href="https://familysearch.org/pal:/MM9.1.p/MMMM-MMC">Charlotte Cox Heaton&lt;/a>. He served a mission in Canada 
