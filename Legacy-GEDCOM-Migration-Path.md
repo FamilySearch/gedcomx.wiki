@@ -96,17 +96,14 @@ SOURCE_RECORD, SUBMISSION_RECORD, SUBMITTER_RECORD
 
 #### FAM_RECORD ####
 
-Note: there is currently no structure for a "family" in GEDCOM X. The legacy GEDCOM family
-record is normalized into its constituent relationships.
-
 Legacy GEDCOM|GEDCOM X
 -------------|--------
-FAM| n/a todo:
+FAM| gxc:family
 &nbsp;&nbsp;RESN|rdf:Description/dc:accessRights
 &nbsp;&nbsp;&lt;FAMILY_EVENT_STRUCTURE>|(see FAMILY_EVENT_STRUCTURE)
-&nbsp;&nbsp;HUSB|gxc:relationship[type=gx:Couple]/gxc:person1
-&nbsp;&nbsp;WIFE|gxc:relationship[type=gx:Couple]/gxc:person2
-&nbsp;&nbsp;CHIL|gxc:relationship[type=gx:ParentChild]/gxc:person2
+&nbsp;&nbsp;HUSB|gxc:family/gxc:parent1 AND/OR gxc:relationship[type=gx:Couple]/gxc:person1
+&nbsp;&nbsp;WIFE|gxc:family/gxc:parent1 AND/OR gxc:relationship[type=gx:Couple]/gxc:person2
+&nbsp;&nbsp;CHIL|gxc:family/gxc:child AND/OR gxc:relationship[type=gx:ParentChild]/gxc:person2
 &nbsp;&nbsp;NCHI| n/a todo:
 &nbsp;&nbsp;SUBM|gxc:relationship/gx:attribution/gx:contributor[rdf:resource->foaf:Agent]
 &nbsp;&nbsp;&lt;LDS_SPOUSE_SEALING>| n/a (LDS ordinances are not expressed by the GEDCOM X model, but are expressed by a proprietary model defined by FamilySearch.)
@@ -328,9 +325,9 @@ RESN|rdf:Description/dc:accessRights
 
 Legacy GEDCOM|GEDCOM X
 -------------|--------
-HUSB|gxc:relationship/gxc:person1
+HUSB|gxc:family/gxc:parent1 AND/OR gxc:relationship/gxc:person1
 &nbsp;&nbsp;AGE|gxc:person/gxc:characteristic[type=gx:Age]
-WIFE|gxc:relationship/gxc:person2
+WIFE|gxc:family/gxc:parent2 AND/OR gxc:relationship/gxc:person2
 &nbsp;&nbsp;AGE|gxc:person/gxc:characteristic[type=gx:Age]
 &lt;EVENT_DETAIL>|(see EVENT_DETAIL)
 
