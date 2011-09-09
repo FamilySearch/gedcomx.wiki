@@ -180,7 +180,9 @@ OBJE|rdf:Description[type=dctype:Image,MovingImage,Sound,etc.]
 
 #### NOTE_RECORD ####
 
-todo: model notes. see https://github.com/FamilySearch/gedcomx/issues/23
+Legacy GEDCOM|GEDCOM X
+-------------|--------
+NOTE | gx:note
 
 #### REPOSITORY_RECORD ####
 
@@ -423,7 +425,7 @@ OBJE|gx:source
 
 Legacy GEDCOM|GEDCOM X
 -------------|--------
-NOTE|todo:
+NOTE|gx:note
 
 #### PERSONAL_NAME_PIECES ####
 
