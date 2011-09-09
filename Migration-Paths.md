@@ -7,6 +7,8 @@ support the new genealogical data standard. Please contribute to this document s
 migration path or by enhancing the existing ones.
 
 * [[GEDCOM 5.5|Legacy GEDCOM Migration Path]]
+* [[DeadEnds|DeadEnds Mapping]]
+* [[OpenGen|OpenGen Mapping]]
 * [[GenXML|GenXML Migration Path]]
 * [[GRAMPS|GRAMPS Migration Path]]
 * [[GedML|GedML Migration Path]]
