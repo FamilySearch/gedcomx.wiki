@@ -28,7 +28,7 @@ tracker is for more than just bugs; it's also the place where the community can 
 conversations about important topics relevant to the standard.
 
 The [wiki](https://github.com/FamilySearch/gedcomx/wiki) is the place where the documentation pages are maintained.
-You can see this page, for example, [right here](https://github.com/FamilySearch/gedcomx/wiki/Self-Guided-Project-Tour).
+You can see this page, for example, [right here](https://github.com/FamilySearch/gedcomx/wiki/Self-Guided-Tour).
 A wiki page can actually be authored in a variety of different wiki formats (see [GitHub markup](https://github.com/github/markup))
 but the majority of pages are authored in [Markdown](http://daringfireball.net/projects/markdown/).
 
