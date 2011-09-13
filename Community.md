@@ -37,7 +37,10 @@ that is used to schedule meetings and other events, available in
 [iCAL](http://www.google.com/calendar/ical/gedcomx.org_j2q5ncshhtou4fed3mdgrbrpe4%40group.calendar.google.com/public/basic.ics),
 and [HTML](http://www.google.com/calendar/embed?src=gedcomx.org_j2q5ncshhtou4fed3mdgrbrpe4%40group.calendar.google.com&ctz=UTC) formats.
 
-If you feel like you need to ask a question, try submitting a question to [stackoverflow using tag "gedcomx"] (http://stackoverflow.com/questions/tagged/gedcomx)
+If you feel like you need to ask a question, we recommend that you put your question in the form of a task and submit a new issue
+so we can discuss it. For example, if you've got a question about something regarding source references, create a new issue
+entitled "clarify source references regarding ..." and put a statement about what needs to be clarified in the description.
+If it's a technical question, try submitting it to [stackoverflow using tag "gedcomx"] (http://stackoverflow.com/questions/tagged/gedcomx)
 or tweet at "#gedcomx".
 
 We don't have a mailing list. At least, not yet. We just haven't needed one yet. If you feel like you'd like to take a stab
