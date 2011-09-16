@@ -226,6 +226,15 @@ In order to support the [proof standard](https://wiki.familysearch.org/en/Geneal
 support the notion of [attribution](namespaces/gx_Attribution.html) that supplies a reference to the contributor of the data
 and a place to put a proof statement.
 
+Note
+----
+
+Many genealogical applications support the notion of a note that a contributor can apply to a set of data. To support such
+a notion, the [Note](namespaces/gx_Note.html) is used and applied to any instance of
+[Genealogical Resource](namespaces/gx_GenealogicalResource.html). In the GEDCOM X model, notes are used strictly for applying
+additional human-readable content and should not be used as a place to apply a proof statement (which belongs on an
+`attribution`.
+
 Extensibility Support
 ---------------------
 
