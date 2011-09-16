@@ -14,12 +14,13 @@ for a specific model, refer to one of the following:
 * [[Conclusion Model]]
 * [[Metadata Model]]
 
-XML vs. JSON
-------------
+Serialization Formats
+---------------------
 
-GEDCOM X defines both and XML format and a JSON format for its entities and data types. While the JSON format
-is defined for the convenience of application developers who for various reasons prefer it over XML, it
-is generally considered optional within the scope of portability concerns.
+GEDCOM X defines both an XML format and a JSON format for its entities and data types, and there may be
+definitions provided in the future for other serialization formats. While alternative formats
+are defined for the convenience of application developers who for various reasons prefer them over XML, these formats
+are to be considered non-normative within the scope of portability concerns.
 
 Even though XML has undeniably lost a lot of favor within mainstream development communities, it is still the
 ideal candidate for defining a stable, robust, platform-independent data model. All platforms have a rich
@@ -28,6 +29,8 @@ to provide important modeling features such as namespacing and type inheritance.
 
 For this reason, the developer documentation uses XML constructs to describe the GEDCOM X model and to provide
 examples of its use.
+
+To learn more about the definition of the standard JSON format see [[JSON Format]].
 
 Types and Elements
 ------------------
