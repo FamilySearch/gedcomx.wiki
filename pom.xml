@@ -13,7 +13,7 @@
     <gollum.site.sh>${basedir}/gollum-site.sh</gollum.site.sh>
     <env.label>localhost</env.label>
     <gae.version>1.5.1</gae.version>
-    <gedcomx.version>0.5.0.BUILD-SNAPSHOT</gedcomx.version>
+    <gedcomx.version>0.5.0</gedcomx.version>
   </properties>
 
   <dependencies>
