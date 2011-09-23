@@ -262,6 +262,14 @@ a notion, the [Note](namespaces/gx_Note.html) is used and applied to any instanc
 additional human-readable content and should not be used as a place to apply a proof statement (which belongs on an
 `attribution`.
 
+Collections
+-----------
+
+There is often a need to _describe_ a formal collection of something. A common example of this is a record collection, such as the 1940
+U.S. census. Formal collections are defined using the [collection element](namespaces/gx_el_collection.html), which supplies metadata
+such as the title, publisher, bibliographic citation, coverage, etc. of the collection as well as a list of items in the collection,
+referenced via URI.
+
 Extensibility Support
 ---------------------
 
