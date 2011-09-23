@@ -41,6 +41,7 @@ URI reference to the resource that it is describing. When representing RDF using
 of the description and an `rdf:about` attribute that specifies the URI of the resource being described:
 
 <code class="prettyprint lang-xml">
+```
 <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
   <rdf:Description rdf:ID="..." rdf:about="...">
     ...
@@ -53,6 +54,7 @@ of the description and an `rdf:about` attribute that specifies the URI of the re
   </rdf:Description>
   ...
 </rdf:RDF>
+```
 </code>
 
 GEDCOM X RDF Schema Definitions
@@ -73,6 +75,7 @@ that supplies a persona in the record. So the RDF Schema (which is itself a desc
 be supplied like this:
 
 <code class="prettyprint lang-xml">
+```
 <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
          xmlns:gxr="http://gedcomx.org/record/v1/">
   <rdf:Description rdf:ID="KHGK-JMV">
@@ -83,6 +86,7 @@ be supplied like this:
     ...
   </rdf:Description>
 </rdf:RDF>
+```
 </code>
 
 GEDCOM X RDF Description Elements
@@ -92,6 +96,7 @@ For each GEDCOM X namespace that supplies an RDF Schema definition, the top-leve
 be used as RDF description elements. For example, the following two metadata bundles are semantically identical:
 
 <code class="prettyprint lang-xml">
+```
 <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
          xmlns:gx="http://gedcomx.org/"
          xmlns:gxr="http://gedcomx.org/record/v1/">
@@ -104,9 +109,11 @@ be used as RDF description elements. For example, the following two metadata bun
     ...
   </rdf:Description>
 </rdf:RDF>
+```
 </code>
 
 <code class="prettyprint lang-xml">
+```
 <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
             xmlns:gx="http://gedcomx.org/"
             xmlns:gxr="http://gedcomx.org/record/v1/">
@@ -116,6 +123,7 @@ be used as RDF description elements. For example, the following two metadata bun
   </gxr:record>
 
 </rdf:RDF>
+```
 </code>
 
 Broadening the Scope
@@ -131,6 +139,7 @@ For example, consider the following metadata bundle that describes a record, it'
 from which that record was indexed:
 
 <code class="prettyprint lang-xml">
+```
 <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
          xmlns:dcterms="http://purl.org/dc/dcmitype/"
          xmlns:gx="http://gedcomx.org/"
@@ -161,6 +170,7 @@ from which that record was indexed:
     ...
   </rdf:Description>
 </rdf:RDF>
+```
 </code>
 
 Semantic Markup for WWW Pages
@@ -177,6 +187,7 @@ Consider the following HTML snippet which supplies the obituary for an ancestor 
 semantic markup:
 
 <code class="prettyprint lang-xml">
+```
 <div typeof="gxc:Person" xmlns:gxc="http://gedcomx.org/conclusion/v1/" xmlns:gx="http://gedcomx.org/">
   <h1 property="gxc:name"><span property="gxc:primaryForm"><span property="gxc:fullText">Alma Heaton</span></span></h1>
 
@@ -199,6 +210,7 @@ semantic markup:
 
   ...
 </div>
+```
 </code>
 
 Note that not all semantic markup was applied in the above example. The GEDCOM X model defines properties for

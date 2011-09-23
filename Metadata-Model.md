@@ -50,15 +50,18 @@ as a "shortcut" to define a description without explicitly specifying its type. 
 bundles are semantically identical:
 
 <code class="prettyprint lang-xml">
+```
 <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
   <rdf:Description rdf:ID="12345">
     <rdf:type rdf:resource="http://gedcomx.org/record/v1/Record"/>
     ...
   </rdf:Description>
 </rdf:RDF>
+```
 </code>
 
 <code class="prettyprint lang-xml">
+```
 <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
             xmlns:gxr="http://gedcomx.org/record/v1/">
   <gxr:record rdf:ID="12345">
@@ -66,6 +69,7 @@ bundles are semantically identical:
   </gxr:record>
 
 </rdf:RDF>
+```
 </code>
 
 For details about each top-level resource, see it's [associated documentation](namespaces/index.html).
