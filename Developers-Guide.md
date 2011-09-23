@@ -108,7 +108,7 @@ Resource references conform to the conventions established by the
 attribute named `resource` on the reference element. In XML format, the `resource` attribute is defined in the 
 `http://www.w3.org/1999/02/22-rdf-syntax-ns#` namespace. For example, a conclusion person linking to its sources:
 
-<code class="prettyprint lang-xml">
+<pre class="prettyprint lang-xml">
 ```
 <person xmlns="http://gedcomx.org/conclusion/v1"
         xmlns:gx="http://gedcomx.org/"
@@ -119,13 +119,13 @@ attribute named `resource` on the reference element. In XML format, the `resourc
   ...
 </person>
 ```
-</code>
+</pre>
 
 References to resources that have been assigned a _persistentId_ should use the _persistentId_ as the value of the _resource_ attribute.
 References to data that do not have a _persistentId_ should be done using a URI fragment. For example, a record relationship
 referencing its personas within the context of a record:
 
-<code class="prettyprint lang-xml">
+<pre class="prettyprint lang-xml">
 ```
 <record xmlns="http://gedcomx.org/record/v1"
         xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
@@ -143,7 +143,7 @@ referencing its personas within the context of a record:
   ...
 </record>
 ```
-</code>
+</pre>
 
 For more information about URIs and resource references, a good reference is 
 [Architecture of the World Wide Web, Volume One, Section 2.2](http://www.w3.org/TR/webarch/#id-resources). For more information
@@ -283,7 +283,7 @@ added at the extension point are not guaranteed to be portable across systems or
 
 Consider the following example of an extension on a name conclusion of a person:
 
-<code class="prettyprint lang-xml">
+<pre class="prettyprint lang-xml">
 ```
 <person xmlns="http://gedcomx.org/conclusion/v1"
         xmlns:fs="http://familysearch.org/v1">
@@ -295,4 +295,4 @@ Consider the following example of an extension on a name conclusion of a person:
   ...
 </person>
 ```
-</code>
+</pre>

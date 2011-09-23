@@ -24,7 +24,7 @@ of source references. One of those source references identifies the record being
 
 **online record**
 
-<code class="prettyprint lang-xml">
+<pre class="prettyprint lang-xml">
 ```
 <record xmlns="http://gedcomx.org/record/v1/"
     xmlns:gx="http://gedcomx.org/"
@@ -34,11 +34,11 @@ of source references. One of those source references identifies the record being
   ...
 </record>
 ```
-</code>
+</pre>
 
 **conclusion person**
 
-<code class="prettyprint lang-xml">
+<pre class="prettyprint lang-xml">
 ```
 <person xmlns="http://gedcomx.org/conclusion/v1/"
       xmlns:gx="http://gedcomx.org/"
@@ -53,7 +53,7 @@ of source references. One of those source references identifies the record being
   ...
 </person>
 ```
-</code>
+</pre>
 
 Citing Local Indexed Record Data
 --------------------------------
@@ -73,7 +73,7 @@ of source references. One of those source references identifies the record being
 
 **local record**
 
-<code class="prettyprint lang-xml">
+<pre class="prettyprint lang-xml">
 ```
 <record rdf:ID="abcdef"
     xmlns="http://gedcomx.org/record/v1/"
@@ -82,11 +82,11 @@ of source references. One of those source references identifies the record being
   ...
 </record>
 ```
-</code>
+</pre>
 
 **conclusion person**
 
-<code class="prettyprint lang-xml">
+<pre class="prettyprint lang-xml">
 ```
 <person xmlns="http://gedcomx.org/conclusion/v1/"
         xmlns:gx="http://gedcomx.org/"
@@ -101,7 +101,7 @@ of source references. One of those source references identifies the record being
   ...
 </person>
 ```
-</code>
+</pre>
 
 Citing Online Sources That Do Not Carry Source Metadata
 -------------------------------------------------------
@@ -122,7 +122,7 @@ via URL.
 
 **source description**
 
-<code class="prettyprint lang-xml">
+<pre class="prettyprint lang-xml">
 ```
 <rdf:Description rdf:about="http://example.org/myancestor.html">
   <rdf:type rdf:resource="http://purl.org/dc/dcmitype/Text"/>
@@ -132,11 +132,11 @@ via URL.
   ...
 </rdf:Description>
 ```
-</code>
+</pre>
 
 **conclusion person**
 
-<code class="prettyprint lang-xml">
+<pre class="prettyprint lang-xml">
 ```
 <person xmlns="http://gedcomx.org/conclusion/v1/"
         xmlns:gx="http://gedcomx.org/"
@@ -152,7 +152,7 @@ via URL.
   ...
 </person>
 ```
-</code>
+</pre>
 
 Citing Physical Artifacts
 -------------------------
@@ -173,7 +173,7 @@ book by id.
 
 **source description**
 
-<code class="prettyprint lang-xml">
+<pre class="prettyprint lang-xml">
 ```
 <rdf:Description rdf:about="isbn:76543267890">
   <rdf:type rdf:resource="http://purl.org/dc/dcmitype/Text"/>
@@ -182,11 +182,11 @@ book by id.
   ...
 </rdf:Description>
 ```
-</code>
+</pre>
 
 **conclusion person**
 
-<code class="prettyprint lang-xml">
+<pre class="prettyprint lang-xml">
 ```
 <person xmlns="http://gedcomx.org/conclusion/v1/"
         xmlns:gx="http://gedcomx.org/"
@@ -202,7 +202,7 @@ book by id.
   ...
 </person>
 ```
-</code>
+</pre>
 
 Citing Conclusions
 ------------------
@@ -228,7 +228,7 @@ of those source references identifies the other conclusion person being cited as
 
 **conclusion person being cited**
 
-<code class="prettyprint lang-xml">
+<pre class="prettyprint lang-xml">
 ```
 <person xmlns="http://gedcomx.org/conclusion/v1/"
         xmlns:gx="http://gedcomx.org/">
@@ -236,11 +236,11 @@ of those source references identifies the other conclusion person being cited as
   ...
 </person>
 ```
-</code>
+</pre>
 
 **conclusion person**
 
-<code class="prettyprint lang-xml">
+<pre class="prettyprint lang-xml">
 ```
 <person xmlns="http://gedcomx.org/conclusion/v1/"
         xmlns:gx="http://gedcomx.org/"
@@ -250,4 +250,4 @@ of those source references identifies the other conclusion person being cited as
   ...
 </person>
 ```
-</code>
+</pre>
