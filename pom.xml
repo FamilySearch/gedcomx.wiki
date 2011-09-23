@@ -51,6 +51,12 @@
       <scope>compile</scope>
     </dependency>
 
+    <dependency>
+      <groupId>org.gedcomx</groupId>
+      <artifactId>gedcomx-metadata</artifactId>
+      <version>${gedcomx.version}</version>
+      <scope>compile</scope>
+    </dependency>
   </dependencies>
 
   <build>
