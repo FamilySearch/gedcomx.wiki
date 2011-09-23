@@ -40,20 +40,20 @@ URI reference to the resource that it is describing. When representing RDF using
 `rdf:RDF` element which contains `rdf:Description` elements, possibly having an `rdf:ID` attribute that specifies the id
 of the description and an `rdf:about` attribute that specifies the URI of the resource being described:
 
-<pre class="prettyprint lang-xml">
-&lt;rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"&gt;
-  &lt;rdf:Description rdf:ID="..." rdf:about="..."&gt;
+<code class="prettyprint lang-xml">
+<rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+  <rdf:Description rdf:ID="..." rdf:about="...">
     ...
-  &lt;/rdf:Description&gt;
-  &lt;rdf:Description rdf:ID="..." rdf:about="..."&gt;
+  </rdf:Description>
+  <rdf:Description rdf:ID="..." rdf:about="...">
     ...
-  &lt;/rdf:Description&gt;
-  &lt;rdf:Description rdf:ID="..." rdf:about="..."&gt;
+  </rdf:Description>
+  <rdf:Description rdf:ID="..." rdf:about="...">
     ...
-  &lt;/rdf:Description&gt;
+  </rdf:Description>
   ...
-&lt;/rdf:RDF&gt;
-</pre>
+</rdf:RDF>
+</code>
 
 GEDCOM X RDF Schema Definitions
 -------------------------------
@@ -72,18 +72,18 @@ identified by the URI `http://gedcomx.org/record/v1/Record` an a property identi
 that supplies a persona in the record. So the RDF Schema (which is itself a description) describes data that might
 be supplied like this:
 
-<pre class="prettyprint lang-xml">
-&lt;rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
-            xmlns:gxr="http://gedcomx.org/record/v1/"&gt;
-  &lt;rdf:Description rdf:ID="KHGK-JMV"&gt;
-    &lt;rdf:type rdf:resource="http://gedcomx.org/record/v1/Record"/&gt;
-    &lt;gxr:persona&gt;
+<code class="prettyprint lang-xml">
+<rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+         xmlns:gxr="http://gedcomx.org/record/v1/">
+  <rdf:Description rdf:ID="KHGK-JMV">
+    <rdf:type rdf:resource="http://gedcomx.org/record/v1/Record"/>
+    <gxr:persona>
       ...
-    &lt;/gxr:persona&gt;
+    </gxr:persona>
     ...
-  &lt;/rdf:Description&gt;
-&lt;/rdf:RDF&gt;
-</pre>
+  </rdf:Description>
+</rdf:RDF>
+</code>
 
 GEDCOM X RDF Description Elements
 ---------------------------------
@@ -91,32 +91,32 @@ GEDCOM X RDF Description Elements
 For each GEDCOM X namespace that supplies an RDF Schema definition, the top-level resource elements of that namespace can 
 be used as RDF description elements. For example, the following two metadata bundles are semantically identical:
 
-<pre class="prettyprint lang-xml">
-&lt;rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
-            xmlns:gx="http://gedcomx.org/v1/"
-            xmlns:gxr="http://gedcomx.org/record/v1/"&gt;
-  &lt;rdf:Description rdf:ID="KHGK-JMV"&gt;
-    &lt;rdf:type rdf:resource="http://gedcomx.org/record/v1/Record"/&gt;
-    &lt;gx:persistentId&gt;https://familysearch.org/pal:/MM9.1.r/KHGK-JMV&lt;/gx:persistentId&gt;
-    &lt;gxr:persona&gt;
+<code class="prettyprint lang-xml">
+<rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+         xmlns:gx="http://gedcomx.org/"
+         xmlns:gxr="http://gedcomx.org/record/v1/">
+  <rdf:Description rdf:ID="KHGK-JMV">
+    <rdf:type rdf:resource="http://gedcomx.org/record/v1/Record"/>
+    <gx:persistentId>https://familysearch.org/pal:/MM9.1.r/KHGK-JMV</gx:persistentId>
+    <gxr:persona>
       ...
-    &lt;/gxr:persona&gt;
+    </gxr:persona>
     ...
-  &lt;/rdf:Description&gt;
-&lt;/rdf:RDF&gt;
-</pre>
+  </rdf:Description>
+</rdf:RDF>
+</code>
 
-<pre class="prettyprint lang-xml">
-&lt;rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
-            xmlns:gx="http://gedcomx.org/v1/"
-            xmlns:gxr="http://gedcomx.org/record/v1/"&gt;
-  &lt;gxr:record rdf:ID="KHGK-JMV"&gt;
-    &lt;gx:persistentId&gt;https://familysearch.org/pal:/MM9.1.r/KHGK-JMV&lt;/gx:persistentId&gt;
+<code class="prettyprint lang-xml">
+<rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+            xmlns:gx="http://gedcomx.org/"
+            xmlns:gxr="http://gedcomx.org/record/v1/">
+  <gxr:record rdf:ID="KHGK-JMV">
+    <gx:persistentId>https://familysearch.org/ark:/MM9.1.r/KHGK-JMV</gx:persistentId>
     ...
-  &lt;/gxr:record&gt;
+  </gxr:record>
 
-&lt;/rdf:RDF&gt;
-</pre>
+</rdf:RDF>
+</code>
 
 Broadening the Scope
 --------------------
@@ -130,38 +130,38 @@ users and organizations that can contribute data.
 For example, consider the following metadata bundle that describes a record, it's collection and the image
 from which that record was indexed:
 
-<pre class="prettyprint lang-xml">
-&lt;rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
-            xmlns:dcterms="http://purl.org/dc/dcmitype/"
-            xmlns:gx="http://gedcomx.org/v1/"
-            xmlns:gxr="http://gedcomx.org/record/v1/"&gt;
-  &lt;gxr:record rdf:ID="KHGK-JMV"&gt;
-    &lt;gxr:collection rdf:resource="https://familysearch.org/collection/12345"/&gt;
+<code class="prettyprint lang-xml">
+<rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+         xmlns:dcterms="http://purl.org/dc/dcmitype/"
+         xmlns:gx="http://gedcomx.org/"
+         xmlns:gxr="http://gedcomx.org/record/v1/">
+  <gxr:record rdf:ID="KHGK-JMV">
+    <gxr:collection rdf:resource="https://familysearch.org/collection/12345"/>
     ...
-    &lt;gx:source rdf:resource="https://familysearch.org/records/1880-census-page5678.jpg"/&gt;
+    <gx:source rdf:resource="https://familysearch.org/records/1880-census-page5678.jpg"/>
     ...
-  &lt;/gxr:record&gt;
+  </gxr:record>
 
-  &lt;!-- the following description is "about" collection 12345, 
-          which is the collection referenced by the record above. --&gt;
-  &lt;rdf:Description rdf:about="https://familysearch.org/collection/12345"&gt;
-    &lt;rdf:type rdf:resource="http://purl.org/dc/dcmitype/Collection"/&gt;
-    &lt;dcterms:title&gt;1880 Census&lt;/dcterms:title&gt;
-    &lt;dcterms:description&gt;...&lt;/dcterms:description&gt;
-    &lt;dcterms:publisher&gt;...&lt;/dcterms:publisher&gt;
+  <!-- the following description is "about" collection 12345, 
+          which is the collection referenced by the record above. -->
+  <rdf:Description rdf:about="https://familysearch.org/collection/12345">
+    <rdf:type rdf:resource="http://purl.org/dc/dcmitype/Collection"/>
+    <dcterms:title>1880 Census</dcterms:title>
+    <dcterms:description>...</dcterms:description>
+    <dcterms:publisher>...</dcterms:publisher>
     ...
-  &lt;/rdf:Description&gt;
+  </rdf:Description>
 
-  &lt;!-- the following description is "about" image "1880-census-page5678.jpg", 
-          which is the image from which the record above was indexed. --&gt;
-  &lt;rdf:Description rdf:about="https://familysearch.org/records/1880-census-page5678.jpg"&gt;
-    &lt;rdf:type rdf:resource="http://purl.org/dc/dcmitype/Image"/&gt;
-    &lt;dcterms:title&gt;1880 Census, Page 5678, Digital Image&lt;/dcterms:title&gt;
-    &lt;dcterms:format&gt;image/jpeg&lt;/dcterms:format&gt;
+  <!-- the following description is "about" image "1880-census-page5678.jpg", 
+          which is the image from which the record above was indexed. -->
+  <rdf:Description rdf:about="https://familysearch.org/records/1880-census-page5678.jpg">
+    <rdf:type rdf:resource="http://purl.org/dc/dcmitype/Image"/>
+    <dcterms:title>1880 Census, Page 5678, Digital Image</dcterms:title>
+    <dcterms:format>image/jpeg</dcterms:format>
     ...
-  &lt;/rdf:Description&gt;
-&lt;/rdf:RDF&gt;
-</pre>
+  </rdf:Description>
+</rdf:RDF>
+</code>
 
 Semantic Markup for WWW Pages
 ----------------------------
@@ -176,30 +176,30 @@ The mechanism by which this "semantic markup" is applied is [RDFa](http://www.w3
 Consider the following HTML snippet which supplies the obituary for an ancestor and applies
 semantic markup:
 
-<pre class="prettyprint lang-xml">
-&lt;div typeof="gxc:Person" xmlns:gxc="http://gedcomx.org/conclusion/v1/" xmlns:gx="http://gedcomx.org/"&gt;
-  &lt;h1 property="gxc:name"&gt;&lt;span property="gxc:primaryForm"&gt;&lt;span property="gxc:fullText"&gt;Alma Heaton&lt;/span&gt;&lt;/span&gt;&lt;/h1&gt;
+<code class="prettyprint lang-xml">
+<div typeof="gxc:Person" xmlns:gxc="http://gedcomx.org/conclusion/v1/" xmlns:gx="http://gedcomx.org/">
+  <h1 property="gxc:name"><span property="gxc:primaryForm"><span property="gxc:fullText">Alma Heaton</span></span></h1>
 
-  &lt;p property="gxc:name" typeof="gx:AlsoKnownAs"&gt;
-    "&lt;span property="gxc:primaryForm"&gt;&lt;span property="gxc:fullText"&gt;Professor of Fun&lt;/span&gt;&lt;/span&gt;"
-  &lt;/p&gt;
+  <p property="gxc:name" typeof="gx:AlsoKnownAs">
+    "<span property="gxc:primaryForm"><span property="gxc:fullText">Professor of Fun</span></span>"
+  </p>
 
-  &lt;p&gt;Alma Heaton, age 88, &lt;span property="gxc:event" typeof="gx:Death">graduated from this life on &lt;span property="gxc:date">Wednesday,
-  &lt;span property="gxc:original">October 30, 2002&lt;/span>&lt;/span>&lt;/span>.&lt;/p&gt;
+  <p>Alma Heaton, age 88, <span property="gxc:event" typeof="gx:Death">graduated from this life on <span property="gxc:date">Wednesday,
+  <span property="gxc:original">October 30, 2002</span></span></span>.</p>
 
-  &lt;p&gt;&lt;span property="gxc:event" typeof="gx:Birth">He was born &lt;span property="gxc:date">on &lt;span property="gxc:original">June 18, 1914&lt;/span>&lt;/span>
-  in &lt;span property="gxc:place">&lt;span property="gxc:original">Kanab, Utah&lt;/span>&lt;/span>&lt;/span> to 
-  &lt;a rel="father" href="https://familysearch.org/pal:/MM9.1.p/MMMM-MM9">Israel H.&lt;/a> and 
-  &lt;a rel="mother" href="https://familysearch.org/pal:/MM9.1.p/MMMM-MMC">Charlotte Cox Heaton&lt;/a>. He served a mission in Canada 
-  from 1935-36. Alma served in the Army during World War II. &lt;span typeof="gxc:Relationship">He married 
-  &lt;a rel="spouse" href="https://familysearch.org/pal:/MM9.1.p/MMMM-MM5">Marie Bishop&lt;/a> 
-  &lt;span property="gxc:event" typeof="gxc:marriage">on &lt;span property="gxc:date">&lt;span property="gxc:original">April 13, 1943&lt;/span>&lt;/span> 
-  in the &lt;span property="gxc:place">&lt;span property="gxc:original">Salt Lake Temple&lt;/span>&lt;/span>.&lt;/span>&lt;/span> He developed an early love 
-  of dancing in his youth and after being discharged ...&lt;/p&gt;
+  <p><span property="gxc:event" typeof="gx:Birth">He was born <span property="gxc:date">on <span property="gxc:original">June 18, 1914</span></span>
+  in <span property="gxc:place"><span property="gxc:original">Kanab, Utah</span></span></span> to 
+  <a rel="father" href="https://familysearch.org/pal:/MM9.1.p/MMMM-MM9">Israel H.</a> and 
+  <a rel="mother" href="https://familysearch.org/pal:/MM9.1.p/MMMM-MMC">Charlotte Cox Heaton</a>. He served a mission in Canada 
+  from 1935-36. Alma served in the Army during World War II. <span typeof="gxc:Relationship">He married 
+  <a rel="spouse" href="https://familysearch.org/pal:/MM9.1.p/MMMM-MM5">Marie Bishop</a> 
+  <span property="gxc:event" typeof="gxc:marriage">on <span property="gxc:date"><span property="gxc:original">April 13, 1943</span></span> 
+  in the <span property="gxc:place"><span property="gxc:original">Salt Lake Temple</span></span>.</span></span> He developed an early love 
+  of dancing in his youth and after being discharged ...</p>
 
   ...
-&lt;/div&gt;
-</pre>
+</div>
+</code>
 
 Note that not all semantic markup was applied in the above example. The GEDCOM X model defines properties for
 age, missionary service, military service, etc. that are not applied above.

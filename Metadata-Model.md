@@ -55,25 +55,24 @@ as RDF descriptions that can be bundled in an RDF Metadata Bundle. The element o
 as a "shortcut" to define a description without explicitly specifying its type. For example, the following two metadata
 bundles are semantically identical:
 
-<pre class="prettyprint lang-xml">
-&lt;rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
-            xmlns:gxr="http://gedcomx.org/record/v1/"&gt;
-  &lt;rdf:Description rdf:ID="12345"&gt;
-    &lt;rdf:type rdf:resource="http://gedcomx.org/record/v1/Record"/&gt;
+<code class="prettyprint lang-xml">
+<rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+  <rdf:Description rdf:ID="12345">
+    <rdf:type rdf:resource="http://gedcomx.org/record/v1/Record"/>
     ...
-  &lt;/rdf:Description&gt;
-&lt;/rdf:RDF&gt;
-</pre>
+  </rdf:Description>
+</rdf:RDF>
+</code>
 
-<pre class="prettyprint lang-xml">
-&lt;rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
-            xmlns:gxr="http://gedcomx.org/record/v1/"&gt;
-  &lt;gxr:record rdf:ID="12345"&gt;
+<code class="prettyprint lang-xml">
+<rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+            xmlns:gxr="http://gedcomx.org/record/v1/">
+  <gxr:record rdf:ID="12345">
     ...
-  &lt;/gxr:record&gt;
+  </gxr:record>
 
-&lt;/rdf:RDF&gt;
-</pre>
+</rdf:RDF>
+</code>
 
 For details about each top-level resource, see it's [associated documentation](namespaces/index.html).
 

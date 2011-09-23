@@ -54,23 +54,25 @@ used as a handle to reference it from other data. (See "Data References" below.)
 defined within the `http://www.w3.org/1999/02/22-rdf-syntax-ns#` namespace and is of type 
 [xml:ID](http://www.w3.org/TR/xmlschema-2/#ID).
 
-The `GenealogicalResource` type also provides support for source references. In other words, sources are a core concept
-that is applied to all genealogical resources. For more information, see "Source References" below.
-
 Unless specified otherwise, the `ID` is only reliably unique within a well-defined context specified by the application.
 The `ID` doesn't have to be persistent (although many applications may implement it that way). For implications
 of this, see "Data References" below.
 
-Top-Level Resources
--------------------
+Genealogical Entities
+---------------------
 
-Each GEDCOM X namespace normally provides a few definitions of top-level _resources_. Resource definitions are 
-_elements_ that are intended to specify the top-level, standalone, uniquely identifiable entities for the 
-namespace. Top-level resources generally define the basic units of persistence for the namespace and as such have 
-identifiers that are unique and consistent across the system or application that hosts them.
+Each GEDCOM X namespace normally provides a few definitions of "top-level resources". These top-level resources are
+specialized types of genealogical resources that are intended to specify the first-class, top-level, standalone, uniquely
+identifiable _elements_ for the namespace. These entities generally define the basic units of persistence for the
+namespace and as such have identifiers that are unique and consistent across the system or application that hosts them.
 
-To support migration of resources from one system to another, many resource definitions support a list of 
-[alternate ids](namespaces/gx_AlternateId.html)that can be used to track their ids in other systems or applications.
+The base type for the definition of an entity is the [genealogical entity](namespaces/gx_GenealogicalEntity.html). The
+`GenealogicalEntity` type defines supports for persistent identifiers, sources, source metadata, and notes. To support
+migration of resources from one system to another, genealogical entities also support a list of
+[alternate ids](namespaces/gx_AlternateId.html) that can be used to track their ids in other systems or applications.
+
+For more information about the properties common to a [genealogical entity](namespaces/gx_GenealogicalEntity.html), see
+the appropriate section below.
 
 Persistent Identifiers
 ----------------------
@@ -83,9 +85,8 @@ a response that either returns the resource, supplies its current location, or g
 cannot be accessed (e.g. permission denied).
 
 The idea behind persistent identifiers is to provide a reasonable amount of confidence to genealogical application designers
-that the references to these resources won't break.
-
-todo: Refer to the PAL specification.
+that the references to these resources won't break. For an example of an implementation of a persistent identifier, see
+[Artifact Resource Key (ARK)](https://wiki.ucop.edu/display/Curation/ARK).
 
 Resource References
 -------------------
@@ -101,35 +102,38 @@ Resource references conform to the conventions established by the
 attribute named `resource` on the reference element. In XML format, the `resource` attribute is defined in the 
 `http://www.w3.org/1999/02/22-rdf-syntax-ns#` namespace. For example, a conclusion person linking to its sources:
 
-<pre class="prettyprint lang-xml">
-&lt;person xmlns="http://gedcomx.org/conclusion/v1" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+<code class="prettyprint lang-xml">
+<person xmlns="http://gedcomx.org/conclusion/v1"
+        xmlns:gx="http://gedcomx.org/"
+        xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
   ...
-  &lt;source rdf:resource="http://gedcomx.org/source/12345"/>
-  &lt;source rdf:resource="http://gedcomx.org/source/67890"/>
+  <gx:source rdf:resource="http://gedcomx.org/source/12345"/>
+  <gx:source rdf:resource="http://gedcomx.org/source/67890"/>
   ...
-&lt;/person>
-</pre>
+</person>
+</code>
 
 References to resources that have been assigned a _persistentId_ should use the _persistentId_ as the value of the _resource_ attribute.
 References to data that do not have a _persistentId_ should be done using a URI fragment. For example, a record relationship
 referencing its personas within the context of a record:
 
-<pre class="prettyprint lang-xml">
-&lt;record xmlns="http://gedcomx.org/record/v1" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+<code class="prettyprint lang-xml">
+<record xmlns="http://gedcomx.org/record/v1"
+        xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
   ...
-  &lt;persona rdf:ID="12345">
+  <persona rdf:ID="12345">
     ...
-  &lt;/persona>
-  &lt;persona rdf:ID="67890">
+  </persona>
+  <persona rdf:ID="67890">
     ...
-  &lt;/persona>
-  &lt;relationship>
-    &lt;persona1 rdf:resource="#12345"/>
-    &lt;persona2 rdr:resource="#67890"/>
-  &lt;/relationship>
+  </persona>
+  <relationship>
+    <persona1 rdf:resource="#12345"/>
+    <persona2 rdr:resource="#67890"/>
+  </relationship>
   ...
-&lt;/person>
-</pre>
+</person>
+</code>
 
 For more information about URIs and resource references, a good reference is 
 [Architecture of the World Wide Web, Volume One, Section 2.2](http://www.w3.org/TR/webarch/#id-resources). For more information
@@ -149,9 +153,7 @@ Sources can take the form of many different types of physical and digital resour
 images, sound recordings, collections, web pages, grave stones, and obituaries are all examples of potential
 sources of genealogical information. As resource references, source references identify these resources using 
 a URI. Source references may also supply information about the type of resource being cited as a source
-using the `gx:type` attribute (`gx` being the namespace prefix for the `http://gedcomx.org/v1/` namespace). The 
-`gx:type` attribute is a shortcut for the `rdf:type` element that is 
-[defined by RDF](http://www.w3.org/TR/2004/REC-rdf-concepts-20040210/#section-Datatypes-intro).
+using the `gx:type` attribute (`gx` being the namespace prefix for the `http://gedcomx.org/` namespace).
 GEDCOM X recognizes the [Dublin Core Type Vocabulary](http://dublincore.org/documents/dcmi-type-vocabulary/) to
 define valid source types and enhances it by adding the following types:
 
@@ -160,6 +162,10 @@ Type | Description
 `http://gedcomx.org/record/v1/Record` | A [record](namespaces/gxr_el_record.html).
 `http://gedcomx.org/record/v1/Persona` | A [persona](namespaces/gxr_persona.html) in a record.
 `http://gedcomx.org/conclusion/v1/Person` | A [conclusion person](namespaces/gxc_el_person.html).
+
+### Source Reference Examples ###
+
+To see some common examples of source references, see [[Source Reference Examples]].
 
 ### Source Metadata ###
 
@@ -182,8 +188,9 @@ and note the examples in [Appendix A](http://dublincore.org/documents/2008/01/14
 
 Some resources supply their source metadata as part of their definition. This is true of all the GEDCOM X data
 types such as [Record](namespaces/gxr_Record.html), [Persona](namespaces/gxr_Persona.html), and
-[Person](namespaces/gxc_Person.html). This _may_ be true of other types of resources, depending on
-whether the resource provider supplies this metadata.
+[Person](namespaces/gxc_Person.html). This means that all GEDCOM X entities (including conclusion entities) can
+be cited as evidence to support other conclusions. Other types of resources may also supply source metadata,
+depending on whether the resource provider supplies this metadata.
 
 Of particular note are resources that are available on the World Wide Web. [HTML](http://en.wikipedia.org/wiki/Html) web
 pages may supply source metadata using [RDFa](http://www.w3.org/TR/rdfa-in-html/). (As a sidenote, RDFa may
@@ -244,13 +251,14 @@ added at the extension point are not guaranteed to be portable across systems or
 
 Consider the following example of an extension on a name conclusion of a person:
 
-<pre class="prettyprint lang-xml">
-&lt;person xmlns="http://gedcomx.org/conclusion/v1" xmlns:fs="http://familysearch.org/v1">
+<code class="prettyprint lang-xml">
+<person xmlns="http://gedcomx.org/conclusion/v1"
+        xmlns:fs="http://familysearch.org/v1">
   ...
-  &lt;name>
+  <name>
     ...
-    &lt;fs:submitter>user:abcde&lt;/fs:submitter>
-  &lt;/name>
+    <fs:submitter>user:abcde</fs:submitter>
+  </name>
   ...
-&lt;/person>
-</pre>
+</person>
+</code>
