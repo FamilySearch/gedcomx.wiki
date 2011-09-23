@@ -109,16 +109,14 @@ attribute named `resource` on the reference element. In XML format, the `resourc
 `http://www.w3.org/1999/02/22-rdf-syntax-ns#` namespace. For example, a conclusion person linking to its sources:
 
 <pre class="prettyprint lang-xml">
-```
-<person xmlns="http://gedcomx.org/conclusion/v1"
+&lt;person xmlns="http://gedcomx.org/conclusion/v1"
         xmlns:gx="http://gedcomx.org/"
         xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
   ...
-  <gx:source rdf:resource="http://gedcomx.org/source/12345"/>
-  <gx:source rdf:resource="http://gedcomx.org/source/67890"/>
+  &lt;gx:source rdf:resource="http://gedcomx.org/source/12345"/>
+  &lt;gx:source rdf:resource="http://gedcomx.org/source/67890"/>
   ...
-</person>
-```
+&lt;/person>
 </pre>
 
 References to resources that have been assigned a _persistentId_ should use the _persistentId_ as the value of the _resource_ attribute.
@@ -126,23 +124,21 @@ References to data that do not have a _persistentId_ should be done using a URI 
 referencing its personas within the context of a record:
 
 <pre class="prettyprint lang-xml">
-```
-<record xmlns="http://gedcomx.org/record/v1"
+&lt;record xmlns="http://gedcomx.org/record/v1"
         xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
   ...
-  <persona rdf:ID="12345">
+  &lt;persona rdf:ID="12345">
     ...
-  </persona>
-  <persona rdf:ID="67890">
+  &lt;/persona>
+  &lt;persona rdf:ID="67890">
     ...
-  </persona>
-  <relationship>
-    <persona1 rdf:resource="#12345"/>
-    <persona2 rdr:resource="#67890"/>
-  </relationship>
+  &lt;/persona>
+  &lt;relationship>
+    &lt;persona1 rdf:resource="#12345"/>
+    &lt;persona2 rdr:resource="#67890"/>
+  &lt;/relationship>
   ...
-</record>
-```
+&lt;/record>
 </pre>
 
 For more information about URIs and resource references, a good reference is 
@@ -284,15 +280,13 @@ added at the extension point are not guaranteed to be portable across systems or
 Consider the following example of an extension on a name conclusion of a person:
 
 <pre class="prettyprint lang-xml">
-```
-<person xmlns="http://gedcomx.org/conclusion/v1"
+&lt;person xmlns="http://gedcomx.org/conclusion/v1"
         xmlns:fs="http://familysearch.org/v1">
   ...
-  <name>
+  &lt;name>
     ...
-    <fs:submitter>user:abcde</fs:submitter>
-  </name>
+    &lt;fs:submitter>user:abcde&lt;/fs:submitter>
+  &lt;/name>
   ...
-</person>
-```
+&lt;/person>
 </pre>

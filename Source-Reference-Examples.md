@@ -25,34 +25,30 @@ of source references. One of those source references identifies the record being
 **online record**
 
 <pre class="prettyprint lang-xml">
-```
-<record xmlns="http://gedcomx.org/record/v1/"
+&lt;record xmlns="http://gedcomx.org/record/v1/"
     xmlns:gx="http://gedcomx.org/"
     xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
-  <rdf:type rdf:resource="http://gedcomx.org/Census"/>
-  <gx:persistentId>http://familysearch.org/ark:/12345</gx:persistentId>
+  &lt;rdf:type rdf:resource="http://gedcomx.org/Census"/>
+  &lt;gx:persistentId>http://familysearch.org/ark:/12345&lt;/gx:persistentId>
   ...
-</record>
-```
+&lt;/record>
 </pre>
 
 **conclusion person**
 
 <pre class="prettyprint lang-xml">
-```
-<person xmlns="http://gedcomx.org/conclusion/v1/"
+&lt;person xmlns="http://gedcomx.org/conclusion/v1/"
       xmlns:gx="http://gedcomx.org/"
       xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
   ...
-  <name>
+  &lt;name>
     ...
-    <gx:source rdf:resource="http://familysearch.org/ark:/12345">
-      <rdf:type rdf:resource="http://gedcomx.org/record/v1/Record"/>
-    </gx:source>
-  </name>
+    &lt;gx:source rdf:resource="http://familysearch.org/ark:/12345">
+      &lt;rdf:type rdf:resource="http://gedcomx.org/record/v1/Record"/>
+    &lt;/gx:source>
+  &lt;/name>
   ...
-</person>
-```
+&lt;/person>
 </pre>
 
 Citing Local Indexed Record Data
@@ -74,33 +70,29 @@ of source references. One of those source references identifies the record being
 **local record**
 
 <pre class="prettyprint lang-xml">
-```
-<record rdf:ID="abcdef"
+&lt;record rdf:ID="abcdef"
     xmlns="http://gedcomx.org/record/v1/"
     xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
-  <rdf:type rdf:resource="http://gedcomx.org/Census"/>
+  &lt;rdf:type rdf:resource="http://gedcomx.org/Census"/>
   ...
-</record>
-```
+&lt;/record>
 </pre>
 
 **conclusion person**
 
 <pre class="prettyprint lang-xml">
-```
-<person xmlns="http://gedcomx.org/conclusion/v1/"
+&lt;person xmlns="http://gedcomx.org/conclusion/v1/"
         xmlns:gx="http://gedcomx.org/"
         xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
   ...
-  <name>
+  &lt;name>
     ...
-    <gx:source rdf:resource="#abcdef">
-      <rdf:type rdf:resource="http://gedcomx.org/record/v1/Record"/>
-    </gx:source>
-  </name>
+    &lt;gx:source rdf:resource="#abcdef">
+      &lt;rdf:type rdf:resource="http://gedcomx.org/record/v1/Record"/>
+    &lt;/gx:source>
+  &lt;/name>
   ...
-</person>
-```
+&lt;/person>
 </pre>
 
 Citing Online Sources That Do Not Carry Source Metadata
@@ -123,35 +115,31 @@ via URL.
 **source description**
 
 <pre class="prettyprint lang-xml">
-```
-<rdf:Description rdf:about="http://example.org/myancestor.html">
-  <rdf:type rdf:resource="http://purl.org/dc/dcmitype/Text"/>
-  <dcterms:title>Web Page About My Ancestor</dcterms:title>
-  <dcterms:format>text/html</dcterms:format>
-  <dcterms:bibliographicCitation>...</dcterms:bibliographicCitation>
+&lt;rdf:Description rdf:about="http://example.org/myancestor.html">
+  &lt;rdf:type rdf:resource="http://purl.org/dc/dcmitype/Text"/>
+  &lt;dcterms:title>Web Page About My Ancestor&lt;/dcterms:title>
+  &lt;dcterms:format>text/html&lt;/dcterms:format>
+  &lt;dcterms:bibliographicCitation>...&lt;/dcterms:bibliographicCitation>
   ...
-</rdf:Description>
-```
+&lt;/rdf:Description>
 </pre>
 
 **conclusion person**
 
 <pre class="prettyprint lang-xml">
-```
-<person xmlns="http://gedcomx.org/conclusion/v1/"
+&lt;person xmlns="http://gedcomx.org/conclusion/v1/"
         xmlns:gx="http://gedcomx.org/"
         xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
   ...
-  <event>
-    <rdf:type rdf:resource="http://gedcomx.org/Birth"/>
+  &lt;event>
+    &lt;rdf:type rdf:resource="http://gedcomx.org/Birth"/>
     ...
-    <gx:source rdf:resource="http://example.org/myancestor.html">
-      <rdf:type rdf:resource="http://purl.org/dc/dcmitype/Text"/>
-    </gx:source>
-  </event>
+    &lt;gx:source rdf:resource="http://example.org/myancestor.html">
+      &lt;rdf:type rdf:resource="http://purl.org/dc/dcmitype/Text"/>
+    &lt;/gx:source>
+  &lt;/event>
   ...
-</person>
-```
+&lt;/person>
 </pre>
 
 Citing Physical Artifacts
@@ -174,34 +162,30 @@ book by id.
 **source description**
 
 <pre class="prettyprint lang-xml">
-```
-<rdf:Description rdf:about="isbn:76543267890">
-  <rdf:type rdf:resource="http://purl.org/dc/dcmitype/Text"/>
-  <dcterms:title>Biography of ...</dcterms:title>
-  <dcterms:bibliographicCitation>...</dcterms:bibliographicCitation>
+&lt;rdf:Description rdf:about="isbn:76543267890">
+  &lt;rdf:type rdf:resource="http://purl.org/dc/dcmitype/Text"/>
+  &lt;dcterms:title>Biography of ...&lt;/dcterms:title>
+  &lt;dcterms:bibliographicCitation>...&lt;/dcterms:bibliographicCitation>
   ...
-</rdf:Description>
-```
+&lt;/rdf:Description>
 </pre>
 
 **conclusion person**
 
 <pre class="prettyprint lang-xml">
-```
-<person xmlns="http://gedcomx.org/conclusion/v1/"
+&lt;person xmlns="http://gedcomx.org/conclusion/v1/"
         xmlns:gx="http://gedcomx.org/"
         xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
   ...
-  <event>
-    <rdf:type rdf:resource="http://gedcomx.org/Birth"/>
+  &lt;event>
+    &lt;rdf:type rdf:resource="http://gedcomx.org/Birth"/>
     ...
-    <gx:source rdf:resource="isbn:76543267890">
-      <rdf:type rdf:resource="http://purl.org/dc/dcmitype/Text"/>
-    </gx:source>
-  </event>
+    &lt;gx:source rdf:resource="isbn:76543267890">
+      &lt;rdf:type rdf:resource="http://purl.org/dc/dcmitype/Text"/>
+    &lt;/gx:source>
+  &lt;/event>
   ...
-</person>
-```
+&lt;/person>
 </pre>
 
 Citing Conclusions
@@ -229,25 +213,21 @@ of those source references identifies the other conclusion person being cited as
 **conclusion person being cited**
 
 <pre class="prettyprint lang-xml">
-```
-<person xmlns="http://gedcomx.org/conclusion/v1/"
+&lt;person xmlns="http://gedcomx.org/conclusion/v1/"
         xmlns:gx="http://gedcomx.org/">
-  <gx:persistentId>http://familysearch.org/ark:/67890</gx:persistentId>
+  &lt;gx:persistentId>http://familysearch.org/ark:/67890&lt;/gx:persistentId>
   ...
-</person>
-```
+&lt;/person>
 </pre>
 
 **conclusion person**
 
 <pre class="prettyprint lang-xml">
-```
-<person xmlns="http://gedcomx.org/conclusion/v1/"
+&lt;person xmlns="http://gedcomx.org/conclusion/v1/"
         xmlns:gx="http://gedcomx.org/"
         xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
   ...
-  <gx:source rdf:resource="http://familysearch.org/ark:/67890"/>
+  &lt;gx:source rdf:resource="http://familysearch.org/ark:/67890"/>
   ...
-</person>
-```
+&lt;/person>
 </pre>
