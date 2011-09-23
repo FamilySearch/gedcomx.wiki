@@ -10,28 +10,22 @@ Introduction
 ------------
 
 The GEDCOM X metadata model provides the data structures that are used for describing genealogical resources using common metadata
-standards like [RDF](http://www.w3.org/TR/2004/REC-rdf-primer-20040210/) and [Dublin Core](http://dublincore.org/). The
-metadata model is a formalization of the common industry standards for publishing and consuming resource metadata. By supplying these
-data definitions, the metadata model provides a standard association mechanism and it also ensures conformance to well-established
-industry principles and practices. Note that the specifications defining the metadata model are industry standards defined by separate
-standards bodies and not by GEDCOM X.
+standards like [RDF](http://www.w3.org/TR/2004/REC-rdf-primer-20040210/), [Dublin Core](http://dublincore.org/), and
+[FOAF](http://xmlns.com/foaf/spec/). The metadata model is a formalization of the common industry standards for publishing and consuming
+resource metadata. By supplying these data definitions, the metadata model provides a standard association mechanism and it also ensures
+conformance to well-established industry principles and practices. Note that the specifications defining the metadata model are
+industry standards defined by separate standards bodies and not by GEDCOM X.
 
 #### Open Issues ####
 
 The open issues for the metadata model are managed on the [GitHub issue tracker](https://github.com/FamilySearch/gedcomx/issues?labels=metadata&state=open)
 
-The RDF Metadata Bundle
------------------------
+Contributors
+------------
 
-In accordance with the [RDF specification](http://www.w3.org/TR/2004/REC-rdf-primer-20040210/), the basic entity for
-describing resources is the [rdf:RDF](namespaces/rdf_el_RDF.html) element, which we'll refer to as the "RDF Metadata Bundle".
-The metadata bundle contains a list of [rdf descriptions](namespaces/rdf_RDFMetadata.html) of resources and a list of
-custom (i.e. non-RDF) description elements, such as a [GEDCOM X Record Element](namespaces/gxr_el_record.html).
-
-It's important to note that __there can be multiple descriptions of the same resource__. Each description identifies the resource
-being described using a URI. In the case of an [rdf description](namespaces/rdf_RDFMetadata.html), the URI is specified with the
-`rdf:about` attribute. In the case of GEDCOM X-defined elements, the URI of the resource being described is also specified
-with an `rdf:about` attribute.
+Contributors in GEDCOM X are described by their metadata using the [FOAF Vocabulary](http://xmlns.com/foaf/spec/). A
+GEDCOM X contributor is an instance of a [FOAF Agent](namespaces/foaf_Agent.html), most likely a
+[FOAF Person](namespaces/foaf_el_Person.html) or a [FOAF Organization](namespaces/foaf_el_Organization.html).
 
 The Dublin Core Metadata Description
 ------------------------------------
@@ -48,7 +42,7 @@ refer to other resources, including descriptions that are included in the same m
 GEDCOM X Metadata Descriptions
 ------------------------------
 
-The core GEDCOM X namespaces ([types](namespaces/gxt.html), [common](namespaces/gx.html), [record](namespaces/gxr.html), 
+The core GEDCOM X namespaces ([common](namespaces/gx.html), [record](namespaces/gxr.html),
 and [conclusion](namespaces/gxc.html)) each supply an [RDF Schema](http://www.w3.org/TR/rdf-schema/) document that defines
 the RDF model for that namespace. By defining the RDF model for GEDCOM X resources, genealogical data can be represented
 as RDF descriptions that can be bundled in an RDF Metadata Bundle. The element of each top-level resource can be used

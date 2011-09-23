@@ -74,6 +74,12 @@ migration of resources from one system to another, genealogical entities also su
 For more information about the properties common to a [genealogical entity](namespaces/gx_GenealogicalEntity.html), see
 the appropriate section below.
 
+Sets of Resources
+-----------------
+
+It's often necessary to supply a set of resources. A resource set is defined by RDF using the standard [RDF container
+element](namespaces/rdf_el_RDF.html). The RDF container element supports any number of elements of any type.
+
 Persistent Identifiers
 ----------------------
 
