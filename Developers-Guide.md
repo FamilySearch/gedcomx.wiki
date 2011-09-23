@@ -236,8 +236,22 @@ Attribution
 -----------
 
 In order to support the [proof standard](https://wiki.familysearch.org/en/Genealogical_Proof_Standard), all genealogical resources
-support the notion of [attribution](namespaces/gx_Attribution.html) that supplies a reference to the contributor of the data
-and a place to put a proof statement.
+support the notion of [attribution](namespaces/gx_Attribution.html) that supplies a reference to the contributor of the data, a place
+to put a proof statement, and the contributor's level of confidence about the data.
+
+The attribution references the contributor via URI (standard resource reference). The standard definition of the contributor resource
+is supplied by the [FOAF Vocabulary](http://xmlns.com/foaf/spec/). For more information about how to define a contributor, refer to
+the [[Metadata Model]].
+
+The attribution references the confidence level via URI. GEDCOM X defined a standard set of known confidence levels that are
+defined by Elizabeth Shown Mills in her book _Evidence Explained_, section 1.6, as follows:
+
+* **Certainly**: The contributor has no reasonable doubt about the assertion, based upon sound research and good evidence.
+* **Probably**: The contributor feels the assertion is more likely than not, based upon sound research and good evidence.
+* **Possibly**: The contributor feels some evidence supports the assertion, but the assertion is far from proved.
+* **Likely**: The contributor feels the odds weigh at least slightly in favor of the assertion.
+* **Apparently**: The contributor has formed an impression or presumption, typically based upon common experience, but has not tested the matter.
+* **Perhaps**: The contributor suggests that an idea is plausible, although it remains to be tested.
 
 Note
 ----

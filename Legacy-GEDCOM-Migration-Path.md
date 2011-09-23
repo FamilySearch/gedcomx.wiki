@@ -49,7 +49,7 @@ Prefix|Namespace
 `dc`|`http://purl.org/dc/terms/`
 `dctype`|`http://purl.org/dc/dcmitype/`
 `foaf`|`http://xmlns.com/foaf/0.1/`
-`vcard`|`http://www.w3.org/2006/vcard/ns#`
+`contact`|`http://www.w3.org/2000/10/swap/pim/contact#`
 
 The references to GEDCOM X structures are specified using an XPath-like syntax. Where "rdf:resource->" is
 used, it means that the element is referencing another resource of the specified type.
@@ -189,15 +189,15 @@ NOTE | gx:note
 Legacy GEDCOM|GEDCOM X
 -------------|--------
 REPO|rdf:Description
-&nbsp;&nbsp;NAME|rdf:Description/vcard:organization-name
-&nbsp;&nbsp;ADDR|rdf:Description/vcard:addr[rdf:resource->rdf:Description]
-&nbsp;&nbsp;PHON|rdf:Description/vcard:tel
-&nbsp;&nbsp;EMAIL|rdf:Description/vcard:email
-&nbsp;&nbsp;FAX|rdf:Description/vcard:tel[type=vcard:Fax]
-&nbsp;&nbsp;WWW|rdf:Description/rdf:about
-&nbsp;&nbsp;&nbsp;&nbsp;REFN|rdf:Description/dc:identifier
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;TYPE|rdf:Description/dc:identifier/gx:type
-&nbsp;&nbsp;&nbsp;&nbsp;RIN|rdf:Description/rdf:ID
+&nbsp;&nbsp;NAME|foaf:Organization
+&nbsp;&nbsp;ADDR|foaf:Organization/contact:address
+&nbsp;&nbsp;PHON|foaf:Organization/foaf:phone
+&nbsp;&nbsp;EMAIL|foaf:Organization/foaf:mbox
+&nbsp;&nbsp;FAX|foaf:Organization/foaf:phone
+&nbsp;&nbsp;WWW|foaf:Organization/foaf:homepage
+&nbsp;&nbsp;&nbsp;&nbsp;REFN|foaf:Organization/dc:identifier
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;TYPE|foaf:Organization/dc:identifier/gx:type
+&nbsp;&nbsp;&nbsp;&nbsp;RIN|foaf:Organization/rdf:ID
 &nbsp;&nbsp;CHAN|rdf:Description
 &nbsp;&nbsp;&nbsp;&nbsp;DATE|rdf:Description/dc:modified
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;TIME|(covered in `DATE` mapping above)
@@ -251,14 +251,14 @@ SUBN|rdf:Description
 
 Legacy GEDCOM|GEDCOM X
 -------------|--------
-SUBM|rdf:Description[type=foaf:Agent]
-&nbsp;&nbsp;NAME|rdf:Description/foaf:name
-&nbsp;&nbsp;ADDR|rdf:Description/vcard:addr[rdf:resource->rdf:Description]
+SUBM|foaf:Person
+&nbsp;&nbsp;NAME|foaf:Person/foaf:name
+&nbsp;&nbsp;ADDR|foaf:Person/contact:address
 &nbsp;&nbsp;&lt;MULTIMEDIA_LINK>|(see MULTIMEDIA_LINK)
-&nbsp;&nbsp;LANG|rdf:Description/xml:lang
-&nbsp;&nbsp;RFN|rdf:Description/dc:identifier
-&nbsp;&nbsp;&nbsp;&nbsp;TYPE|rdf:Description/dc:identifier/gx:type
-&nbsp;&nbsp;RIN|rdf:Description/rdf:ID
+&nbsp;&nbsp;LANG|foaf:Person/dc:language
+&nbsp;&nbsp;RFN|foaf:Person/dc:identifier
+&nbsp;&nbsp;&nbsp;&nbsp;TYPE|foaf:Person/dc:identifier/gx:type
+&nbsp;&nbsp;RIN|foaf:Person/rdf:ID
 &nbsp;&nbsp;CHAN|rdf:Description
 &nbsp;&nbsp;&nbsp;&nbsp;DATE|rdf:Description/dc:modified
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;TIME|(covered in `DATE` mapping above)
@@ -270,19 +270,18 @@ SUBM|rdf:Description[type=foaf:Agent]
 
 Legacy GEDCOM|GEDCOM X
 -------------|--------
-ADDR|rdf:Description[type=vcard:Address]/vcard:street-address
-&nbsp;&nbsp;ADR1|rdf:Description[type=vcard:Address]/vcard:street-address
-&nbsp;&nbsp;ADR2|rdf:Description[type=vcard:Address]/vcard:street-address
-&nbsp;&nbsp;ADR3|rdf:Description[type=vcard:Address]/vcard:street-address
-&nbsp;&nbsp;CITY|rdf:Description[type=vcard:Address]/vcard:locality
-&nbsp;&nbsp;STAE|rdf:Description[type=vcard:Address]/vcard:region
-&nbsp;&nbsp;POST|rdf:Description[type=vcard:Address]/vcard:postal-code
-&nbsp;&nbsp;CTRY|rdf:Description[type=vcard:Address]/vcard:country-name
-PHON|vcard:tel OR foaf:phone
-EMAIL|vcard:email OR foaf:mbox
-FAX|vcard:tel[type=vcard:Fax] OR foaf:phone
-WWW|rdf:about OR foaf:homepage
-
+ADDR|rdf:Description[type=contact:Address]/contact:street
+&nbsp;&nbsp;ADR1|rdf:Description[type=contact:Address]/contact:street2
+&nbsp;&nbsp;ADR2|rdf:Description[type=contact:Address]/contact:street3
+&nbsp;&nbsp;ADR3|rdf:Description[type=contact:Address]/contact:street3
+&nbsp;&nbsp;CITY|rdf:Description[type=contact:Address]/contact:city
+&nbsp;&nbsp;STAE|rdf:Description[type=contact:Address]/contact:stateOrProvince
+&nbsp;&nbsp;POST|rdf:Description[type=contact:Address]/contact:postalCode
+&nbsp;&nbsp;CTRY|rdf:Description[type=contact:Address]/contact:country
+PHON|foaf:phone
+EMAIL|foaf:mbox
+FAX|foaf:phone
+WWW|foaf:homepage
 
 #### ASSOCIATION_STRUCTURE ####
 
