@@ -14,8 +14,8 @@ Representations
 ---------------
 
 The Conclusion WWW Profile defines a [person element](namespaces/gxcw_el_person.html), [relationship element](namespaces/gxcw_el_relationship.html),
-and [family element](namespaces/gxcw_el_family.html) element that that supply the representations of
-[person](namespaces/gxc_el_person.html), [relationship](namespaces/gxc_el_relationship.html), and [family](namespaces/gxc_el_family.html)
+and [pedigree node element](namespaces/gxcw_el_pedigreeNode.html) element that that supply the representations of
+[person](namespaces/gxc_el_person.html), [relationship](namespaces/gxc_el_relationship.html), and [pedigree node](namespaces/gxc_el_pedigreeNode.html)
 that include any relevant metadata used for describing these elements.
 
 Link Relationship Values

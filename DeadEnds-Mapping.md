@@ -41,8 +41,7 @@ todo: more detail
 
 ### Group Records
 
-A DeadEnds Note Record is mapped to a [family](namespaces/gxc_Family.html) or is expressed by a set of
-[relationships](namespaces/gxc_Relationship.html).
+A DeadEnds Note Record is expressed by a set of [relationships](namespaces/gxc_Relationship.html).
 
 todo: more detail
 
