@@ -30,10 +30,6 @@ and relationships consist of conclusions. Examples of conclusions are names, eve
 structure of person and to see an example of the person in XML and JSON, see the [Person Data Type](namespaces/gxc_Person.html).
 Likewise for [relationship](namespaces/gxc_Relationship.html).
 
-The GEDCOM X model also defines a [pedigree node](namespaces/gxc_el_pedigreeNode.html) which consists of a couple relationship
-and a list of child relationships. This entity is provided for the convenience of building family-based pedigrees and as a place to put
-family-specific information.
-
 Source References
 -----------------
 

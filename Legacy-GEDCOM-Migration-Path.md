@@ -98,7 +98,7 @@ SOURCE_RECORD, SUBMISSION_RECORD, SUBMITTER_RECORD
 
 Legacy GEDCOM|GEDCOM X
 -------------|--------
-FAM| gxc:pedigreeNode
+FAM| (the family is expressed by a set of relationships)
 &nbsp;&nbsp;RESN|rdf:Description/dc:accessRights
 &nbsp;&nbsp;&lt;FAMILY_EVENT_STRUCTURE>|(see FAMILY_EVENT_STRUCTURE)
 &nbsp;&nbsp;HUSB|gxc:relationship[type=gx:Couple]/gxc:person1
