@@ -46,7 +46,7 @@ let us know about any problems you see with it by [opening a new issue](https://
 ### The API ###
 
 GEDCOM X also defines a standard API for managing genealogical data. We'd love to hear what you have to say about that, too.
-Start with the [[WWW Developers Guide]].
+Start with the [[RS Developers Guide]].
 
 [[Next Stop: Building The Project|Self Guided Tour Building The Project]]
 

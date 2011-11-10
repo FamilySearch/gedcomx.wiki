@@ -1,5 +1,5 @@
 * [[General Developers Guide|Developers Guide]]
-* [WWW Namespace](namespaces/gxwww.html)
+* [RS Namespace](namespaces/gxrs.html)
 * [Representational State Transfer](http://en.wikipedia.org/wiki/Representational_State_Transfer)
 * [Richardson Maturity Model](http://martinfowler.com/articles/richardsonMaturityModel.html)
 * [[Code]]
@@ -7,7 +7,7 @@
 Introduction
 ------------
 
-The GEDCOM X WWW model provides the data structures that are used for defining a
+The GEDCOM X RS model provides the data structures that are used for defining a
 [RMM level-3](http://martinfowler.com/articles/richardsonMaturityModel.html#level3) [REST](http://en.wikipedia.org/wiki/Representational_State_Transfer)
 API for genealogical data. The definition of a standard API for working with genealogical data enables consumers
 of genealogical data to be compatible with different providers who are compatible with the standard. The potential
@@ -41,7 +41,7 @@ The application entry point is a URL that supplies a representation of the appli
 can then drive the application state using those links. The entry point URL _should_ be the only piece of unique information that
 is specific to each different application.
 
-A GEDCOM X application entry point supplies a representation of the [links element](namespaces/gxwww_el_links.html).
+A GEDCOM X application entry point supplies a representation of the [links element](namespaces/gxrs_el_links.html).
 
 ### Representations of a GEDCOM X Application ###
 
@@ -52,7 +52,7 @@ For example, a `relationship` resource may reference the `person` resources that
 of a GEDCOM X application also need to know how to edit the relationship by changing its `person` resources. A separate link
 must be described so that consumers know how to drive the application into the desired "state".
 
-The links to the application state are supplied using the [link element](namespaces/gxwww_el_link.html), which defines an
+The links to the application state are supplied using the [link element](namespaces/gxrs_el_link.html), which defines an
 `href` attribute specifying the link URL and a `rel` attribute specifying the nature of the link. By analysing the `link`
 elements on each representation, a consumer of the API can know what options are available for driving the state of the
 application.
@@ -70,10 +70,5 @@ GEDCOM X Application Profiles
 The specification for a GEDCOM X application is divided into different "profiles" in order to conform to the principle of
 separation of concerns. Each profile defines its own set of link relationship values.
 
-* [[WWW Record Profile]]
-
-  The [[WWW Record Profile]] supplies the representations and link relationship values that define an API for managing record data.
-
-* [[WWW Conclusion Profile]]
-
-  The [[WWW Conclusion Profile]] supplies the representations and link relationship values that define an API for managing conclusion data.
+* Record Profile
+* Conclusion Profile

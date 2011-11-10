@@ -72,13 +72,13 @@ well-defined requirements and use cases.
 
 To read about the different GEDCOM X data models, [[see the data model documentation|Data Models]].
 
-To read about the API specification, [[try starting with the developer's guide|WWW Developers Guide]].
+To read about the API specification, [[try starting with the developer's guide|RS Developers Guide]].
 
 GEDCOM X Application Definitions
 --------------------------------
 
 The GEDCOM X specification defines not only the _data models_ used to describe genealogical data, but it also defines a standard
-set of APIs that define how to _manage_ genealogical data. For more information, see the [[WWW Developers Guide]].
+set of APIs that define how to _manage_ genealogical data. For more information, see the [[RS Developers Guide]].
 
 Getting Started
 ---------------

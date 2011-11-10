@@ -62,7 +62,7 @@ well-defined requirements and use cases.
 
 To read about the different GEDCOM X data models, [[see the data model documentation|Data Models]].
 
-To read about the API specification, [[try starting with the developer's guide|WWW Developers Guide]].
+To read about the API specification, [[try starting with the developer's guide|RS Developers Guide]].
 
 Here for the Long Term
 ----------------------

@@ -30,7 +30,7 @@ a URI so as to be able to support namespacing of extension elements. The value o
 could be a scalar, an object, or an array.
 
 Official GEDCOM X extension elements define their own JSON name which is generally much more consumable than
-a fully-qualified URI. For example, the [link element](namespaces/gxwww_el_link.html), defines a "JSON Name"
+a fully-qualified URI. For example, the [link element](namespaces/gxrs_el_link.html), defines a "JSON Name"
 of "link". So when the `link` element is included as an extension, its JSON property will be named "link"
 instead of "http://gedcomx.org/www/v1/link" which would have been the name of the property if it weren't an
 official GEDCOM X extension element.
