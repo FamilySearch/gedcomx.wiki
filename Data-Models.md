@@ -1,11 +1,11 @@
-The GEDCOM X data model neatly partitioned to allow providers and consumers to focus on their specific needs without having
+The GEDCOM X data model is neatly partitioned to allow providers and consumers to focus on their specific needs without having
 to swallow more than they need to. It is also in conformance to the
 [[interface-segregation|http://en.wikipedia.org/wiki/Interface_segregation_principle]] design principle,
 contributing to the standard being robust and decoupled, thus easier to refactor, change, consume, and implement.
 
-Each model is defined by referencing different [namespaces](namespaces/index.html). Each namespace
-defines a set of data types, which may reference data types defined in other namespaces, creating a dependency from one
-namespace to another. Each model depends on a set of namespaces, and namespaces may also be reusable across models.
+Each model is defined within a specific namespace, and defines a set of data types, which may reference data types defined in other
+models, creating a dependency from one model to another. Each model depends on a set of models, and models may also be reusable across other
+models.
 
 *   [[Record Model]]
 

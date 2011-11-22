@@ -8,6 +8,17 @@
     <!--disable the standard docs module, we're using the gedcomx-support module to generate docs.-->
     <docs disabled="true"/>
 
+    <gedcomx>
+      <nav>
+        <a href="../About.html">About</a>
+        <a href="../Developers-Guide.html">Dev</a>
+        <a href="../Data-Models.html">Models</a>
+        <a href="../Application-Profiles.html">API Profiles</a>
+        <a href="../Community.html">Community</a>
+        <a href="../FAQ.html">FAQ</a>
+      </nav>
+    </gedcomx>
+
     <c forceEnable="true"/>
     <obj-c forceEnable="true"/>
     <java-client generateJsonJar="true"/>

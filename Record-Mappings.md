@@ -1,4 +1,4 @@
-Here are some common records and how their most common fields map to a [record](namespaces/gxr_Record.html).
+Here are some common records and how their most common fields map to a [record](model/gxr_Record.html).
 
 Birth, Baptism, or Christening Records
 --------------------------------------

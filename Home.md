@@ -88,6 +88,6 @@ in the project. If you'd rather not go through a tour, the [[Community]] page pr
 
 To learn how to produce and consume GEDCOM X from your application, take a look at the [[Developers Guide]].
 
-To read the documentation on the GEDCOM X domain and its different models and namespaces, try starting at [[Data Models]].
+To read the documentation on the GEDCOM X domain and its different models, try starting at [[Data Models]].
 
 To consider how to migrate to the new standard, start at [[Migration Paths]].

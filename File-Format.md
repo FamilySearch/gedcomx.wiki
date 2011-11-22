@@ -121,7 +121,7 @@ parameter *must* be provided to define the boundaries of the body parts.
 Each body part supplies a representation of a GEDCOM X entity such as a root element or an image. The media type of the entity
 is supplied via the `Content-Type` header. Note that the default media type according to
 [[RFC 2045 Section 5.2|http://tools.ietf.org/html/rfc2045#section-5.2]] is "text/plain; charset=us-ascii". Note also that each
-GEDCOM X namespace defines the media types (XML or JSON) for its root elements.
+GEDCOM X model defines the media types (XML or JSON) for its root elements.
 
 Each body part *must* provide a `Content-ID` header field as defined by [[RFC 2045 Section 7|http://tools.ietf.org/html/rfc2045#section-7]]
 to provide the means whereby the entities are identified and referenced by other entities.
@@ -137,13 +137,13 @@ scheme is used to locate the entity. GEDCOM X File Format processors *must* supp
 [[RFC 2111|http://tools.ietf.org/html/rfc2111]] to be able to resolve references to entities within the scope of the document.
 
 The resolution mechanism of other URI schemes is defined by their respective definition documents. The resolution of relative URIs is defined
-by the semantics of the representation of each entity. For example, a GEDCOM X [Record Element](namespaces/gxr_el_record.html) defines
+by the semantics of the representation of each entity. For example, a GEDCOM X [Record Element](model/gxr_el_record.html) defines
 the notion of an id that can be assigned to a record, and references to that record may leverage that id via relative URI. To optimize
 compatibility and processing efficiency, writers *may* consider setting the id of the entity to be the value of the `Content-ID` of the
 body part in which the entity is supplied.
 
 The following example illustrates three different, valid entity references within a GEDCOM X File. The example defines three GEDCOM X
-[Person Elements](namespaces/gxc_el_person.html) that each reference the same GEDCOM X [Record Element](namespaces/gxr_el_record.html)
+[Person Elements](model/gxc_el_person.html) that each reference the same GEDCOM X [Record Element](model/gxr_el_record.html)
 as a source via different URIs.
 
 ```

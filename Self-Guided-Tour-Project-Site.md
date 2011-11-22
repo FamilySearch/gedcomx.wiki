@@ -26,13 +26,13 @@ and overall understanding.
 
 The UML diagrams are maintained "by hand" and thereby differ from the more detailed documentation that is generated
 from the canonical definitions of the types and properties, maintained in the [source repository](https://github.com/FamilySearch/gedcomx)
-that you visited at the last stop. This detailed generated documentation is published under the [namespaces](namespaces/index.html)
+that you visited at the last stop. This detailed generated documentation is published under the [models](model/index.html)
 path of the site. The detailed generated documentation provides documentation for each type and its properties. You'll
 also find some example XML and JSON to help you see what the data looks like in its serialized form.
 
-Let's take a look at the [documentation for the person type](namespaces/gxc_Person.html), which is part of the `conclusion` model. Note
+Let's take a look at the [documentation for the person type](model/gxc_Person.html), which is part of the `conclusion` model. Note
 the properties of `person` and what an instance of the `person` type looks like in XML and JSON. Do the same for
-[relationship](namespaces/gxc_Relationship.html) and for [record](namespaces/gxr_Record.html), which is defined as part of
+[relationship](model/gxc_Relationship.html) and for [record](model/gxr_Record.html), which is defined as part of
 the `record` model.
 
 We'd like you to note any inconsistencies, rough edges, or missing pieces to each model and

@@ -56,7 +56,7 @@ Models and Profiles
 
 GEDCOM X is neatly partitioned in such a way so as to allow developers to easily use the pieces they need without
 having to swallow the entirety of the specification. The data is divided into different
-[[Data Models]] that define the genealogical data types and their properties. The API specifications
+[[Data Models]] that define the genealogical data types and their properties. The service specifications
 are divided into different [[Application Profiles]] that are intended to address specific sets of
 well-defined requirements and use cases.
 

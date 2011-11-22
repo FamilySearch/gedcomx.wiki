@@ -15,9 +15,9 @@ A user cites an online, indexed census record to support the name of an ancestor
 
 ### Model Description
 
-Since the census record is indexed, a [GEDCOM X record entity](namespaces/gxr_el_record.html) is available
+Since the census record is indexed, a [GEDCOM X record entity](model/gxr_el_record.html) is available
 to be cited. Since the record entity is online, it has a URI that is used to identify it (hopefully a persistent
-identifier). The conclusion person contains a [name conclusion](namespaces/gxc_Name.html) that contains a list
+identifier). The conclusion person contains a [name conclusion](model/gxc_Name.html) that contains a list
 of source references. One of those source references identifies the record being cited by its URI.
 
 ### Example
@@ -60,9 +60,9 @@ A user has provided her own indexed record data that she cites as the source for
 
 ### Model Description
 
-Since the census record is indexed, a [GEDCOM X record entity](namespaces/gxr_el_record.html) is available
+Since the census record is indexed, a [GEDCOM X record entity](model/gxr_el_record.html) is available
 to be cited. Since the record entity is local, it does not have a URI and therefore must be reference by its
-local identifier. The conclusion person contains a [name conclusion](namespaces/gxc_Name.html) that contains a list
+local identifier. The conclusion person contains a [name conclusion](model/gxc_Name.html) that contains a list
 of source references. One of those source references identifies the record being cited by a local reference.
 
 ### Example
@@ -106,7 +106,7 @@ birth event of her ancestor.
 ### Model Description
 
 Since the web page being cited does not supply its own source metadata, a description of the web page is provided
-that provides the source metadata. The conclusion person contains an [event conclusion](namespaces/gxc_Event.html)
+that provides the source metadata. The conclusion person contains an [event conclusion](model/gxc_Event.html)
 that contains a list of source references. One of those source references identifies the web page being cited
 via URL.
 
@@ -153,7 +153,7 @@ her conclusion about the birth date of her ancestor.
 ### Model Description
 
 Since the book being cited does not supply its own source metadata, a description of the book is provided
-that provides the source metadata. The conclusion person contains an [event conclusion](namespaces/gxc_Event.html)
+that provides the source metadata. The conclusion person contains an [event conclusion](model/gxc_Event.html)
 that contains a list of source references. One of those source references identifies the description of the
 book by id.
 

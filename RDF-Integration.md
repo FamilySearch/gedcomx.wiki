@@ -1,10 +1,10 @@
 * [[General Developers Guide|Developers Guide]]
 * [[Metadata Model]]
-* [RDF Namespace](namespaces/rdf.html)
+* [RDF Model](model/rdf.html)
 * [RDF Primer](http://www.w3.org/TR/2004/REC-rdf-primer-20040210/)
 * [RDFa Primer](http://www.w3.org/TR/2008/WD-xhtml-rdfa-primer-20080620/)
-* [Dublin Core Terms Namespace](namespaces/dcterms.html)
-* [Dublin Core Types Namespace](namespaces/dctypes.html)
+* [Dublin Core Terms Model](model/dcterms.html)
+* [Dublin Core Types Model](model/dctypes.html)
 * [FOAF](http://www.foaf-project.org/)
 
 Introduction
@@ -59,15 +59,15 @@ GEDCOM X RDF Schema Definitions
 -------------------------------
 
 The GEDCOM X model fits within RDF and supplies [RDF Schema](http://www.w3.org/TR/rdf-schema/) definitions for its 
-core namespaces, e.g. [common](namespaces/gx.rdf.xml), [record](namespaces/gxr.rdf.xml), and
-[conclusion](namespaces/gxc.rdf.xml)). The definitions of the GEDCOM X classes and properties provide the
+core mdoels, e.g. [common](model/gx.rdf.xml), [record](model/gxr.rdf.xml), and
+[conclusion](model/gxc.rdf.xml)). The definitions of the GEDCOM X classes and properties provide the
 context for understanding how genealogical data is understood semantically by computers. By supplying the RDF Schema 
 definitions together with the [XML Schema](http://www.w3.org/XML/Schema) definitions, the GEDCOM X model is clear and 
 well-defined.
 
 An RDF Schema definition supplies the types of resources that are being described (i.e. "classes") and the "properties"
 that are used to describe them. This allows automated processes to "understand" the descriptions of resources. For
-example, the [RDF Schema definition for the GEDCOM X record model](namespaces/gxr.rdf.xml) defines a class for a record
+example, the [RDF Schema definition for the GEDCOM X record model](model/gxr.rdf.xml) defines a class for a record
 identified by the URI `http://gedcomx.org/record/v1/Record` an a property identified by `http://gedcomx.org/record/v1/persona`
 that supplies a persona in the record. So the RDF Schema (which is itself a description) describes data that might
 be supplied like this:
@@ -88,7 +88,7 @@ be supplied like this:
 GEDCOM X RDF Description Elements
 ---------------------------------
 
-For each GEDCOM X namespace that supplies an RDF Schema definition, the top-level resource elements of that namespace can 
+For each GEDCOM X model that supplies an RDF Schema definition, the elements of that model can
 be used as RDF description elements. For example, the following two metadata bundles are semantically identical:
 
 <pre class="prettyprint lang-xml">
