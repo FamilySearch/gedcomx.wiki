@@ -77,4 +77,4 @@ a source until it is cited as such.
 
 **Why does GEDCOM X define two separate models for _record_ data and _conclusion_ data?**
 
-todo: answer
+See [[Conclusion-Record Distinction|Conclusion Record Distinction]].
