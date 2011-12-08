@@ -12,7 +12,7 @@
     <gollum.site.sh>${basedir}/gollum-site.sh</gollum.site.sh>
     <env.label>localhost</env.label>
     <gae.version>1.5.1</gae.version>
-    <gedcomx.version>0.6.0.BUILD-SNAPSHOT</gedcomx.version>
+    <gedcomx.version>0.6.0.RELEASE</gedcomx.version>
   </properties>
 
   <dependencies>
@@ -104,11 +104,16 @@
         <executions>
           <execution>
             <!--the docs module uses a default base.-->
-            <phase>process-resources</phase>
+            <phase>prepare-package</phase>
             <configuration>
               <tasks>
                 <!--delete the 'src' directory that gollum-site copied over-->
                 <delete dir="${project.build.directory}/${project.build.finalName}/src"/>
+                <copy todir="${project.build.directory}/${project.build.finalName}">
+                  <fileset dir="${project.build.directory}/enunciate/build/gedcomx">
+                    <exclude name="Home.html"/>
+                  </fileset>
+                </copy>
               </tasks>
             </configuration>
             <goals>
