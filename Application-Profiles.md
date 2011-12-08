@@ -1,8 +1,8 @@
 Application Profiles
 --------------------
 
-The specification for a GEDCOM X application is divided into different "profiles" in order to conform to the principle of
-separation of concerns. Each profile defines its own set of link relationship values.
+The specification for a GEDCOM X application is divided into different "profiles" separate concerns. Each profile defines
+its own set resources and resource relationships.
 
 * Record Profile
 * Conclusion Profile

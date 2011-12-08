@@ -26,7 +26,7 @@ The Entities
 ------------
 
 The basic building blocks of the the conclusion model are the _person_ and the _relationships_ that link persons. Persons
-and relationships consist of conclusions. Examples of conclusions are names, events, and gender. For details about the
+and relationships consist of conclusions. Examples of conclusions are names, facts, and gender. For details about the
 structure of person and to see an example of the person in XML and JSON, see the [Person Data Type](model/gxc_Person.html).
 Likewise for [relationship](model/gxc_Relationship.html).
 

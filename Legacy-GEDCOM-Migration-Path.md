@@ -310,8 +310,8 @@ FAMC|gxc:relationship[type=gxc:ParentChild]
 
 Legacy GEDCOM|GEDCOM X
 -------------|--------
-TYPE|gxc:event/gx:type
-DATE|gxc:event/gxc:date
+TYPE|gxc:fact/gx:type
+DATE|gxc:fact/gxc:date
 &lt;PLACE_STRUCTURE>|(see PLACE_STRUCTURE)
 &lt;ADDRESS_STRUCTURE>|n/a todo:
 AGNC|rdf:Description/dc:publisher
@@ -378,29 +378,29 @@ Legacy GEDCOM|GEDCOM X
 
 Legacy GEDCOM|GEDCOM X
 -------------|--------
-BIRT|gxc:event[type=gx:Birth]/gxc:value
-CHR|gxc:event[type=gx:Christening]/gxc:value
-DEAT|gxc:event[type=gx:Death]/gxc:value
-BURI|gxc:event[type=gx:Burial]/gxc:value
-CREM|gxc:event[type=gx:CasteName]/gxc:value
+BIRT|gxc:fact[type=gx:Birth]/gxc:value
+CHR|gxc:fact[type=gx:Christening]/gxc:value
+DEAT|gxc:fact[type=gx:Death]/gxc:value
+BURI|gxc:fact[type=gx:Burial]/gxc:value
+CREM|gxc:fact[type=gx:CasteName]/gxc:value
 ADOP|gxc:relationship/gxc:characteristic[type=gx:Adopted]
-BAPM|gxc:event[type=gx:Baptism]/gxc:value
-BARM|gxc:event[type=gx:BarMitzvah]/gxc:value
-BASM|gxc:event[type=gx:BasMitzvah]/gxc:value
-BLES|gxc:event[type=gx:Blessing]/gxc:value
-CHRA|gxc:event[type=gx:Christening]/gxc:value
-CONF|gxc:event[type=gx:Confirmation]/gxc:value
-FCOM|gxc:event[type=gx:FirstCommunion]/gxc:value
-ORDN|gxc:event[type=gx:Ordination]/gxc:value
-NATU|gxc:event[type=gx:Naturalization]/gxc:value
-EMIG|gxc:event[type=gx:Emigration]/gxc:value
-IMMI|gxc:event[type=gx:Immigration]/gxc:value
-CENS|gxc:event[type=gx:Census]/gxc:value
-PROB|gxc:event[type=gx:Probate]/gxc:value
-WILL|gxc:event[type=gx:Will]/gxc:value
-GRAD|gxc:event[type=gx:Graduation]/gxc:value
-RETI|gxc:event[type=gx:Retirement]/gxc:value
-EVEN|gxc:event[type=custom]/gxc:value
+BAPM|gxc:fact[type=gx:Baptism]/gxc:value
+BARM|gxc:fact[type=gx:BarMitzvah]/gxc:value
+BASM|gxc:fact[type=gx:BasMitzvah]/gxc:value
+BLES|gxc:fact[type=gx:Blessing]/gxc:value
+CHRA|gxc:fact[type=gx:Christening]/gxc:value
+CONF|gxc:fact[type=gx:Confirmation]/gxc:value
+FCOM|gxc:fact[type=gx:FirstCommunion]/gxc:value
+ORDN|gxc:fact[type=gx:Ordination]/gxc:value
+NATU|gxc:fact[type=gx:Naturalization]/gxc:value
+EMIG|gxc:fact[type=gx:Emigration]/gxc:value
+IMMI|gxc:fact[type=gx:Immigration]/gxc:value
+CENS|gxc:fact[type=gx:Census]/gxc:value
+PROB|gxc:fact[type=gx:Probate]/gxc:value
+WILL|gxc:fact[type=gx:Will]/gxc:value
+GRAD|gxc:fact[type=gx:Graduation]/gxc:value
+RETI|gxc:fact[type=gx:Retirement]/gxc:value
+EVEN|gxc:fact[type=custom]/gxc:value
 
 #### LDS_INDIVIDUAL_ORDINANCE ####
 

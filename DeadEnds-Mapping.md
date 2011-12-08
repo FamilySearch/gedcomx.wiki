@@ -13,7 +13,7 @@ todo: more detail
 
 ### Event Records
 
-A DeadEnds Event Record is mapped to either a [conclusion event](model/gxc_Event.html) or a [record event](model/gxr_Event.html)
+A DeadEnds Event Record is mapped to either a [conclusion fact](model/gxc_Fact.html) or a [record fact](model/gxr_Fact.html)
 depending on the context.
 
 todo: more detail
