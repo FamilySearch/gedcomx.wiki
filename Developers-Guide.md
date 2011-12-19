@@ -20,7 +20,8 @@ Serialization Formats
 GEDCOM X defines both an XML format and a JSON format for its elements and types, and there may be
 definitions provided in the future for other serialization formats. While alternative formats
 are defined for the convenience of application developers who for various reasons prefer them over XML, these formats
-are to be considered non-normative within the scope of portability concerns.
+are to be considered non-normative withifile:///home/mgardiner/dev/FamilySearch-GX/wiki/Metadata-Model.md
+n the scope of portability concerns.
 
 Even though XML has undeniably lost a lot of favor within mainstream development communities, it is still the
 ideal candidate for defining a stable, robust, platform-independent data model. All platforms have a rich
@@ -290,3 +291,7 @@ Consider the following example of an extension on a name conclusion of a person:
   ...
 &lt;/person>
 </pre>
+
+Discovery
+---------
+See [[Discovery]] for more information related to resource discovery and the standard specifications.
