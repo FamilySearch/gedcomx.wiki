@@ -12,7 +12,7 @@
     <gollum.site.sh>${basedir}/gollum-site.sh</gollum.site.sh>
     <env.label>localhost</env.label>
     <gae.version>1.5.1</gae.version>
-    <gedcomx.version>0.6.0.RELEASE</gedcomx.version>
+    <gedcomx.version>0.7.0.RELEASE</gedcomx.version>
   </properties>
 
   <dependencies>
@@ -146,7 +146,7 @@
       <plugin>
         <groupId>org.codehaus.enunciate</groupId>
         <artifactId>maven-enunciate-plugin</artifactId>
-        <version>1.24</version>
+        <version>1.25-RC2</version>
         <executions>
           <execution>
             <goals>
