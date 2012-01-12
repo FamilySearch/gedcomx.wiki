@@ -291,7 +291,3 @@ Consider the following example of an extension on a name conclusion of a person:
   ...
 &lt;/person>
 </pre>
-
-Discovery
----------
-See [[Discovery]] for more information related to resource discovery and the standard specifications.
