@@ -31,19 +31,15 @@ You might even be interested in following some of the people involved in the pro
 The project has [a blog](http://familysearch.github.com/gedcomx/atom.xml) to which news, announcements, and other articles
 are posted. For now, it's just an [ATOM feed](http://en.wikipedia.org/wiki/Atom_%28standard%29) that you can subscribe to.
 
-The project has [a calendar](http://www.google.com/calendar/embed?src=gedcomx.org_j2q5ncshhtou4fed3mdgrbrpe4%40group.calendar.google.com&ctz=UTC)
-that is used to schedule meetings and other events, available in
-[XML](http://www.google.com/calendar/feeds/gedcomx.org_j2q5ncshhtou4fed3mdgrbrpe4%40group.calendar.google.com/public/basic),
-[iCAL](http://www.google.com/calendar/ical/gedcomx.org_j2q5ncshhtou4fed3mdgrbrpe4%40group.calendar.google.com/public/basic.ics),
-and [HTML](http://www.google.com/calendar/embed?src=gedcomx.org_j2q5ncshhtou4fed3mdgrbrpe4%40group.calendar.google.com&ctz=UTC) formats.
-
-If you feel like you need to ask a question, we recommend that you put your question in the form of a task and submit a new issue
+Got a question? Try [searching the issues database](https://github.com/FamilySearch/gedcomx/issues), the
+[stack overflow feed](http://stackoverflow.com/questions/tagged/gedcomx), or browing the [[modeling recommendations|Modeling Recommendations]].
+But don't be shy if your question still isn't answered! We recommend that you put your question in the form of an issue and submit it
 so we can discuss it. For example, if you've got a question about something regarding source references, create a new issue
 entitled "clarify source references regarding ..." and put a statement about what needs to be clarified in the description.
-If it's a technical question, try submitting it to [stackoverflow using tag "gedcomx"] (http://stackoverflow.com/questions/tagged/gedcomx)
-or tweet at "#gedcomx".
+there is always room for another [[modeling recommendation request|Modeling Recommendations]]. Or if it's a technical question, consider submitting
+it to [stackoverflow using tag "gedcomx"](http://stackoverflow.com/questions/tagged/gedcomx) or tweet at "#gedcomx".
 
-We don't have a mailing list. At least, not yet. We just haven't needed one yet. If you feel like you'd like to take a stab
+We don't have a mailing list. At least, not yet. We just haven't needed one. If you feel like you'd like to take a stab
 at convincing us that we need one, leave your comment on [issue #42](https://github.com/FamilySearch/gedcomx/issues/42)
 
 GEDCOM X Development Platform
@@ -77,3 +73,5 @@ Also use the [[issue tracker|https://github.com/FamilySearch/gedcomx/issues]] to
 and issue and start a conversation. For larger changes (such as a new GEDCOM X model or application profile), you
 may need to create a new document on the [[wiki|https://github.com/FamilySearch/gedcomx/wiki]] that defines 
 the formal proposal.
+
+And there's always room for another [[modeling recommendation request|Modeling Recommendations]].

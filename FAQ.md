@@ -13,7 +13,8 @@ See [[File Format]].
 
 **How do I contribute? What if GEDCOM X is missing something?**
 
-Have you checked out the [[community documentation|Community]]?
+Have you checked out the [[community documentation|Community]]? Perhaps you could consider making a request for a
+[[modeling recommendation|Modeling Recommendations]].
 
 **What licenses govern GEDCOM X?**
 
@@ -29,7 +30,7 @@ transparent, and [[feedback|https://github.com/FamilySearch/gedcomx/issues]] is 
 
 **What if GEDCOM X goes stagnant like all the other standards efforts?**
 
-It won't. GEDCOM X already has significant adoption from major industry leaders and developers.
+It won't.
 
 **But what if it does?**
 
