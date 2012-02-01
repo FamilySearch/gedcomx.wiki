@@ -72,7 +72,7 @@ artifact or an image on a third-party website--a _description_ of the source can
 like [Dublin Core](http://dublincore.org/).
 
 A `record` in the GEDCOM X model is a special type of _digital artifact_ that describes the contents of another artifact. A
-record is the result of _indexing_. One of the primary purposes of the `record` is to be referenced as a source of genealogical
+record is the result of _extraction_. One of the primary purposes of the `record` is to be referenced as a source of genealogical
 data, so part of its definition is the metadata needed to cite it as a source. Like other artifacts, a `record` doesn't become
 a source until it is cited as such.
 

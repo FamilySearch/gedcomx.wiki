@@ -24,10 +24,3 @@ Fields vs. Conclusions
 todo: fill this in
 
 Age as a field.
-
-Events vs. Facts
-----------------
-
-todo: fill this in
-
-Events are modeled separately from the persons that participate in those events. Facts are scoped to a specific person or relationship.

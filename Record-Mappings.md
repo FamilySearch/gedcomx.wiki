@@ -8,14 +8,14 @@ Field | Label | Mapping | Notes
 Name | PR_NAME | `record.persona[principal=true].name[type=name].original` |
 Also Known As|PR_NAME_AKA| `record.persona[principal=true].name[type=also_known_as].original` |
 Titles & Terms|PR_NAME_TITLES|`record.persona[principal=true].name[].parts[type=prefix OR type=suffix].original` | the title would need to be defined as a prefix or suffix title
-Event|EVENT_TYPE|`record.event[primary=true].type`| when producing a record from a template, this is tricky and takes special processing
-Event Date|EVENT_DATE|`record.event[primary=true].date.original`|
-Event Place|EVENT_PLACE| `record.event[primary=true].place.original` | 
-Residence|PR_RESIDENCE| `record.event[type=residence].place.original` |
+Event|EVENT_TYPE|`record.persona[principal=true].fact.type`| when producing a record from a template, this is tricky and takes special processing
+Event Date|EVENT_DATE|`record.persona[principal=true].fact.date.original`|
+Event Place|EVENT_PLACE| `record.persona[principal=true].fact.place.original` |
+Residence|PR_RESIDENCE| `record.persona[principal=true].fact[type=residence].place.original` |
 Gender|PR_SEX_CODE| `record.persona[principal=true].gender.original` | 
 Age|PR_AGE_IN_YEARS| `record.persona[principal=true].age.original` | 
 Race|PR_RACE_OR_COLOR| `record.persona[principal=true].characteristic[type=race].original` | 
-Birth Date|PR_BIRTH_DATE| `record.event[type=birth].date.original`| principal role in event is handled in template e.g. `record.persona[principal=true].eventRole[].event[principal=true]`. If `record.type=birth` then `event.primary=true`.  This pattern follows for other events as well. 
+Birth Date|PR_BIRTH_DATE| `record.persona.fact[type=birth].date.original`|
 Birthplace|PR_BIRTH_PLACE| `record.event[type=birth].place.original` | 
 Christening Date|PR_CHR_DATE| `record.event[type=christening].date.original`| 
 Christening Place|PR_CHR_PLACE| `record.event[type=christening].place.original`| 

@@ -1,7 +1,7 @@
 Quick Links
 -----------
 
-* [[Home|http://gedcomx.org/Home]]
+* [[Home|http://gedcomx.org/Home.html]]
 * [[Official Repository|https://github.com/FamilySearch/gedcomx]]
 * [Blog](http://familysearch.github.com/gedcomx/atom.xml)
 * [[Wiki|https://github.com/FamilySearch/gedcomx/wiki]]

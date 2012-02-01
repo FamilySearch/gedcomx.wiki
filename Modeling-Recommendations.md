@@ -14,7 +14,7 @@ Modeling Recommendations
 
 #### How do I model a record of a marriage (or divorce, etc.) event for which the spouse is not provided? ####
 
-Add a marriage (or divorce) event to the applicable person or persona. It is _not_ recommended to create a "relationship to nowhere" or
+Add a marriage (or divorce) fact to the applicable person or persona. It is _not_ recommended to create a "relationship to nowhere" or
 an "empty person".
 
 For more information, see [issue #104](https://github.com/FamilySearch/gedcomx/issues/104).

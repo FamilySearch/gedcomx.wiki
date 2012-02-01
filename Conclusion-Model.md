@@ -1,6 +1,5 @@
 * [[General Developers Guide|Developers Guide]]
-* [Conclusion Model](model/gxc.html)
-* [Common Model](model/gx.html)
+* [Conclusion Model Elements and Types](model/gxc.html)
 * [[Code]]
 
 Introduction
@@ -20,7 +19,7 @@ Data Model
 The following is a [[UML|http://en.wikipedia.org/wiki/Unified_Modeling_Language]] diagram of the conclusion model.
 To see it closer, click on the image.
 
-<a href="conclusion-uml.png"><img src="conclusion-uml.png" width="800" alt="Conclusion UML"/></a>
+<a href="conclusion-uml.png"><img src="conclusion-uml.png" width="740" alt="Conclusion UML"/></a>
 
 The Entities
 ------------
@@ -36,8 +35,4 @@ Source References
 Conclusions should be supported by strong evidence. Persons and relationships link to sources via
 [resource references](model/gx_ResourceReference.html). For more information on data references, see the
 [[general developers guide|Developers Guide]].
-
-Open Issues
------------
-
 

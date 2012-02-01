@@ -5,14 +5,14 @@ Genealogy work is complicated. Fortunately, we have computers to help us manage 
 responsibility on software developers to create the right tools to get the job done well.
 
 In the past, genealogical software was primarily used to manage somebody's conclusions about their genealogy. In order to
-share those conclusions with their family, or to transport their conclusions to a new computer, the conclusions had to be
+share those conclusions with their family or to transport their conclusions to a new computer, the conclusions had to be
 saved to a disk. GEDCOM was the name of the standard way to save those files to disk.
 
 The world has shifted. Computers are being used much more broadly across all aspects of the genealogical research process.
 With the arrival of the Internet and the World Wide Web, genealogists are using computers to:
 
 * Make records available online as digital artifacts
-* Index and annotate online artifacts so as to make them searchable
+* Extract and annotate online artifacts so as to make them searchable
 * Search for records and other genealogical information
 * Make conclusions based on sound evidence found in records
 * Support conclusions by accurately citing the sources of the evidence
@@ -24,7 +24,7 @@ GEDCOM X is the industry standard for facilitating these activities.
 The Conceptual Model
 --------------------
 
-<a href="gedcomx_conceptual_model.png"><img src="gedcomx_conceptual_model.png" width="800" alt="GEDCOM X Conceptual Model"/></a>
+<img src="gedcomx_conceptual_model.png" width="740" alt="GEDCOM X Conceptual Model"/>
 
 Consider the depiction above, illustrating how GEDCOM X can be used to facilitate genealogy work.
 
@@ -44,41 +44,37 @@ GEDCOMX specifies a model for describing a source in terms of its _metadata_ and
 
 The _metadata_ of the source is data "about" the source. Metadata includes things like the title, publisher, publication date, author,
 and (especially important to genealogical research) the bibliographic citation for the source. GEDCOM X uses the terms defined by the
-[[Dublin Core Metadata Initiative|http://dublincore.org/]] to define standard source metadata. The blue elements in the illustration above
-represent the source metadata.
+[[Dublin Core Metadata Initiative|http://dublincore.org/]] to define standard source metadata.
 
-The process of making the _contents_ of the source available is called _indexing_. For example, if the source is a census that lists
-a John Smith born January 1, 1880 then the result of _indexing_ the source will be a piece of structured digital data called a _record_
-that specifies a _persona_ with a name "John Smith" and a birth event with "January 1, 1880" as the text of the date.  Technically, the
+The process of making the _contents_ of the source available is called _extraction_. For example, if the source is a census that lists
+a John Smith born January 1, 1880 then the result of _extracting_ the source will be a piece of structured digital data called a _record_
+that specifies a _persona_ with a name "John Smith" and a birth fact with "January 1, 1880" as the text of the date.  Technically, the
 _record_ is also data "about" the source (and hence can be considered source "metadata") but it's useful to distinguish it as a special
 case because it is separate from the Dublin Core terms and has particular significance to genealogical applications.
 
-The green elements in the illustration above represent the record data.
+The brown elements in the illustration above represent the record data.
 
 ### Conclusions ###
 
-Genealogical conclusions should be based on sound evidence supported by properly-cited sources. The source _metadata_ can can be 
+Genealogical conclusions should be based on sound evidence supported by properly cited sources. The source _metadata_ can can be
 used to properly cite the evidence for conclusion data and to support the genealogical proof standard. The _record_ data can be 
-used to supply conclusion data and to measure its validity. The conclusion data is represented in red above.
+used to supply conclusion data and to measure its validity. The conclusion data is represented in blue above.
 
 Models and Profiles
 -------------------
 
 GEDCOM X is neatly partitioned in such a way so as to allow developers to easily use the pieces they need without
-having to swallow the entirety of the specification. The data is divided into different
-[[Data Models]] that define the genealogical data types and their properties. The API specifications
+having to swallow the entirety of the specification. The data is divided into different [[Data Models]] that define the genealogical data types
+and their properties.
+
+But the GEDCOM X specification defines not only the _data models_ used to describe genealogical data, but it also
+defines a set of APIs that describe standard operations on genealogical resources. The API specifications
 are divided into different [[Application Profiles]] that are intended to address specific sets of
 well-defined requirements and use cases.
 
 To read about the different GEDCOM X data models, [[see the data model documentation|Data Models]].
 
-To read about the API specification, [[try starting with the developer's guide|RS Developers Guide]].
-
-GEDCOM X Application Definitions
---------------------------------
-
-The GEDCOM X specification defines not only the _data models_ used to describe genealogical data, but it also defines a standard
-set of APIs that define how to _manage_ genealogical data. For more information, see the [[RS Developers Guide]].
+To read about the application profiles, [[try starting with the developer's guide|RS Developers Guide]].
 
 Getting Started
 ---------------

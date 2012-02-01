@@ -6,16 +6,16 @@ Introduction
 This document intends to provide examples for citing sources in common scenarios using the GEDCOM X model.
 For more information about source references, see the appropriate section in the [[Developers Guide]].
 
-Citing Online Indexed Record Data
+Citing Online Extracted Record Data
 ---------------------------------
 
 ### Scenario
 
-A user cites an online, indexed census record to support the name of an ancestor in her pedigree.
+A user cites an online, extracted census record to support the name of an ancestor in her pedigree.
 
 ### Model Description
 
-Since the census record is indexed, a [GEDCOM X record entity](model/gxr_el_record.html) is available
+Since the census record is extracted, a [GEDCOM X record entity](model/gxr_el_record.html) is available
 to be cited. Since the record entity is online, it has a URI that is used to identify it (hopefully a persistent
 identifier). The conclusion person contains a [name conclusion](model/gxc_Name.html) that contains a list
 of source references. One of those source references identifies the record being cited by its URI.
@@ -51,16 +51,16 @@ of source references. One of those source references identifies the record being
 &lt;/person>
 </pre>
 
-Citing Local Indexed Record Data
+Citing Local Extracted Record Data
 --------------------------------
 
 ### Scenario
 
-A user has provided her own indexed record data that she cites as the source for the name of an ancestor in her pedigree.
+A user has provided her own extracted record data that she cites as the source for the name of an ancestor in her pedigree.
 
 ### Model Description
 
-Since the census record is indexed, a [GEDCOM X record entity](model/gxr_el_record.html) is available
+Since the census record is extracted, a [GEDCOM X record entity](model/gxr_el_record.html) is available
 to be cited. Since the record entity is local, it does not have a URI and therefore must be reference by its
 local identifier. The conclusion person contains a [name conclusion](model/gxc_Name.html) that contains a list
 of source references. One of those source references identifies the record being cited by a local reference.
@@ -106,7 +106,7 @@ birth event of her ancestor.
 ### Model Description
 
 Since the web page being cited does not supply its own source metadata, a description of the web page is provided
-that provides the source metadata. The conclusion person contains an [event conclusion](model/gxc_Event.html)
+that provides the source metadata. The conclusion person contains an [fact conclusion](model/gxc_Fact.html)
 that contains a list of source references. One of those source references identifies the web page being cited
 via URL.
 
@@ -131,13 +131,13 @@ via URL.
         xmlns:gx="http://gedcomx.org/"
         xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
   ...
-  &lt;event>
+  &lt;fact>
     &lt;rdf:type rdf:resource="http://gedcomx.org/Birth"/>
     ...
     &lt;gx:source rdf:resource="http://example.org/myancestor.html">
       &lt;rdf:type rdf:resource="http://purl.org/dc/dcmitype/Text"/>
     &lt;/gx:source>
-  &lt;/event>
+  &lt;/fact>
   ...
 &lt;/person>
 </pre>
@@ -153,7 +153,7 @@ her conclusion about the birth date of her ancestor.
 ### Model Description
 
 Since the book being cited does not supply its own source metadata, a description of the book is provided
-that provides the source metadata. The conclusion person contains an [event conclusion](model/gxc_Event.html)
+that provides the source metadata. The conclusion person contains an [fact conclusion](model/gxc_Fact.html)
 that contains a list of source references. One of those source references identifies the description of the
 book by id.
 
@@ -177,7 +177,7 @@ book by id.
         xmlns:gx="http://gedcomx.org/"
         xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
   ...
-  &lt;event>
+  &lt;fact>
     &lt;rdf:type rdf:resource="http://gedcomx.org/Birth"/>
     ...
     &lt;gx:source rdf:resource="isbn:76543267890">
@@ -185,7 +185,7 @@ book by id.
     &lt;/gx:source>
   &lt;/event>
   ...
-&lt;/person>
+&lt;/fact>
 </pre>
 
 Citing Conclusions

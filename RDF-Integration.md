@@ -128,7 +128,7 @@ resources that are published, and the [Friend of a Friend Project](http://www.fo
 users and organizations that can contribute data.
 
 For example, consider the following metadata bundle that describes a record, it's collection and the image
-from which that record was indexed:
+from which that record was extracted:
 
 <pre class="prettyprint lang-xml">
 &lt;rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
@@ -184,16 +184,16 @@ semantic markup:
     "&lt;span property="gxc:primaryForm">&lt;span property="gxc:fullText">Professor of Fun&lt;/span>&lt;/span>"
   &lt;/p>
 
-  &lt;p>Alma Heaton, age 88, &lt;span property="gxc:event" typeof="gx:Death">graduated from this life on &lt;span property="gxc:date">Wednesday,
+  &lt;p>Alma Heaton, age 88, &lt;span property="gxc:fact" typeof="gx:Death">graduated from this life on &lt;span property="gxc:date">Wednesday,
   &lt;span property="gxc:original">October 30, 2002&lt;/span>&lt;/span>&lt;/span>.&lt;/p>
 
-  &lt;p>&lt;span property="gxc:event" typeof="gx:Birth">He was born &lt;span property="gxc:date">on &lt;span property="gxc:original">June 18, 1914&lt;/span>&lt;/span>
+  &lt;p>&lt;span property="gxc:fact" typeof="gx:Birth">He was born &lt;span property="gxc:date">on &lt;span property="gxc:original">June 18, 1914&lt;/span>&lt;/span>
   in &lt;span property="gxc:place">&lt;span property="gxc:original">Kanab, Utah&lt;/span>&lt;/span>&lt;/span> to 
   &lt;a rel="father" href="https://familysearch.org/pal:/MM9.1.p/MMMM-MM9">Israel H.&lt;/a> and 
   &lt;a rel="mother" href="https://familysearch.org/pal:/MM9.1.p/MMMM-MMC">Charlotte Cox Heaton&lt;/a>. He served a mission in Canada 
   from 1935-36. Alma served in the Army during World War II. &lt;span typeof="gxc:Relationship">He married 
   &lt;a rel="spouse" href="https://familysearch.org/pal:/MM9.1.p/MMMM-MM5">Marie Bishop&lt;/a> 
-  &lt;span property="gxc:event" typeof="gxc:marriage">on &lt;span property="gxc:date">&lt;span property="gxc:original">April 13, 1943&lt;/span>&lt;/span> 
+  &lt;span property="gxc:fact" typeof="gxc:marriage">on &lt;span property="gxc:date">&lt;span property="gxc:original">April 13, 1943&lt;/span>&lt;/span>
   in the &lt;span property="gxc:place">&lt;span property="gxc:original">Salt Lake Temple&lt;/span>&lt;/span>.&lt;/span>&lt;/span> He developed an early love 
   of dancing in his youth and after being discharged ...&lt;/p>
 

@@ -29,7 +29,7 @@ GEDCOM X is designed to continue to meet the requirements accounted by legacy GE
 will provide support for genealogical conclusion data and a file format. But GEDCOM X expands on the original
 scope of legacy GEDCOM to include concepts such as:
 
-* indexed record data
+* extracted record data
 * sound sources and citations
 * search results
 * images, audio, and video

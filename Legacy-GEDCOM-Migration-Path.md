@@ -303,7 +303,7 @@ CHAN|rdf:Description OR gx:Attribution
 Legacy GEDCOM|GEDCOM X
 -------------|--------
 FAMC|gxc:relationship[type=gxc:ParentChild]
-&nbsp;&nbsp;PEDI|gxc:relationship[type=gxc:ParentChild]/gxc:characteristic/gx:type
+&nbsp;&nbsp;PEDI|gxc:relationship[type=gxc:ParentChild]/gxc:fact/gx:type
 &nbsp;&nbsp;STAT|n/a todo:
 
 #### EVENT_DETAIL ####
@@ -327,9 +327,9 @@ RESN|rdf:Description/dc:accessRights
 Legacy GEDCOM|GEDCOM X
 -------------|--------
 HUSB|gxc:relationship/gxc:person1
-&nbsp;&nbsp;AGE|gxc:person/gxc:characteristic[type=gx:Age]
+&nbsp;&nbsp;AGE|gxc:person/gxc:fact[type=gx:Age]
 WIFE|gxc:relationship/gxc:person2
-&nbsp;&nbsp;AGE|gxc:person/gxc:characteristic[type=gx:Age]
+&nbsp;&nbsp;AGE|gxc:person/gxc:fact[type=gx:Age]
 &lt;EVENT_DETAIL>|(see EVENT_DETAIL)
 
 #### FAMILY_EVENT_STRUCTURE ####
@@ -351,27 +351,27 @@ RESI|gxc:relationship[type=gx:Residence]
 
 Legacy GEDCOM|GEDCOM X
 -------------|--------
-CAST|gxc:characteristic[type=gx:CasteName]/gxc:value
-DSCR|gxc:characteristic[type=gx:PhysicalDescription]/gxc:value
-EDUC|gxc:characteristic[type=gx:ScholasticAchievement]/gxc:value
-IDNO|gxc:characteristic[type=gx:NationalId]/gxc:value
-NATI|gxc:characteristic[type=gx:NationalOrigin]/gxc:value
-NCHI|gxc:characteristic[type=gx:CountOfChildren]/gxc:value
-NMR|gxc:characteristic[type=gx:CountOfMarriages]/gxc:value
-OCCU|gxc:characteristic[type=gx:Occupation]/gxc:value
-PROP|gxc:characteristic[type=gx:Possessions]/gxc:value
-RELI|gxc:characteristic[type=gx:ReligiousAffiliation]/gxc:value
-RESI|gxc:characteristic[type=gx:Dwelling]/gxc:value
-SSN|gxc:characteristic[type=gx:SocialSecurityNumber]/gxc:value
-TITL|gxc:characteristic[type=gx:TitleOfNobility]/gxc:value
-FACT|gxc:characteristic[type=custom]/gxc:value
+CAST|gxc:fact[type=gx:CasteName]/gxc:value
+DSCR|gxc:fact[type=gx:PhysicalDescription]/gxc:value
+EDUC|gxc:fact[type=gx:ScholasticAchievement]/gxc:value
+IDNO|gxc:fact[type=gx:NationalId]/gxc:value
+NATI|gxc:fact[type=gx:NationalOrigin]/gxc:value
+NCHI|gxc:fact[type=gx:CountOfChildren]/gxc:value
+NMR|gxc:fact[type=gx:CountOfMarriages]/gxc:value
+OCCU|gxc:fact[type=gx:Occupation]/gxc:value
+PROP|gxc:fact[type=gx:Possessions]/gxc:value
+RELI|gxc:fact[type=gx:ReligiousAffiliation]/gxc:value
+RESI|gxc:fact[type=gx:Dwelling]/gxc:value
+SSN|gxc:fact[type=gx:SocialSecurityNumber]/gxc:value
+TITL|gxc:fact[type=gx:TitleOfNobility]/gxc:value
+FACT|gxc:fact[type=custom]/gxc:value
 
 #### INDIVIDUAL_EVENT_DETAIL ####
 
 Legacy GEDCOM|GEDCOM X
 -------------|--------
 &lt;EVENT_DETAIL>|(see EVENT_DETAIL)
-&nbsp;&nbsp;AGE|gxc:characteristic[type=gx:Age]/gxc:value
+&nbsp;&nbsp;AGE|gxc:fact[type=gx:Age]/gxc:value
 
 
 #### INDIVIDUAL_EVENT_STRUCTURE ####
@@ -383,7 +383,7 @@ CHR|gxc:fact[type=gx:Christening]/gxc:value
 DEAT|gxc:fact[type=gx:Death]/gxc:value
 BURI|gxc:fact[type=gx:Burial]/gxc:value
 CREM|gxc:fact[type=gx:CasteName]/gxc:value
-ADOP|gxc:relationship/gxc:characteristic[type=gx:Adopted]
+ADOP|gxc:relationship/gxc:fact[type=gx:Adopted]
 BAPM|gxc:fact[type=gx:Baptism]/gxc:value
 BARM|gxc:fact[type=gx:BarMitzvah]/gxc:value
 BASM|gxc:fact[type=gx:BasMitzvah]/gxc:value

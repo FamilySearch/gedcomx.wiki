@@ -1,9 +1,8 @@
 * [[General Developers Guide|Developers Guide]]
 * [[GEDCOM X RDF Integration|RDF Integration]]
-* [RDF Model](model/rdf.html)
+* [RDF Elements and Types](model/rdf.html)
 * [RDF Primer](http://www.w3.org/TR/2004/REC-rdf-primer-20040210/)
-* [Dublin Core Terms Model](model/dcterms.html)
-* [Dublin Core Types Model](model/dctypes.html)
+* [Dublin Core Elements and Types](model/dcterms.html)
 * [[Code]]
 
 Introduction
@@ -30,12 +29,12 @@ GEDCOM X contributor is an instance of a [FOAF Agent](model/foaf_Agent.html), mo
 The Dublin Core Metadata Description
 ------------------------------------
 
-The [Dublin Core Metadata Description](model/dcterms_dublinCoreMetadata.html) is the primary structure that is used to
+The [Dublin Core Metadata Description](model/dcterms_Description.html) is the primary structure that is used to
 describe genealogical resources. This description is defined by the document
 [Expressing Dublin Core metadata using the Resource Description Framework](http://dublincore.org/documents/dc-rdf/) and
 [Expressing Simple Dublin Core in RDF/XML](http://dublincore.org/documents/dcmes-xml/).
 
-The [DC Description](model/dcterms_dublinCoreMetadata.html) provides elements for each of the
+The [DC Description](model/dcterms_Description.html) provides elements for each of the
 [Dublin Core Terms](http://dublincore.org/documents/dcmi-terms/). Consistent with the pattern, descriptions use URIs to
 refer to other resources, including descriptions that are included in the same metadata bundle.
 

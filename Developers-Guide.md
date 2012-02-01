@@ -20,8 +20,7 @@ Serialization Formats
 GEDCOM X defines both an XML format and a JSON format for its elements and types, and there may be
 definitions provided in the future for other serialization formats. While alternative formats
 are defined for the convenience of application developers who for various reasons prefer them over XML, these formats
-are to be considered non-normative withifile:///home/mgardiner/dev/FamilySearch-GX/wiki/Metadata-Model.md
-n the scope of portability concerns.
+are to be considered non-normative within the scope of portability concerns.
 
 Even though XML has undeniably lost a lot of favor within mainstream development communities, it is still the
 ideal candidate for defining a stable, robust, platform-independent data model. All platforms have a rich
@@ -167,7 +166,7 @@ define valid source types and enhances it by adding the following types:
 Type | Description
 -----|------------
 `http://gedcomx.org/record/v1/Record` | A [record](model/gxr_el_record.html).
-`http://gedcomx.org/record/v1/Persona` | A [persona](model/gxr_persona.html) in a record.
+`http://gedcomx.org/record/v1/Persona` | A [persona](model/gxr_Persona.html) in a record.
 `http://gedcomx.org/conclusion/v1/Person` | A [conclusion person](model/gxc_el_person.html).
 
 ### Source Reference Examples ###
@@ -203,14 +202,11 @@ Of particular note are resources that are available on the World Wide Web. [HTML
 pages may supply source metadata using [RDFa](http://www.w3.org/TR/rdfa-in-html/). (As a sidenote, RDFa may
 also be used to supply [[conclusion|Conclusion Model]] data and [[record|Record Model]] data embedded into
 an HTML web page.) But even WWW resources that _don't_ have a standard means to supply source metadata as
-part of their representation (e.g. images) may supply it using [HTTP headers](http://en.wikipedia.org/wiki/List_of_HTTP_headers)
-as specified by GEDCOM X, or source metadata may also be supplied by requesting an alternate representation
-(e.g. `application/rdf+xml`) of the same resource.
+part of their representation (e.g. images) may supply it using [HTTP headers](http://en.wikipedia.org/wiki/List_of_HTTP_headers),
+or source metadata may also be supplied by requesting an alternate representation (e.g. `application/rdf+xml`) of the same resource.
 
 For details about how GEDCOM X integrates into the Resource Description Framework (including information about 
 embedding conclusion and/or record data into HTML), see [[RDF Integration]].
-
-For more information about supplying metadata using HTTP headers, see [[RDF HTTP Headers]].
 
 For more information about requesting different representations of the same resource (i.e. "content negotiation") learn
 about [REST](http://en.wikipedia.org/wiki/Representational_State_Transfer), and note the document 
@@ -220,7 +216,7 @@ Enumerated Types
 ----------------
 
 There are a handful of different enumerations of types of genealogical data that are shared across the GEDCOM X domain. Exmaples
-of these enumerated types include event types (birth, death, christening, etc.), relationship types (couple, parent-child, etc.),
+of these enumerated types include fact types (birth, death, christening, etc.), relationship types (couple, parent-child, etc.),
 and name part types (given, surname, prefix, suffix, etc.).
 
 Types are identified by URI. The `http://gedcomx.org/` namespace is reserved for the well-known sets of types that are defined

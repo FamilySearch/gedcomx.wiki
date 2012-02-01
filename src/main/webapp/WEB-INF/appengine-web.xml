@@ -3,8 +3,4 @@
   <application>gedcomx</application>
   <version>1</version>
   <sessions-enabled>true</sessions-enabled>
-  <static-files>
-    <exclude path="**.html"/>
-    <exclude path="**.htm"/>
-  </static-files>
 </appengine-web-app>
