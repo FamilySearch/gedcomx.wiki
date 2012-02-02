@@ -8,10 +8,9 @@ on making conclusions. Furthermore, with the advent of powerful search engines, 
 service (SaaS) offerings, and social networking applications, the legacy GEDCOM model just isn't
 going to cut it anymore.
 
-Up through 2010, FamilySearch (who owns the GEDCOM trademark and governs the standard) had been
-busy with other important things, like online access to their huge collection of records. But
-around 2010 a lot of notable events--including the sprouting of some impressive standardization
-efforts--came together to raise the priority of a new GEDCOM. By the end of
+Up through 2010, FamilySearch had been busy with other important things, like online access to their
+huge collection of records. But around 2010 a lot of notable events--including the sprouting of some
+impressive standardization efforts--came together to raise the priority of a new GEDCOM. By the end of
 [[RootsTech|http://rootstech.org/]] 2011, it became clear that the community needed
 something new...
 
@@ -33,7 +32,7 @@ scope of legacy GEDCOM to include concepts such as:
 * sound sources and citations
 * search results
 * images, audio, and video
-* data audit trails
+* research logs
 * attribution
 * long-term persistent identifiers
 * genealogical metadata
@@ -55,14 +54,17 @@ Models and Profiles
 -------------------
 
 GEDCOM X is neatly partitioned in such a way so as to allow developers to easily use the pieces they need without
-having to swallow the entirety of the specification. The data is divided into different
-[[Data Models]] that define the genealogical data types and their properties. The service specifications
+having to swallow the entirety of the specification. The data is divided into different [[Data Models]] that define the genealogical data types
+and their properties.
+
+But the GEDCOM X specification defines not only the _data models_ used to describe genealogical data, but it also
+defines a set of APIs that describe standard operations on genealogical resources. The API specifications
 are divided into different [[Application Profiles]] that are intended to address specific sets of
 well-defined requirements and use cases.
 
 To read about the different GEDCOM X data models, [[see the data model documentation|Data Models]].
 
-To read about the API specifications, [[try starting with the developer's guide|RS Developers Guide]].
+To read about the application profiles, [[try starting with the developer's guide|RS Developers Guide]].
 
 Here for the Long Term
 ----------------------

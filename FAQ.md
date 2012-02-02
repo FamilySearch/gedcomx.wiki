@@ -52,7 +52,7 @@ Well...
    system, e.g. "Apple OS X", "Droid X", "X11", and all over the place by the W3C.
 * The "X" is simple, brief, one-syllable, and easy to pronounce.
 
-**Have you heard about BetterGEDCOM, OpenGen, ?**
+**Have you heard about FHISO (BetterGEDCOM), OpenGen, ?**
 
 Of course. We've heard about them and many others who are making efforts to standardize genealogical technologies. We applaud
 the work of everybody willing to contribute to the standardization effort, and we hope they will continue to contribute
