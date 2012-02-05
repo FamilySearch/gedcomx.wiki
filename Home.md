@@ -56,7 +56,7 @@ The brown elements in the illustration above represent the record data.
 
 ### Conclusions ###
 
-Genealogical conclusions should be based on sound evidence supported by properly cited sources. The source _metadata_ can can be
+Genealogical conclusions should be based on sound evidence supported by properly cited sources. The source _metadata_ can be
 used to properly cite the evidence for conclusion data and to support the genealogical proof standard. The _record_ data can be 
 used to supply conclusion data and to measure its validity. The conclusion data is represented in blue above.
 
