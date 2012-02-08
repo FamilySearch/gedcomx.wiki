@@ -18,7 +18,7 @@ something new...
 Project Scope
 -------------
 
-GEDOCM X has a much broader scope than did legacy GEDCOM. The scope of legacy GEDCOM was primarily
+GEDCOM X has a much broader scope than did legacy GEDCOM. The scope of legacy GEDCOM was primarily
 limited to allowing users to make conclusions about genealogical information, and provided only
 superficial support for citing evidence and sources. Legacy GEDCOM was primarily designed to be saved as
 a file to the hard drive of an isolated desktop computer and never considered the needs of other data
