@@ -41,7 +41,7 @@ todo: more detail
 
 ### Group Records
 
-A DeadEnds Note Record is expressed by a set of [relationships](model/gxc_Relationship.html).
+A DeadEnds Group Record is expressed by a set of [relationships](model/gxc_Relationship.html).
 
 todo: more detail
 
