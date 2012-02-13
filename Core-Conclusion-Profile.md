@@ -14,7 +14,13 @@ The identifier for the core conclusion profile is
 Resources
 ---------
 
-Applications that conform to the core conclusion profile should support the following resources:
+Applications that conform to the core conclusion profile _should_ support the following resources:
 
 * [Discovery](rs/Discovery_resource.html)
+* [Search](rs/Search_resource.html)
 * [Person Summary](rs/PersonSummary_resource.html)
+
+Applications that conform to the core conclusion profile _may_ support the following resources:
+
+* [Person Match](rs/PersonMatch_resource.html)
+
