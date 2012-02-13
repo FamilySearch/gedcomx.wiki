@@ -19,21 +19,21 @@
       <groupId>org.gedcomx</groupId>
       <artifactId>gedcomx-record</artifactId>
       <version>${gedcomx.version}</version>
-      <scope>compile</scope>
+      <scope>provided</scope>
     </dependency>
 
     <dependency>
       <groupId>org.gedcomx</groupId>
       <artifactId>gedcomx-conclusion-rs</artifactId>
       <version>${gedcomx.version}</version>
-      <scope>compile</scope>
+      <scope>provided</scope>
     </dependency>
 
     <dependency>
       <groupId>org.gedcomx</groupId>
       <artifactId>gedcomx-metadata</artifactId>
       <version>${gedcomx.version}</version>
-      <scope>compile</scope>
+      <scope>provided</scope>
     </dependency>
   </dependencies>
 
