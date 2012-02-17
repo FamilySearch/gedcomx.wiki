@@ -5,3 +5,4 @@ Name | Organization | Github User | Comments
 Ryan Heaton | FamilySearch | [stoicflame](https://github.com/stoicflame) | Happy to be here!
 John Vilburn | Real Time Collaboration | [johnvilburn](https://github.com/johnvilburn) | Thanks for the invitation
 Stephen Smith | Controlled Vocabularies | [sksmith5788](https://github.com/smithsk5788) | Looking forward to working with you.
+Neal McBurnett | Gramps user | [nealmcb](https://github.com/nealmcb) | I've been wanting this since diving into the web in the the early '90's!
