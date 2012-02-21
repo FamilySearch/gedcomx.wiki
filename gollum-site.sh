@@ -1,6 +1,7 @@
 #!/bin/sh
 mkdir -p $1
 mkdir -p $2
+gem install redcarpet -v 1.17.2 -i $1 --no-rdoc --no-ri
 gem install rdiscount -v 1.6.8 -i $1 --no-rdoc --no-ri
 gem install creole -v 0.4.2 -i $1 --no-rdoc --no-ri
 gem install org-ruby -v 0.6.0 -i $1 --no-rdoc --no-ri
