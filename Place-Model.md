@@ -30,10 +30,4 @@ The GedcomX place model must be able to...
 
 **PRO:** ???
 
-**CON:** Would make GedcomX places quite complex. It seems that especially requirement 7 belongs in a separate database.
-
-3 Allow the first-class place object to include an unstructured place name along with the structured data.
-
-**PRO:** this is what some genealogy programs are doing already: allow the user to enter the place as unstructured text, and link it to a place structure with geo-coordinate information.
-
-**CON:** If the genealogy software did not have access to a place database providing structured information about places (such as geo-coordinates), it would be tedious for the user to enter this information for each place by hand.
+**CON:** Would make GedcomX places quite complex. It seems that requirement 7 especially belongs in a separate database.
