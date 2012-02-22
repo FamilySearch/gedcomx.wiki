@@ -26,13 +26,13 @@ The GedcomX place model must be able to...
 
 **CON:** Fails to meet requirements 2 (even though there is the Place->PlacePart relationship, its lack of recursion seems to mean it can't represent hierarchies of arbitrary depth), 3, 5, 6, or 7. Does not integrate nicely with any existing place dataset of which I am aware.
 
-2. Come up with a place model for GedcomX that is sufficiently complex to represent all 7 of the above requirements.
+2 Come up with a place model for GedcomX that is sufficiently complex to represent all 7 of the above requirements.
 
 **PRO:** ???
 
 **CON:** Would make GedcomX places quite complex. It seems that especially requirement 7 belongs in a separate database.
 
-3. Allow the first-class place object to include an unstructured place name along with the structured data.
+3 Allow the first-class place object to include an unstructured place name along with the structured data.
 
 **PRO:** this is what some genealogy programs are doing already: allow the user to enter the place as unstructured text, and link it to a place structure with geo-coordinate information.
 
