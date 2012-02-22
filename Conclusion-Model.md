@@ -33,6 +33,6 @@ Source References
 -----------------
 
 Conclusions should be supported by strong evidence. Persons and relationships link to sources via
-[resource references](model/gx_ResourceReference.html). For more information on data references, see the
+[resource references](model/rdf_ResourceReference.html). For more information on data references, see the
 [[general developers guide|Developers Guide]].
 
