@@ -20,13 +20,17 @@ The GedcomX place model must be able to...
 
 
 # Proposals
-1. Current Place classes in record and conclusion models
+### 1. Current Place classes in record and conclusion models
 
 **PRO:** already there. Meets requirements 1 (except that there are actually _two_ Place classes, but that's [another discussion](https://github.com/FamilySearch/gedcomx/issues/138)) and 4. 
 
 **CON:** Fails to meet requirements 2 (even though there is the Place->PlacePart relationship, its lack of recursion seems to mean it can't represent hierarchies of arbitrary depth), 3, 5, 6, or 7. Does not integrate nicely with any existing place dataset of which I am aware.
 
-2 Come up with a place model for GedcomX that is sufficiently complex to represent all 7 of the above requirements.
+**comments:**
+
+* Lack of recursion is a show-stopper IMO.  Isn't there a way to change the Place class to allow for a simple array of place parts? (DallanQ)
+
+### 2. Come up with a place model for GedcomX that is sufficiently complex to represent all 7 of the above requirements.
 
 **PRO:** ???
 
