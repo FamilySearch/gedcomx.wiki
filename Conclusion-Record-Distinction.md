@@ -1,6 +1,6 @@
 ## Whence the Record Model?
 
-Since all we’re talking about is genealogy, why not have one “genealogy model”?  Both models need to the same type of information; why can’t they be the same objects?  Looking at the surface, these models have a lot of common terms.  There are Relationships, Names, Facts, Dates, Places, Genders, etc. in both models.  Additionally, the structures of these two models appear to be almost identical.  For example, in both models, a Person(a) has Names, Facts, and Gender;  a Relationship has Facts and references two Person(a)s; and a Fact has a Date and Place.  These are the same domain, no?
+Since all we’re talking about is genealogy, why not have one “genealogy model”?  Both models need to hold the same type of information; why can’t they be the same objects?  Looking at the surface, these models have a lot of common terms.  There are Relationships, Names, Facts, Dates, Places, Genders, etc. in both models.  Additionally, the structures of these two models appear to be almost identical.  For example, in both models, a Person(a) has Names, Facts, and Gender;  a Relationship has Facts and references two Person(a)s; and a Fact has a Date and Place.  These are the same domain, no?
 
 We don't think so. Common terms do not equate to common domain. Name, Account, Dollar Amount, Tax, and Transaction Date are also common terms in accounting systems, but that doesn’t necessarily mean Accounts Payable, Account Receivable, and Payroll systems should share the same schema. 
 
