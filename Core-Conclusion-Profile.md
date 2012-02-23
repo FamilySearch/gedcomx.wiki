@@ -19,6 +19,8 @@ Applications that conform to the core conclusion profile _should_ support the fo
 * [Discovery](rs/Discovery_resource.html)
 * [Search](rs/Search_resource.html)
 * [Person Summary](rs/PersonSummary_resource.html)
+* [Person](rs/Person_resource.html)
+* [Persons](rs/Persons_resource.html)
 
 Applications that conform to the core conclusion profile _may_ support the following resources:
 
