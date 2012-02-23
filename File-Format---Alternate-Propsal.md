@@ -1,0 +1,21 @@
+# Introduction
+
+This document is intended to provide an alternative to the [current file format proposal](File Format).
+
+### Issues With the Current Proposal
+
+* doesn't support efficient byte-offset indexes and selective reading of the file
+* etc.
+
+# The Alternative
+
+It is proposed that we use the [jar file format](http://docs.oracle.com/javase/1.4.2/docs/guide/jar/jar.html).
+
+todo: specifics on how to use the manifest "main attributes", including which ones are valid and what they mean in the context of a GEDCOMX file.
+
+todo: specifics on how to use the "per-entry attributes", including which ones are valid (Content-Type especially) and what they mean in the context of a GEDCOMX file.
+
+todo: specifics on how entries refer to other entries. What does the URI look like? probably something like `jar:/path/to/entry`?
+
+todo: licensing considerations. Is Oracle gonna sick their lawyers at us or is the jar format open enough to be reused here?
+
