@@ -6,4 +6,4 @@ Ryan Heaton | FamilySearch | [stoicflame](https://github.com/stoicflame) | Happy
 John Vilburn | Real Time Collaboration | [johnvilburn](https://github.com/johnvilburn) | Thanks for the invitation
 Stephen Smith | Controlled Vocabularies | [sksmith5788](https://github.com/smithsk5788) | Looking forward to working with you.
 Neal McBurnett | Gramps user | [nealmcb](https://github.com/nealmcb) | I've been wanting this since diving into the web in the the early '90's!
-Joe Everett | Ancestry.com | [jbeverett73](https://github.com/jbeverett73) | I'm surprised there are not more participants at this stage.
+Joe Everett | Ancestry.com | [jbeverett](https://github.com/jbeverett) | I'm surprised there are not more participants at this stage.
