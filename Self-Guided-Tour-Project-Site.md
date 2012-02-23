@@ -22,7 +22,7 @@ for a distinct purpose.
 
 Of particular note is the distinction between the [[Record Model]] and the [[Conclusion Model]]. Take the time to
 understand the difference between the two. The documentation for each model includes a UML diagram to help you get
-and overall understanding.
+an overall understanding.
 
 The UML diagrams are maintained "by hand" and thereby differ from the more detailed documentation that is generated
 from the canonical definitions of the types and properties, maintained in the [source repository](https://github.com/FamilySearch/gedcomx)

@@ -52,7 +52,7 @@ For more information about persistent identifiers, see the [[general developers 
 
 ### Linking to Sources ###
 
-Records refer to the media from which they were extracted. This is done using [resource references](model/gx_ResourceReference.html).
+Records refer to the media from which they were extracted. This is done using [resource references](model/rdf_ResourceReference.html).
 For more information on resource references, see the [[general developers guide|Developers Guide]].
 
 Record Collections
