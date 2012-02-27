@@ -16,13 +16,13 @@ Resources
 
 Applications that conform to the core conclusion profile _should_ support the following resources:
 
-* [Discovery](rs/Discovery_resource.html)
-* [Search](rs/Search_resource.html)
-* [Person Summary](rs/PersonSummary_resource.html)
-* [Person](rs/Person_resource.html)
-* [Persons](rs/Persons_resource.html)
+* [Discovery](http://www.gedcomx.org/rs/Discovery_resource.html)
+* [Search](http://www.gedcomx.org/rs/Search_resource.html)
+* [Person Summary](http://www.gedcomx.org/rs/PersonSummary_resource.html)
+* [Person](http://www.gedcomx.org/rs/Person_resource.html)
+* [Persons](http://www.gedcomx.org/rs/Persons_resource.html)
 
 Applications that conform to the core conclusion profile _may_ support the following resources:
 
-* [Person Match](rs/PersonMatch_resource.html)
+* [Person Match](http://www.gedcomx.org/rs/PersonMatch_resource.html)
 

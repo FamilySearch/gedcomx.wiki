@@ -25,7 +25,7 @@ Also note that the generated libraries each span the entire set of [[GEDCOM X da
 needs to be done to limit the scope of the libraries to a per-model basis.
 
 <div class="get-started column span-20 first last">
-  <a href="model/code.html">Get started...</a>
+  <a href="http://www.gedcomx.org/model/code.html">Get started...</a>
 </div>
 
 Managed Libraries

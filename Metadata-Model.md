@@ -1,8 +1,8 @@
 * [[General Developers Guide|Developers Guide]]
 * [[GEDCOM X RDF Integration|RDF Integration]]
-* [RDF Elements and Types](model/rdf.html)
+* [RDF Elements and Types](http://www.gedcomx.org/model/rdf.html)
 * [RDF Primer](http://www.w3.org/TR/2004/REC-rdf-primer-20040210/)
-* [Dublin Core Elements and Types](model/dcterms.html)
+* [Dublin Core Elements and Types](http://www.gedcomx.org/model/dcterms.html)
 * [[Code]]
 
 Introduction
@@ -23,26 +23,26 @@ Contributors
 ------------
 
 Contributors in GEDCOM X are described by their metadata using the [FOAF Vocabulary](http://xmlns.com/foaf/spec/). A
-GEDCOM X contributor is an instance of a [FOAF Agent](model/foaf_Agent.html), most likely a
-[FOAF Person](model/foaf_el_Person.html) or a [FOAF Organization](model/foaf_el_Organization.html).
+GEDCOM X contributor is an instance of a [FOAF Agent](http://www.gedcomx.org/model/foaf_Agent.html), most likely a
+[FOAF Person](http://www.gedcomx.org/model/foaf_el_Person.html) or a [FOAF Organization](http://www.gedcomx.org/model/foaf_el_Organization.html).
 
 The Dublin Core Metadata Description
 ------------------------------------
 
-The [Dublin Core Metadata Description](model/dcterms_Description.html) is the primary structure that is used to
+The [Dublin Core Metadata Description](http://www.gedcomx.org/model/dcterms_Description.html) is the primary structure that is used to
 describe genealogical resources. This description is defined by the document
 [Expressing Dublin Core metadata using the Resource Description Framework](http://dublincore.org/documents/dc-rdf/) and
 [Expressing Simple Dublin Core in RDF/XML](http://dublincore.org/documents/dcmes-xml/).
 
-The [DC Description](model/dcterms_Description.html) provides elements for each of the
+The [DC Description](http://www.gedcomx.org/model/dcterms_Description.html) provides elements for each of the
 [Dublin Core Terms](http://dublincore.org/documents/dcmi-terms/). Consistent with the pattern, descriptions use URIs to
 refer to other resources, including descriptions that are included in the same metadata bundle.
 
 GEDCOM X Metadata Descriptions
 ------------------------------
 
-The core GEDCOM X models ([common](model/gx.html), [record](model/gxr.html),
-and [conclusion](model/gxc.html)) each supply an [RDF Schema](http://www.w3.org/TR/rdf-schema/) document that defines
+The core GEDCOM X models ([common](http://www.gedcomx.org/model/gx.html), [record](http://www.gedcomx.org/model/gxr.html),
+and [conclusion](http://www.gedcomx.org/model/gxc.html)) each supply an [RDF Schema](http://www.w3.org/TR/rdf-schema/) document that defines
 the RDF schema for that model. By supplying the RDF schema for GEDCOM X resources, genealogical data can be represented
 as RDF descriptions that can be bundled in an RDF Metadata Bundle. The element of each top-level resource can be used
 as a "shortcut" to define a description without explicitly specifying its type. For example, the following two metadata
@@ -67,7 +67,7 @@ bundles are semantically identical:
 &lt;/rdf:RDF>
 </pre>
 
-For details about each entity, see it's [associated documentation](model/index.html).
+For details about each entity, see it's [associated documentation](http://www.gedcomx.org/model/index.html).
 
 
 

@@ -6,14 +6,14 @@ maps to GEDCOM X.
 
 ### Person Records
 
-A DeadEnds Person Record is mapped to either a [person](model/gxc_Person.html) or a [persona](model/gxr_Persona.html)
+A DeadEnds Person Record is mapped to either a [person](http://www.gedcomx.org/model/gxc_Person.html) or a [persona](http://www.gedcomx.org/model/gxr_Persona.html)
 depending on the context.
 
 todo: more detail
 
 ### Event Records
 
-A DeadEnds Event Record is mapped to either a [conclusion fact](model/gxc_Fact.html) or a [record fact](model/gxr_Fact.html)
+A DeadEnds Event Record is mapped to either a [conclusion fact](http://www.gedcomx.org/model/gxc_Fact.html) or a [record fact](http://www.gedcomx.org/model/gxr_Fact.html)
 depending on the context.
 
 todo: more detail
@@ -28,20 +28,20 @@ todo: more detail
 
 ### Place Records
 
-A DeadEnds Event Record is mapped to either a [conclusion place](model/gxc_Place.html) or a [record place](model/gxr_Place.html)
+A DeadEnds Event Record is mapped to either a [conclusion place](http://www.gedcomx.org/model/gxc_Place.html) or a [record place](http://www.gedcomx.org/model/gxr_Place.html)
 depending on the context.
 
 todo: more detail
 
 ### Note Records
 
-A DeadEnds Note Record is mapped to a [note](model/gx_Note.html).
+A DeadEnds Note Record is mapped to a [note](http://www.gedcomx.org/model/gx_Note.html).
 
 todo: more detail
 
 ### Group Records
 
-A DeadEnds Group Record is expressed by a set of [relationships](model/gxc_Relationship.html).
+A DeadEnds Group Record is expressed by a set of [relationships](http://www.gedcomx.org/model/gxc_Relationship.html).
 
 todo: more detail
 
@@ -59,14 +59,14 @@ DeadEnds attributes correspond to GEDCOM X extension elements. See the section o
 
 ### Date Structures
 
-A DeadEnds Date Structure is mapped to either a [conclusion date](model/gxc_Date.html) or a [record date](model/gxr_Date.html)
+A DeadEnds Date Structure is mapped to either a [conclusion date](http://www.gedcomx.org/model/gxc_Date.html) or a [record date](http://www.gedcomx.org/model/gxr_Date.html)
 depending on the context.
 
 todo: more detail
 
 ### Name Structures
 
-A DeadEnds Name Structure is mapped to either a [conclusion name](model/gxc_Name.html) or a [record name](model/gxr_Name.html)
+A DeadEnds Name Structure is mapped to either a [conclusion name](http://www.gedcomx.org/model/gxc_Name.html) or a [record name](http://www.gedcomx.org/model/gxr_Name.html)
 depending on the context.
 
 todo: more detail

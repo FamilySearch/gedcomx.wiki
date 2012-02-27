@@ -1,5 +1,5 @@
 * [[Data Models]]
-* [Models](model/index.html)
+* [Models](http://www.gedcomx.org/model/index.html)
 * [[Code]]
 * [[File Format]]
 
@@ -39,13 +39,13 @@ A _data type_ is the definition for a particular piece of GEDCOM X data. For exa
 encapsulates the elements and attributes used to define a GEDCOM X persona. An _element_ definition specifies
 the element name used for an _instance_ of a data type. GEDCOM X tries to adhere to the convention that
 names of _types_ are upper-case and names of _elements_ are lower-case.  There can be more than one _element_ of
-the same _type_. GEDCOM X [models](model/index.html) are used to group types and elements into a common namespace.
+the same _type_. GEDCOM X [models](http://www.gedcomx.org/model/index.html) are used to group types and elements into a common namespace.
 
 Genealogical Resources
 ----------------------
 
-The base type for the definition of genealogical data is the [genealogical resource](model/gx_GenealogicalResource.html).
-The `GenealogicalResource` type defines support for [attribution](model/gx_Attribution.html) metadata
+The base type for the definition of genealogical data is the [genealogical resource](http://www.gedcomx.org/model/gx_GenealogicalResource.html).
+The `GenealogicalResource` type defines support for [attribution](http://www.gedcomx.org/model/gx_Attribution.html) metadata
 that supplies the means to support the [proof standard](https://wiki.familysearch.org/en/Genealogical_Proof_Standard) by
 referencing the contributor of the data and an explanation (i.e. the proof statement).
 
@@ -66,19 +66,19 @@ specialized types of genealogical resources that are intended to specify the fir
 identifiable _elements_ for the namespace. These entities generally define the basic units of persistence for the
 namespace and as such have identifiers that are unique and consistent across the system or application that hosts them.
 
-The base type for the definition of an entity is the [genealogical entity](model/gx_GenealogicalEntity.html). The
+The base type for the definition of an entity is the [genealogical entity](http://www.gedcomx.org/model/gx_GenealogicalEntity.html). The
 `GenealogicalEntity` type defines supports for persistent identifiers, sources, source metadata, and notes. To support
 migration of resources from one system to another, genealogical entities also support a list of
-[alternate ids](model/gx_AlternateId.html) that can be used to track their ids in other systems or applications.
+[alternate ids](http://www.gedcomx.org/model/gx_AlternateId.html) that can be used to track their ids in other systems or applications.
 
-For more information about the properties common to a [genealogical entity](model/gx_GenealogicalEntity.html), see
+For more information about the properties common to a [genealogical entity](http://www.gedcomx.org/model/gx_GenealogicalEntity.html), see
 the section below.
 
 Sets of Resources
 -----------------
 
 It's often necessary to supply a set of resources. A resource set is defined by RDF using the standard [RDF container
-element](model/rdf_el_RDF.html). The RDF container element supports any number of elements of any type.
+element](http://www.gedcomx.org/model/rdf_el_RDF.html). The RDF container element supports any number of elements of any type.
 
 Persistent Identifiers
 ----------------------
@@ -165,9 +165,9 @@ define valid source types and enhances it by adding the following types:
 
 Type | Description
 -----|------------
-`http://gedcomx.org/record/v1/Record` | A [record](model/gxr_el_record.html).
-`http://gedcomx.org/record/v1/Persona` | A [persona](model/gxr_Persona.html) in a record.
-`http://gedcomx.org/conclusion/v1/Person` | A [conclusion person](model/gxc_el_person.html).
+`http://gedcomx.org/record/v1/Record` | A [record](http://www.gedcomx.org/model/gxr_el_record.html).
+`http://gedcomx.org/record/v1/Persona` | A [persona](http://www.gedcomx.org/model/gxr_Persona.html) in a record.
+`http://gedcomx.org/conclusion/v1/Person` | A [conclusion person](http://www.gedcomx.org/model/gxc_el_person.html).
 
 ### Source Reference Examples ###
 
@@ -193,8 +193,8 @@ and note the examples in [Appendix A](http://dublincore.org/documents/2008/01/14
 ### Supplying Source Metadata ###
 
 Some resources supply their source metadata as part of their definition. This is true of all the GEDCOM X data
-types such as [Record](model/gxr_Record.html), [Persona](model/gxr_Persona.html), and
-[Person](model/gxc_Person.html). This means that all GEDCOM X entities (including conclusion entities) can
+types such as [Record](http://www.gedcomx.org/model/gxr_Record.html), [Persona](http://www.gedcomx.org/model/gxr_Persona.html), and
+[Person](http://www.gedcomx.org/model/gxc_Person.html). This means that all GEDCOM X entities (including conclusion entities) can
 be cited as evidence to support other conclusions. Other types of resources may also supply source metadata,
 depending on whether the resource provider supplies this metadata.
 
@@ -233,7 +233,7 @@ Attribution
 -----------
 
 In order to support the [proof standard](https://wiki.familysearch.org/en/Genealogical_Proof_Standard), all genealogical resources
-support the notion of [attribution](model/gx_Attribution.html) that supplies a reference to the contributor of the data, a place
+support the notion of [attribution](http://www.gedcomx.org/model/gx_Attribution.html) that supplies a reference to the contributor of the data, a place
 to put a proof statement, and the contributor's level of confidence about the data.
 
 The attribution references the contributor via URI (standard resource reference). The standard definition of the contributor resource
@@ -254,8 +254,8 @@ Note
 ----
 
 Many genealogical applications support the notion of a note that a contributor can apply to a set of data. To support such
-a notion, the [Note](model/gx_Note.html) is used and applied to any instance of
-[Genealogical Resource](model/gx_GenealogicalResource.html). In the GEDCOM X model, notes are used strictly for applying
+a notion, the [Note](http://www.gedcomx.org/model/gx_Note.html) is used and applied to any instance of
+[Genealogical Resource](http://www.gedcomx.org/model/gx_GenealogicalResource.html). In the GEDCOM X model, notes are used strictly for applying
 additional human-readable content and should not be used as a place to apply a proof statement (which belongs on an
 `attribution`.
 
@@ -263,7 +263,7 @@ Collections
 -----------
 
 There is often a need to _describe_ a formal collection of something. A common example of this is a record collection, such as the 1940
-U.S. census. Formal collections are defined using the [collection element](model/gx_el_collection.html), which supplies metadata
+U.S. census. Formal collections are defined using the [collection element](http://www.gedcomx.org/model/gx_el_collection.html), which supplies metadata
 such as the title, publisher, bibliographic citation, coverage, etc. of the collection as well as a list of items in the collection,
 referenced via URI.
 

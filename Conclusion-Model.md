@@ -1,5 +1,5 @@
 * [[General Developers Guide|Developers Guide]]
-* [Conclusion Model Elements and Types](model/gxc.html)
+* [Conclusion Model Elements and Types](http://www.gedcomx.org/model/gxc.html)
 * [[Code]]
 
 Introduction
@@ -26,13 +26,13 @@ The Entities
 
 The basic building blocks of the the conclusion model are the _person_ and the _relationships_ that link persons. Persons
 and relationships consist of conclusions. Examples of conclusions are names, facts, and gender. For details about the
-structure of person and to see an example of the person in XML and JSON, see the [Person Data Type](model/gxc_Person.html).
-Likewise for [relationship](model/gxc_Relationship.html).
+structure of person and to see an example of the person in XML and JSON, see the [Person Data Type](http://www.gedcomx.org/model/gxc_Person.html).
+Likewise for [relationship](http://www.gedcomx.org/model/gxc_Relationship.html).
 
 Source References
 -----------------
 
 Conclusions should be supported by strong evidence. Persons and relationships link to sources via
-[resource references](model/rdf_ResourceReference.html). For more information on data references, see the
+[resource references](http://www.gedcomx.org/model/rdf_ResourceReference.html). For more information on data references, see the
 [[general developers guide|Developers Guide]].
 

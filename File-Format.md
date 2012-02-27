@@ -137,13 +137,13 @@ scheme is used to locate the entity. GEDCOM X File Format processors *must* supp
 [[RFC 2111|http://tools.ietf.org/html/rfc2111]] to be able to resolve references to entities within the scope of the document.
 
 The resolution mechanism of other URI schemes is defined by their respective definition documents. The resolution of relative URIs is defined
-by the semantics of the representation of each entity. For example, a GEDCOM X [Record Element](model/gxr_el_record.html) defines
+by the semantics of the representation of each entity. For example, a GEDCOM X [Record Element](http://www.gedcomx.org/model/gxr_el_record.html) defines
 the notion of an id that can be assigned to a record, and references to that record may leverage that id via relative URI. To optimize
 compatibility and processing efficiency, writers *may* consider setting the id of the entity to be the value of the `Content-ID` of the
 body part in which the entity is supplied.
 
 The following example illustrates three different, valid entity references within a GEDCOM X File. The example defines three GEDCOM X
-[Person Elements](model/gxc_el_person.html) that each reference the same GEDCOM X [Record Element](model/gxr_el_record.html)
+[Person Elements](http://www.gedcomx.org/model/gxc_el_person.html) that each reference the same GEDCOM X [Record Element](http://www.gedcomx.org/model/gxr_el_record.html)
 as a source via different URIs.
 
 ```

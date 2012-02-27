@@ -1,5 +1,5 @@
 * [[General Developers Guide|Developers Guide]]
-* [RS Model](model/gxrs.html)
+* [RS Model](http://www.gedcomx.org/model/gxrs.html)
 * [Representational State Transfer](http://en.wikipedia.org/wiki/Representational_State_Transfer)
 * [Richardson Maturity Model](http://martinfowler.com/articles/richardsonMaturityModel.html)
 * [[Code]]
@@ -41,18 +41,18 @@ The application entry point is a URL that supplies a representation of the appli
 can then drive the application state using those links. The entry point URL _should_ be the only piece of unique information that
 is specific to each different application.
 
-A GEDCOM X application entry point supplies a representation of the [links element](model/gxrs_el_links.html).
+A GEDCOM X application entry point supplies a representation of the [links element](http://www.gedcomx.org/model/gxrs_el_links.html).
 
 ### Representations of a GEDCOM X Application ###
 
 The "representations" applicable to a GEDCOM X application are simply the representations of GEDCOM X resources as defined by
-each [model](model/index.html). Note that links to related resources are supplied using the `rdf:resource` attribute
+each [model](http://www.gedcomx.org/model/index.html). Note that links to related resources are supplied using the `rdf:resource` attribute
 (see the [[Developers Guide]] for more information), but resource references are not always adequate to drive application state.
 For example, a `relationship` resource may reference the `person` resources that are part of the relationship, but consumers
 of a GEDCOM X application also need to know how to edit the relationship by changing its `person` resources. A separate link
 must be described so that consumers know how to drive the application into the desired "state".
 
-The links to the application state are supplied using the [link element](model/gxrs_el_link.html), which defines an
+The links to the application state are supplied using the [link element](http://www.gedcomx.org/model/gxrs_el_link.html), which defines an
 `href` attribute specifying the link URL and a `rel` attribute specifying the nature of the link. By analysing the `link`
 elements on each representation, a consumer of the API can know what options are available for driving the state of the
 application.

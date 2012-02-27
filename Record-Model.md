@@ -1,5 +1,5 @@
 * [[General Developers Guide|Developers Guide]]
-* [Record Model Elements and Types](model/gxr.html)
+* [Record Model Elements and Types](http://www.gedcomx.org/model/gxr.html)
 * [[Code]]
 
 Introduction
@@ -31,7 +31,7 @@ to a single record while a census would be extracted to thousands of records.
 
 A record consists of _fields_ that are grouped into logical structures. These include _facts_ in which _personas_ play a _role_ and
 are connected to other personas via _relationships_. For details about the structure of record and to see an example of the
-record in XML and JSON, see the [Record Data Type](model/gxr_Record.html).
+record in XML and JSON, see the [Record Data Type](http://www.gedcomx.org/model/gxr_Record.html).
 
 ### Fields ###
 
@@ -41,7 +41,7 @@ record model include the name of a persona or the date of an event. The level of
 For example, some records define the entire date of an event as a single field while others break down the date into finer-grained
 fields (e.g. day, month, year).
 
-For details about a field and its properties, see the [Field Data Type](model/gxr_Field.html).
+For details about a field and its properties, see the [Field Data Type](http://www.gedcomx.org/model/gxr_Field.html).
 
 ### Personas ###
 
@@ -52,11 +52,11 @@ For more information about persistent identifiers, see the [[general developers 
 
 ### Linking to Sources ###
 
-Records refer to the media from which they were extracted. This is done using [resource references](model/rdf_ResourceReference.html).
+Records refer to the media from which they were extracted. This is done using [resource references](http://www.gedcomx.org/model/rdf_ResourceReference.html).
 For more information on resource references, see the [[general developers guide|Developers Guide]].
 
 Record Collections
 ------------------
 
 Records can be grouped into collections. For more information about record collections, see the
-[Record Collection Data Type](model/gxr_RecordCollection.html).
+[Record Collection Data Type](http://www.gedcomx.org/model/gxr_RecordCollection.html).
