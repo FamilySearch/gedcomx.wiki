@@ -1,4 +1,4 @@
-# Introduction
+# File Format - Alternate Proposal
 
 This document is intended to provide an alternative to the [current GEDCOM X file format proposal](File Format).
 

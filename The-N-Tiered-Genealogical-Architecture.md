@@ -1,8 +1,6 @@
-# Introduction
+# The N-Tiered Architecture
 
 todo: some text "setting the stage" for a the need for an n-tiered architecture
-
-# The N-Tiered Architecture
 
 todo: some text describing the n-tiered architecture
 
