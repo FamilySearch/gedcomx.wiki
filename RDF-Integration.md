@@ -85,6 +85,11 @@ be supplied like this:
 &lt;/rdf:RDF>
 </pre>
 
+### The Model RDF Schemas
+* [Common Model](http://www.gedcomx.org/model/gx.rdf.xml)
+* [Record Model](http://www.gedcomx.org/model/gxr.rdf.xml)
+* [Conclusion Model](http://www.gedcomx.org/model/gxc.rdf.xml)
+
 GEDCOM X RDF Description Elements
 ---------------------------------
 
