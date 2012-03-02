@@ -3,7 +3,7 @@ Quick Links
 
 * [[Home|http://gedcomx.org/Home.html]]
 * [[Official Repository|https://github.com/FamilySearch/gedcomx]]
-* [Blog](http://familysearch.github.com/gedcomx/atom.xml)
+* [Blog](http://familysearch.github.com/gedcomx/) ([Feed](http://familysearch.github.com/gedcomx/atom.xml))
 * [[Wiki|https://github.com/FamilySearch/gedcomx/wiki]]
 * [[Issue Tracker|https://github.com/FamilySearch/gedcomx/issues]]
 * [Calendar](http://www.google.com/calendar/embed?src=gedcomx.org_j2q5ncshhtou4fed3mdgrbrpe4%40group.calendar.google.com&ctz=UTC)
@@ -28,7 +28,7 @@ Connecting With The Community
 Well, the first thing you'll want to do is make sure you're [watching the project](http://help.github.com/be-social/).
 You might even be interested in following some of the people involved in the project.
 
-The project has [a blog](http://familysearch.github.com/gedcomx/atom.xml) to which news, announcements, and other articles
+The project has [a blog](http://familysearch.github.com/gedcomx/) to which news, announcements, and other articles
 are posted. For now, it's just an [ATOM feed](http://en.wikipedia.org/wiki/Atom_%28standard%29) that you can subscribe to.
 
 Got a question? Try [searching the issues database](https://github.com/FamilySearch/gedcomx/issues), the

@@ -40,9 +40,8 @@ While you're there at the guest book, why don't you choose one of the others and
 visiting their Github profile page and clicking on the "Follow" button. Don't worry, you won't start getting spammed
 with activity streams or anything (unless you want to).
 
-Github also provides the means to publish the blog using [Github Pages](http://pages.github.com/). There's currently just
-an [ATOM feed](http://en.wikipedia.org/wiki/Atom_%28standard%29) at
-[http://familysearch.github.com/gedcomx/atom.xml](http://familysearch.github.com/gedcomx/atom.xml).
+Github also provides the means to publish the blog using [Github Pages](http://pages.github.com/). [Check it out](http://familysearch.github.com/gedcomx/).
+[Here's the feed](http://familysearch.github.com/gedcomx/atom.xml).
 
 It's about time to leave Github and continue on with our tour. (Don't worry, we'll be back later.)
 
