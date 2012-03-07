@@ -21,6 +21,8 @@ Applications that conform to the core conclusion profile _should_ support the fo
 * [Person Summary](http://www.gedcomx.org/rs/PersonSummary_resource.html)
 * [Person](http://www.gedcomx.org/rs/Person_resource.html)
 * [Persons](http://www.gedcomx.org/rs/Persons_resource.html)
+* [Conclusions](http://www.gedcomx.org/rs/Conclusions_resource.html)
+* [Conclusion](http://www.gedcomx.org/rs/Conclusion_resource.html)
 
 Applications that conform to the core conclusion profile _may_ support the following resources:
 
