@@ -14,57 +14,34 @@ impressive standardization efforts--came together to raise the priority of a new
 [[RootsTech|http://rootstech.org/]] 2011, it became clear that the community needed
 something new...
 
-
 Project Scope
 -------------
 
-GEDCOM X has a much broader scope than did legacy GEDCOM. The scope of legacy GEDCOM was primarily
-limited to allowing users to make conclusions about genealogical information, and provided only
-superficial support for citing evidence and sources. Legacy GEDCOM was primarily designed to be saved as
-a file to the hard drive of an isolated desktop computer and never considered the needs of other data
-providers, like an online web application.
+The goal of GEDCOM X is to define a data model and serialization format for exchanging the
+components of the genealogical proof standard as specified by the genealogical research process
+in a standard way.
 
-GEDCOM X is designed to continue to meet the requirements accounted by legacy GEDCOM. This means GEDCOM X
-will provide support for genealogical conclusion data and a file format. But GEDCOM X expands on the original
-scope of legacy GEDCOM to include concepts such as:
+No one is going to censure you if you think that sounds a lot like legacy GEDCOM. The difference
+between GEDCOM X and legacy GEDCOM isn't so much in the project scope as much as it's in the capacity to
+achieve the goals with the latest tools and technologies. A ferryboat may have goals similar to those of
+a ten-lane cable-stayed bridge, but the latter has significantly greater potential and capacity.
 
-* extracted record data
-* sound sources and citations
-* search results
-* images, audio, and video
-* research logs
-* attribution
-* long-term persistent identifiers
-* genealogical metadata
-* genealogical [semantic markup](http://en.wikipedia.org/wiki/Semantic_markup)
-* etc.
+Built to Last
+-------------
 
-The scope of GEDCOM X also includes support for standardization of the _APIs_ that can be used to work
-with genealogically relevant data. These interfaces are based on [[the same principles that made the World
-Wide Web a success|http://en.wikipedia.org/wiki/Representational_State_Transfer]] and provide a industry-standard
-way to do things like:
+One of the primary design considerations of GEDCOM X is to meet the needs of the latest trends in
+software development. GEDCOM X is built from it's foundation to support the agile needs and growing demands of
+developers for a wide variety of products, including desktop record managers, online data providers, web-based
+search engines and mobile applications.
 
-* search for data in a repository
-* modify conclusions in an online pedigree
-* link to online records
-* supply genealogical metadata for an online artifact
-* etc.
+Models, Formats, and Extensions
+-------------------------------
 
-Models and Profiles
--------------------
-
-GEDCOM X is neatly partitioned in such a way so as to allow developers to easily use the pieces they need without
-having to swallow the entirety of the specification. The data is divided into different [[Data Models]] that define the genealogical data types
-and their properties.
-
-But the GEDCOM X specification defines not only the _data models_ used to describe genealogical data, but it also
-defines a set of APIs that describe standard operations on genealogical resources. The API specifications
-are divided into different [[Application Profiles]] that are intended to address specific sets of
-well-defined requirements and use cases.
-
-To read about the different GEDCOM X data models, [[see the data model documentation|Data Models]].
-
-To read about the application profiles, [[try starting with the developer's guide|RS Developers Guide]].
+GEDCOM X is partitioned into different [[data models|Data Models]] that each support a distinct aspect of
+the genealogical research process. Specific [[serialization formats|Serialization Formats]] are defined to describe
+specific mechanisms for writing the data to a file or reading it over the Internet. You may also be interested in
+learning more about how [[GEDCOM X is being extended|Extensions]] to provide for specific use cases and requirements
+such as [field-based image extraction](#) and [standard Web Service APIs](#).
 
 Here for the Long Term
 ----------------------
