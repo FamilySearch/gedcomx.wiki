@@ -10,16 +10,13 @@
 
     <gedcomx>
       <nav>
-        <a href="../About.html">About</a>
-        <a href="../Developers-Guide.html">Dev</a>
-        <a href="../Data-Models.html">Models</a>
-        <a href="../Extensions.html">Extensions</a>
-        <a href="../Community.html">Community</a>
-        <a href="../FAQ.html">FAQ</a>
+        <a href="/About.html">About</a>
+        <a href="/Developers-Guide.html">Dev</a>
+        <a href="/Data-Models.html">Models</a>
+        <a href="/Extensions.html">Extensions</a>
+        <a href="/Community.html">Community</a>
+        <a href="/FAQ.html">FAQ</a>
       </nav>
-      <project id="gedcomx" baseUri="http://www.gedcomx.org/"/>
-      <project id="gedcomx-rs" baseUri="http://rs.gedcomx.org/"/>
-      <project id="gedcomx-record" baseUri="http://record.gedcomx.org/"/>
     </gedcomx>
 
     <c forceEnable="true"/>
