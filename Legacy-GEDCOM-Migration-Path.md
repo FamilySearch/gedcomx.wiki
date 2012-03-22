@@ -31,8 +31,8 @@ Lineage-Linked Data
 -------------------
 
 The legacy GEDCOM specification defines a model and structure for representing "lineage-linked" data. It is recommended
-that legacy GEDCOM lineage-linked data be migrated to the [[Conclusion Model]] and, as needed, to the [[Metadata Model]].
-To learn more about how the associations between data defined by the [[Metadata Model]] and data defined by the
+that legacy GEDCOM lineage-linked data be migrated to the [[Conclusion Model]] and, as needed, to the [[Source Metadata Model]].
+To learn more about how the associations between data defined by the [[Source Metadata Model]] and data defined by the
 [[Conclusion Model]], see the [[Developers Guide]] and [[RDF Integration]].
 
 The migration path is defined by using a table to map from legacy GEDCOM structures to GEDCOM X structures. Since

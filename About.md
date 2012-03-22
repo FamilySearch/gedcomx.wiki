@@ -1,3 +1,23 @@
+Genealogy work is complicated. Fortunately, we have computers to help us manage complex work. But that puts a significant
+responsibility on software developers to create the right tools to get the job done well.
+
+In the past, genealogical software was primarily used to manage somebody's conclusions about their genealogy. In order to
+share those conclusions with their family or to transport their conclusions to a new computer, the conclusions had to be
+saved to a disk. GEDCOM was the name of the standard way to save those files to disk.
+
+The world has shifted. Computers are being used much more broadly across all aspects of the genealogical research process.
+With the arrival of the Internet and the World Wide Web, genealogists are using computers to:
+
+* Make records available online as digital artifacts
+* Extract and annotate online artifacts so as to make them searchable
+* Search for records and other genealogical information
+* Make conclusions based on sound evidence found in records
+* Support conclusions by accurately citing the sources of the evidence
+* Identify contradictory evidence and alternate theories
+* Share and collaborate on genealogy work
+
+GEDCOM X is the industry standard for facilitating these activities.
+
 A Long Time Coming
 ------------------
 
@@ -20,7 +40,7 @@ Project Scope
 The goal of GEDCOM X is to define a data model and serialization format for exchanging the
 components of the genealogical proof standard in a standard way.
 
-So if you think that sounds a lot like legacy GEDCOM, no one is going to censure you. The difference
+Nobody's going to blame you if you think that sounds a lot like legacy GEDCOM. The difference
 between GEDCOM X and legacy GEDCOM isn't so much in the project scope as much as it's in the capacity to
 achieve the same goals with the latest tools and technologies.
 
@@ -39,10 +59,10 @@ Models, Formats, and Extensions
 -------------------------------
 
 GEDCOM X is partitioned into different [[data models|Data Models]] that each support a distinct aspect of
-the genealogical proof standard. Specific [[serialization formats|Serialization Formats]] are defined to describe
-the ways the data is written to a file or exchanged it over the Internet. You may also be interested in
+the genealogical proof standard. Specific serialization formats (e.g. XML, JSON) are defined to describe
+the ways the data is written to a file or exchanged over the Internet. You may also be interested in
 learning more about how [[GEDCOM X is being extended|Extensions]] to provide for specific use cases and requirements
-such as [field-based image extraction](#) and [standard Web Service APIs](#).
+such as [field-based image extraction](http://record.gedcomx.org/) and [standard Web Service APIs](http://rs.gedcomx.org/).
 
 Here for the Long Term
 ----------------------

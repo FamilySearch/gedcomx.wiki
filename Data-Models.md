@@ -1,18 +1,21 @@
-The GEDCOM X domain is neatly partitioned to allow providers and consumers to focus on their specific needs without having
-to swallow more than they need to. It is also in conformance to the
-[[interface-segregation|http://en.wikipedia.org/wiki/Interface_segregation_principle]] design principle,
-contributing to the standard being robust and decoupled, thus easier to refactor, change, consume, and implement.
-
-*   [[Record Model]]
-
-    The record model defines genealogical data as is transcribed (i.e. extracted) from an artifact.
+GEDCOM X is partitioned into different data models that each support a distinct aspect of
+the genealogical proof standard. Specific serialization formats (e.g. XML, JSON) are defined to describe
+the ways the data is written to a file or exchanged over the Internet. You may also be interested in
+learning more about how [[GEDCOM X is being extended|Extensions]] to provide for specific use cases and requirements
+such as [field-based image extraction](http://record.gedcomx.org/) and [standard Web Service APIs](http://rs.gedcomx.org/).
 
 *   [[Conclusion Model]]
 
-    The conclusion model defines genealogical conclusion data, such as would be used to build a pedigree.
+    The GEDCOM X conclusion model provides the data structures that are used to model a researcher's interpetation of
+    relevant genealogical information.
 
-*   [[Metadata Model]]
+*   [[Source Metadata Model]]
 
-    The metadata model formalizes the mechanism for _describing_ genealogical resources using common metadata standards
-    like [Dublin Core](http://dublincore.org/) and [FOAF](http://www.foaf-project.org/). Note that the specifications defining the
-    metadata model are industry standards defined by separate standards bodies and not by GEDCOM X.
+    The source metadata model provides the data structures that are used for describing sources using common metadata
+    standards like [RDF](http://www.w3.org/TR/2004/REC-rdf-primer-20040210/) and [Dublin Core](http://dublincore.org/). These source descriptions
+    are used to compile a complete, accurate citation for each item of information used in our research and analysis.
+
+*   [[Contributor Metadata Model]]
+
+    The contributor metadata model provides the data structures that are used for describing contributors to the genealogical research process.
+    Contributors in GEDCOM X are described by their metadata using the [FOAF Vocabulary](http://xmlns.com/foaf/spec/).

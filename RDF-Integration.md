@@ -1,10 +1,12 @@
+### Quick Links
+
 * [[General Developers Guide|Developers Guide]]
-* [[Metadata Model]]
-* [RDF Model](http://www.gedcomx.org/model/rdf.html)
+* [[Source Metadata Model]]
+* [RDF Model](http://www.gedcomx.org/rdf.html)
 * [RDF Primer](http://www.w3.org/TR/2004/REC-rdf-primer-20040210/)
 * [RDFa Primer](http://www.w3.org/TR/2008/WD-xhtml-rdfa-primer-20080620/)
-* [Dublin Core Terms Model](http://www.gedcomx.org/model/dcterms.html)
-* [Dublin Core Types Model](http://www.gedcomx.org/model/dctypes.html)
+* [Dublin Core Terms Model](http://www.gedcomx.org/dcterms.html)
+* [Dublin Core Types Model](http://www.gedcomx.org/dctypes.html)
 * [FOAF](http://www.foaf-project.org/)
 
 Introduction
@@ -16,6 +18,7 @@ RDF, GEDCOM X gains some notable benefits, including:
 
 * assurance of conformance to industry-accepted standards
 * a standard way to reference and describe resources
+* a standard mechanism to define controlled vocabularies
 * compatibility with known standards for describing physical and digital artifacts via [Dublin Core](http://dublincore.org/)
 * compatibility with known standards for describing users and organizations via [FOAF](http://www.foaf-project.org/)
 * a standard way to embed (genealogical) data into web pages through [RDFa](http://www.w3.org/TR/rdfa-in-html/)
@@ -29,11 +32,10 @@ be provided of books, animals, places, events, and organizations. In fact, the r
 just _descriptions_ of "real-world" genealogical resources such as ancestors, relationships, records, and collections.
 Note that a description of a resource is, in and of itself, a real resource that can be long-lived and persistent.
 
-Descriptions can also be provided of other descriptions. For example, a relevant description of a GEDCOM X record (which
-describes a "real-world" record) would be when the record was created, who created it, when it was last modified, and how it
-has changed since it was first created. Note the important difference between the description of the GEDCOM X record and
-the "real-world" record that the GEDCOM X record describes; a description of the "real-world" record would state a different
-publication date than the description of the GEDCOM X record.
+Descriptions can also be provided of other descriptions. For example, a relevant description of a GEDCOM X person element (which
+describes a "real-world" person) would be when the data about the person element was created, who created it, when it was last modified,
+and how it has changed since it was first created. Note the important difference between the description of the GEDCOM X person and
+the "real-world" person that the GEDCOM X person describes.
 
 In RDF, descriptions are grouped into a "metadata bundle". Each description may have an id (so it can be described) and a
 URI reference to the resource that it is describing. When representing RDF using XML, the bundle is represented as an
@@ -59,36 +61,35 @@ GEDCOM X RDF Schema Definitions
 -------------------------------
 
 The GEDCOM X model fits within RDF and supplies [RDF Schema](http://www.w3.org/TR/rdf-schema/) definitions for its 
-core mdoels, e.g. [common](http://www.gedcomx.org/model/gx.rdf.xml), [record](http://www.gedcomx.org/model/gxr.rdf.xml), and
-[conclusion](http://www.gedcomx.org/model/gxc.rdf.xml)). The definitions of the GEDCOM X classes and properties provide the
-context for understanding how genealogical data is understood semantically by computers. By supplying the RDF Schema 
-definitions together with the [XML Schema](http://www.w3.org/XML/Schema) definitions, the GEDCOM X model is clear and 
-well-defined.
+core models, e.g. [common](http://www.gedcomx.org/gx.rdf.xml) and [conclusion](http://www.gedcomx.org/gxc.rdf.xml)).
+The definitions of the GEDCOM X classes and properties provide the context for understanding how genealogical data is
+understood semantically by computers. By supplying the RDF Schema definitions together with the
+[XML Schema](http://www.w3.org/XML/Schema) definitions, the GEDCOM X model is clear and well-defined.
 
 An RDF Schema definition supplies the types of resources that are being described (i.e. "classes") and the "properties"
 that are used to describe them. This allows automated processes to "understand" the descriptions of resources. For
-example, the [RDF Schema definition for the GEDCOM X record model](http://www.gedcomx.org/model/gxr.rdf.xml) defines a class for a record
-identified by the URI `http://gedcomx.org/record/v1/Record` an a property identified by `http://gedcomx.org/record/v1/persona`
-that supplies a persona in the record. So the RDF Schema (which is itself a description) describes data that might
+example, the [RDF Schema definition for the GEDCOM X conclusion model](http://www.gedcomx.org/gxc.rdf.xml) defines a class for a person
+identified by the URI `http://gedcomx.org/conclusion/v1/Person` and a property identified by `http://gedcomx.org/conclusion/v1/name`
+that supplies a name for the person. So the RDF Schema (which is itself a description) describes data that might
 be supplied like this:
 
 <pre class="prettyprint lang-xml">
 &lt;rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
-         xmlns:gxr="http://gedcomx.org/record/v1/">
+         xmlns:gxc="http://gedcomx.org/conclusion/v1/">
   &lt;rdf:Description rdf:ID="KHGK-JMV">
-    &lt;rdf:type rdf:resource="http://gedcomx.org/record/v1/Record"/>
-    &lt;gxr:persona>
+    &lt;rdf:type rdf:resource="http://gedcomx.org/conclusion/v1/Person"/>
+    &lt;gxc:name>
       ...
-    &lt;/gxr:persona>
+    &lt;/gxc:name>
     ...
   &lt;/rdf:Description>
 &lt;/rdf:RDF>
 </pre>
 
 ### The Model RDF Schemas
-* [Common Model](http://www.gedcomx.org/model/gx.rdf.xml)
-* [Record Model](http://www.gedcomx.org/model/gxr.rdf.xml)
-* [Conclusion Model](http://www.gedcomx.org/model/gxc.rdf.xml)
+
+* [Common Model](http://www.gedcomx.org/gx.rdf.xml)
+* [Conclusion Model](http://www.gedcomx.org/gxc.rdf.xml)
 
 GEDCOM X RDF Description Elements
 ---------------------------------
@@ -99,13 +100,13 @@ be used as RDF description elements. For example, the following two metadata bun
 <pre class="prettyprint lang-xml">
 &lt;rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
          xmlns:gx="http://gedcomx.org/"
-         xmlns:gxr="http://gedcomx.org/record/v1/">
+         xmlns:gxc="http://gedcomx.org/conclusion/v1/">
   &lt;rdf:Description rdf:ID="KHGK-JMV">
-    &lt;rdf:type rdf:resource="http://gedcomx.org/record/v1/Record"/>
+    &lt;rdf:type rdf:resource="http://gedcomx.org/conclusion/v1/Person"/>
     &lt;gx:persistentId>https://familysearch.org/pal:/MM9.1.r/KHGK-JMV&lt;/gx:persistentId>
-    &lt;gxr:persona>
+    &lt;gxc:name>
       ...
-    &lt;/gxr:persona>
+    &lt;/gxc:name>
     ...
   &lt;/rdf:Description>
 &lt;/rdf:RDF>
@@ -113,12 +114,11 @@ be used as RDF description elements. For example, the following two metadata bun
 
 <pre class="prettyprint lang-xml">
 &lt;rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
-            xmlns:gx="http://gedcomx.org/"
-            xmlns:gxr="http://gedcomx.org/record/v1/">
-  &lt;gxr:record rdf:ID="KHGK-JMV">
-    &lt;gx:persistentId>https://familysearch.org/ark:/MM9.1.r/KHGK-JMV&lt;/gx:persistentId>
+            xmlns:gxc="http://gedcomx.org/conclusion/v1/">
+  &lt;gxc:person rdf:ID="KHGK-JMV">
+    &lt;persistentId>https://familysearch.org/ark:/MM9.1.r/KHGK-JMV&lt;/persistentId>
     ...
-  &lt;/gxr:record>
+  &lt;/gxc:person>
 
 &lt;/rdf:RDF>
 </pre>
@@ -132,33 +132,21 @@ by well-known standards bodies. Among the most relevant to the world of genealog
 resources that are published, and the [Friend of a Friend Project](http://www.foaf-project.org/) which describes
 users and organizations that can contribute data.
 
-For example, consider the following metadata bundle that describes a record, it's collection and the image
-from which that record was extracted:
+For example, consider the following metadata bundle that describes a person and an image from which that data about
+the person was extracted:
 
 <pre class="prettyprint lang-xml">
 &lt;rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
          xmlns:dcterms="http://purl.org/dc/dcmitype/"
-         xmlns:gx="http://gedcomx.org/"
-         xmlns:gxr="http://gedcomx.org/record/v1/">
-  &lt;gxr:record rdf:ID="KHGK-JMV">
-    &lt;gxr:collection rdf:resource="https://familysearch.org/collection/12345"/>
+         xmlns:gxc="http://gedcomx.org/conclusion/v1/">
+  &lt;gxc:person rdf:ID="KHGK-JMV">
     ...
-    &lt;gx:source rdf:resource="https://familysearch.org/records/1880-census-page5678.jpg"/>
+    &lt;gxc:source rdf:resource="https://familysearch.org/records/1880-census-page5678.jpg"/>
     ...
-  &lt;/gxr:record>
+  &lt;/gxc:person>
 
-  &lt;!-- the following description is "about" collection 12345, 
-          which is the collection referenced by the record above. -->
-  &lt;rdf:Description rdf:about="https://familysearch.org/collection/12345">
-    &lt;rdf:type rdf:resource="http://purl.org/dc/dcmitype/Collection"/>
-    &lt;dcterms:title>1880 Census&lt;/dcterms:title>
-    &lt;dcterms:description>...&lt;/dcterms:description>
-    &lt;dcterms:publisher>...&lt;/dcterms:publisher>
-    ...
-  &lt;/rdf:Description>
-
-  &lt;!-- the following description is "about" image "1880-census-page5678.jpg", 
-          which is the image from which the record above was indexed. -->
+  &lt;!-- the following description is "about" image "1880-census-page5678.jpg",
+          which is the image from which the person data above was extracted. -->
   &lt;rdf:Description rdf:about="https://familysearch.org/records/1880-census-page5678.jpg">
     &lt;rdf:type rdf:resource="http://purl.org/dc/dcmitype/Image"/>
     &lt;dcterms:title>1880 Census, Page 5678, Digital Image&lt;/dcterms:title>
