@@ -1,5 +1,4 @@
-GEDCOM X defines a data model and serialization format for exchanging the components of the genealogical proof standard
-in a standard way.
+GEDCOM X defines an open data model and an open serialization format for exchanging the components of the genealogical proof standard.
 
 The following is a snippet of [Mark Tucker](http://www.thinkgenealogy.com/)'s Genealogy Research Process Map, used
 with permission. Click on the image to download the full map with text, or download it directly from

@@ -6,7 +6,7 @@
 GEDCOM X Extensions
 -------------------
 
-GEDCOM X is designed from the beginning to be extensible in order for the community to use the data in a wide variety of applications.
+GEDCOM X is designed from ground up to be extensible in order for the community to use the data in a wide variety of applications.
 Here are some of the known GEDCOM X extensions:
 
 *   [Record Extension](http://record.gedcomx.org)
