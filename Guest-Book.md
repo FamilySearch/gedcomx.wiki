@@ -10,3 +10,4 @@ Joe Everett | Ancestry.com | [jbeverett](https://github.com/jbeverett) | I'm sur
 [John Ralls](https://plus.google.com/107652260338546615938/about) | [Gramps](http://www.gramps-project.org) Mac Maintainer | [jralls](https://github.com/jralls) | Good to see that FamilySearch has reconsidered abandoning GEDCOM.
 Luther Tychonievich | | [luther](https://github.com/luther) | 
 Mikkel Eide Eriksen | n/a | [mikkelee](https://github.com/mikkelee) | Been working on/off on an [Objective-C library](https://github.com/mikkelee/Gedcom-Framework) but GEDCOM's shortcomings and idiosyncracies make it time-consuming
+Kent Schaeffer | n/a | [silentkent](https://github.com/silentkent) | User/beta tester of archaic GEDCOM and PAF file formats.
