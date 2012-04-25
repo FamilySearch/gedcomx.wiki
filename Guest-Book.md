@@ -12,3 +12,4 @@ Luther Tychonievich | | [luther](https://github.com/luther) |
 Mikkel Eide Eriksen | n/a | [mikkelee](https://github.com/mikkelee) | Been working on/off on an [Objective-C library](https://github.com/mikkelee/Gedcom-Framework) but GEDCOM's shortcomings and idiosyncracies make it time-consuming
 Kent Schaeffer | n/a | [silentkent](https://github.com/silentkent) | User/beta tester of archaic GEDCOM and PAF file formats.
 Scott Miskiv | n/a | [rc126mt](https://github.com/rc126mt) | Developer in the Data Warehouse metadata tools space in the past, and with GEDCOM (my own projects) and see real value in this approach!
+Tim Powys-Lybbe | n/a | [TimPL](https://github.com/TimPL) | Enthusiast for Open GEDCOM.
