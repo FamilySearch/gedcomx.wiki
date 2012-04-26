@@ -2,7 +2,7 @@
 
 This document defines the specification for the GEDCOM X File Format.
 
-A GEDCOM X file is a bundle of digital genealogical resources. Resources references other resources,
+A GEDCOM X file is a bundle of digital genealogical resources. Resources reference other resources,
 which may be located within the same file or may be located external to the file.
 
 Perhaps the most familiar use of a GEDCOM X file is to bundle together conclusions about a pedigree. This
