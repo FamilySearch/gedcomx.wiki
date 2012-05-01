@@ -27,7 +27,7 @@ Each resource in the GEDCOM X file is defined as an entry.
 
 The manifest is an entry in the GEDCOM X file that provides metadata about the GEDCOM X file and about each of the
 resources contained within the file. As defined by the [JAR specification](http://docs.oracle.com/javase/7/docs/technotes/guides/jar/jar.html),
-the manifest entry is at `/META-INF/MANIFEST.MF` within the file. The metadata about the file and about each entry in the file
+the manifest is the entry within the file named `META-INF/MANIFEST.MF`. The metadata about the file and about each entry in the file
 is supplied as Name-Value pairs grouped into Sections as specified by the JAR specification. Each Name-Value pair is referred to as an
 "Attribute".
 
@@ -36,29 +36,12 @@ is supplied as Name-Value pairs grouped into Sections as specified by the JAR sp
 Attributes that apply globally to the GEDCOM X file are defined in the "Main" section of the manifest and are referred to as "Main Attributes".
 
 In addition to [the attributes defined by the JAR specification](http://docs.oracle.com/javase/7/docs/technotes/guides/jar/jar.html#Main_Attributes),
-the GEDCOM X file format specifies the following main attributes:
+the GEDCOM X file format specifies the following gs):
 
 #### GX-Root
 
-A GEDCOM X file often contains object graphs, such was when used to serialize a pedigree. The `GX-Root` attribute is an _optional_ attribute
-that provides a hint for locating the root of the graph of resources contained within the file. There can be multiple `GX-Root` attributes
-supplied.
-
-#### Link
-
-The `Link` attribute is used to provide metadata for the file using a controlled vocabulary. For more information about
-the `Link` attribute, see the "Link Attributes" section below. There can be multiple `Link` attributes supplied.
-
-Supported link metadata includes, but is not limited to, the following:
-
-* A "self" link to provide a URI to the file.
-* A [http://purl.org/dc/terms/contributor](http://dublincore.org/documents/dcmi-terms/#terms-contributor) link that identifies the
-  resource in the file that describes the contributor of the file.
-* A [http://purl.org/dc/terms/requires](http://dublincore.org/documents/dcmi-terms/#terms-requires) link that asserts the requirements
-  that a file parser must meet before attempting to parse the file. If a file asserts a requirement that the parser cannot meet (or identify),
-  the parser _should_ report an error.
-* Other [Dublin Core Terms](http://dublincore.org/documents/dcmi-terms/) to describe things like a title for the file, when the file was
-  created, the access rights associated with the file, the spatial or temporal coverage of the data in the file, etc.
+A GEDCOM X file often contains object graphs, such as when the file contains a serialized pedigree. The `GX-Root` attribute is an _optional_ attribute
+that provides a hint for locating the root of the graph of resources contained within the file.
 
 ### Per-Entry Attributes
 
@@ -70,7 +53,7 @@ format supports the following per-entry attributes:
 
 #### Content-Type
 
-The `Content-Type` attribute is **required** in all entries of a GEDCOM X file. The `Content-Type` attribute specifies how each entry
+The `Content-Type` attribute is **required** for all entries of a GEDCOM X file. The `Content-Type` attribute specifies how the given entry
 is to be parsed. If the `Content-Type` of the entry is missing or not recognized, the entry should be skipped and references to the
 entry should be treated as errors.
 
@@ -83,20 +66,6 @@ The `ETag` attribute is used to supply a version for the resource. The `ETag` is
 
 The `Last-Modified` attribute is used to supply a timestamp for the modification of the resource. The `Last-Modified` attribute is specified by
 the HTTP specification, section [14.29](http://www.w3.org/Protocols/rfc2616/rfc2616-sec14.html#sec14.29).
-
-#### Link
-
-The `Link` attribute is used to provide metadata for the entry using a controlled vocabulary. For more information about
-the `Link` attribute, see the "Link Attributes" section below. There can be multiple `Link` attributes supplied.
-
-Supported link metadata includes, but is not limited to, the following:
-
-* A "self" link to provide a URI to the resource.
-* A [http://purl.org/dc/terms/contributor](http://dublincore.org/documents/dcmi-terms/#terms-contributor) link that identifies the
-  resource in the file that describes the contributor of the file.
-* A [http://purl.org/dc/terms/type](http://dublincore.org/documents/dcmi-terms/#terms-type) link that identifies the type of the resource.
-* Other [Dublin Core Terms](http://dublincore.org/documents/dcmi-terms/) to describe things like a title for the file, when the file was
-  created, the access rights associated with the file, the spatial or temporal coverage of the data in the file, etc.
 
 ### Link Attributes
 
