@@ -76,13 +76,15 @@ to identify the link. The value of the link resolves to the value of the propert
 to resolve to a literal value, the ["data" URI scheme](http://en.wikipedia.org/wiki/Data_URI_scheme) as defined by
 [RFC 2397](http://tools.ietf.org/html/rfc2397) is used to resolve the value.
 
-#### Example 3: Supplying the Online URI of a Resource
+#### Example: Supplying the Online URI of a Resource
 
 The following snippet is an example of a section of the manifest file that supplies the attributes for a person resource contained
 in the file. The name of the entry is `persons/5768-THGR`. The online URI of the resource is supplied as a "self" link.
 
-<pre>Name: persons/5768-THGR
-Link: &lt;https://example.com/persons/5768-THGR&gt;; rel="self"</pre>
+<pre>
+Name: persons/5768-THGR
+Link: &lt;https://example.com/persons/5768-THGR&gt;; rel="self"
+</pre>
 
 # Local Resource References
 
