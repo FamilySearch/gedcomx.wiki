@@ -69,36 +69,19 @@ the HTTP specification, section [14.29](http://www.w3.org/Protocols/rfc2616/rfc2
 
 ### Link Attributes
 
-GEDCOM X identifies the `Link` attribute as both a main attribute and a per-entry attribute. The `Link` attribute is defined by
-[RFC 5988](http://tools.ietf.org/html/rfc5988) and is identified within that document as the "Link header".
+The `Link` attribute is defined by [RFC 5988](http://tools.ietf.org/html/rfc5988) and is identified within that document as the "Link header".
 
-The GEDCOM X file format uses the `Link` attribute to provide metadata about the file and/or entries. The `rel` attribute is used
-to identify the metadata property. The value of the link resolves to the value of the property. When the metadata property needs
+The GEDCOM X file format uses the `Link` attribute to provide online URI of a resource (entry). The `rel` attribute is used
+to identify the link. The value of the link resolves to the value of the property. When the metadata property needs
 to resolve to a literal value, the ["data" URI scheme](http://en.wikipedia.org/wiki/Data_URI_scheme) as defined by
 [RFC 2397](http://tools.ietf.org/html/rfc2397) is used to resolve the value.
-
-#### Example 1: Supplying the Contributor of a File
-
-The following `Link` attribute would be found in the main section of the manifest file. It identifies the resource supplied at the
-entry `/contributors/1234-ABCD` as the contributor for the file.
-
-<pre>Link: &lt;/contributors/1234-ABCD&gt;; rel="http://purl.org/dc/terms/contributor"</pre>
-
-#### Example 2: Supplying a Title of a Resource
-
-The following snippet is an example of a section of the manifest file that supplies the attributes for a source description contained
-in the file. The name of the entry is `/sources/8765-ZYXW`. The title of the resource might be supplied as a convenience for display
-purposes, such as if the parser wants to display a summary of the file without parsing the entire file.
-
-<pre>Name: /sources/8765-ZYXW
-Link: &lt;data:,1880%20U.S.%20Census&gt;; rel="http://purl.org/dc/terms/title"</pre>
 
 #### Example 3: Supplying the Online URI of a Resource
 
 The following snippet is an example of a section of the manifest file that supplies the attributes for a person resource contained
-in the file. The name of the entry is `/persons/5768-THGR`. The online URI of the resource is supplied as a "self" link.
+in the file. The name of the entry is `persons/5768-THGR`. The online URI of the resource is supplied as a "self" link.
 
-<pre>Name: /persons/5768-THGR
+<pre>Name: persons/5768-THGR
 Link: &lt;https://example.com/persons/5768-THGR&gt;; rel="self"</pre>
 
 # Local Resource References
