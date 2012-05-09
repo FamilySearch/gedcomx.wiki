@@ -35,13 +35,7 @@ is supplied as Name-Value pairs grouped into Sections as specified by the JAR sp
 
 Attributes that apply globally to the GEDCOM X file are defined in the "Main" section of the manifest and are referred to as "Main Attributes".
 
-In addition to [the attributes defined by the JAR specification](http://docs.oracle.com/javase/7/docs/technotes/guides/jar/jar.html#Main_Attributes),
-the GEDCOM X file format specifies the following gs):
-
-#### GX-Root
-
-A GEDCOM X file often contains object graphs, such as when the file contains a serialized pedigree. The `GX-Root` attribute is an _optional_ attribute
-that provides a hint for locating the root of the graph of resources contained within the file.
+Currently, the GEDCOM X File Format does not specify any Main attributes beyond those specified by the JAR specification.
 
 ### Per-Entry Attributes
 
@@ -57,6 +51,11 @@ The `Content-Type` attribute is **required** for all entries of a GEDCOM X file.
 is to be parsed. If the `Content-Type` of the entry is missing or not recognized, the entry should be skipped and references to the
 entry should be treated as errors.
 
+#### GX-Root
+
+A GEDCOM X file often contains object graphs, such as when the file contains a serialized pedigree. The `GX-Root` attribute is an _optional_ attribute
+with a `boolean` value ("true" or "false") that is used to hint that the entry is to be considered a root of an object graph in the file.
+
 #### ETag
 
 The `ETag` attribute is used to supply a version for the resource. The `ETag` is specified by the HTTP specification, section
@@ -66,25 +65,6 @@ The `ETag` attribute is used to supply a version for the resource. The `ETag` is
 
 The `Last-Modified` attribute is used to supply a timestamp for the modification of the resource. The `Last-Modified` attribute is specified by
 the HTTP specification, section [14.29](http://www.w3.org/Protocols/rfc2616/rfc2616-sec14.html#sec14.29).
-
-### Link Attributes
-
-The `Link` attribute is defined by [RFC 5988](http://tools.ietf.org/html/rfc5988) and is identified within that document as the "Link header".
-
-The GEDCOM X file format uses the `Link` attribute to provide online URI of a resource (entry). The `rel` attribute is used
-to identify the link. The value of the link resolves to the value of the property. When the metadata property needs
-to resolve to a literal value, the ["data" URI scheme](http://en.wikipedia.org/wiki/Data_URI_scheme) as defined by
-[RFC 2397](http://tools.ietf.org/html/rfc2397) is used to resolve the value.
-
-#### Example: Supplying the Online URI of a Resource
-
-The following snippet is an example of a section of the manifest file that supplies the attributes for a person resource contained
-in the file. The name of the entry is `persons/5768-THGR`. The online URI of the resource is supplied as a "self" link.
-
-<pre>
-Name: persons/5768-THGR
-Link: &lt;https://example.com/persons/5768-THGR&gt;; rel="self"
-</pre>
 
 # Local Resource References
 
