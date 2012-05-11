@@ -11,23 +11,19 @@ The GEDCOM X File Format is designed to enable the bundling of all of these reso
 and to specify how each resource may reference (or link to) other resources, which are either
 bundled in the same file or are located external to the file, such as in an online database.
 
-The GEDCOM X File Format also specifies how genealogical data within the file can be digitally signed. A 
-digital signature can be used to identify the provider of the data and to verify that the data was not 
-modified since it was signed.
+# Zip File
 
-# JAR File
-
-The GEDCOM X File Format is an extension to the [JAR file format](http://docs.oracle.com/javase/7/docs/technotes/guides/jar/jar.html)
-as defined and maintained by Oracle. The JAR file format is, in turn, an extension of the [ZIP file format](http://en.wikipedia.org/wiki/ZIP_file_format).
-This means that all valid GEDCOM X files are valid JAR files and valid ZIP files.
-
-Each resource in the GEDCOM X file is defined as an entry.
+The GEDCOM X File Format is an extension of the [ZIP file format](http://en.wikipedia.org/wiki/ZIP_file_format).
+Each resource in the GEDCOM X file is defined as an entry in the file.
+A GEDCOM X File must include a manifest file that provides metadata about the GEDCOM X file and resources
+contained in it.
 
 # The Manifest
 
-The manifest is an entry in the GEDCOM X file that provides metadata about the GEDCOM X file and about each of the
-resources contained within the file. As defined by the [JAR specification](http://docs.oracle.com/javase/7/docs/technotes/guides/jar/jar.html),
-the manifest is the entry within the file named `META-INF/MANIFEST.MF`. The metadata about the file and about each entry in the file
+The manifest is a required entry in the GEDCOM X file that provides metadata about the GEDCOM X file and each of the
+resources contained within the file. The manifest is the entry within the file named `META-INF/MANIFEST.MF` as defined
+by the [JAR specification](http://docs.oracle.com/javase/7/docs/technotes/guides/jar/jar.html).
+The metadata about the file and about each entry in the file
 is supplied as Name-Value pairs grouped into Sections as specified by the JAR specification. Each Name-Value pair is referred to as an
 "Attribute".
 
@@ -35,15 +31,20 @@ is supplied as Name-Value pairs grouped into Sections as specified by the JAR sp
 
 Attributes that apply globally to the GEDCOM X file are defined in the "Main" section of the manifest and are referred to as "Main Attributes".
 
-Currently, the GEDCOM X File Format does not specify any Main attributes beyond those specified by the JAR specification.
+Currently, the GEDCOM X File Format does not require any of the Main attributes specified by the JAR specification.
 
 ### Per-Entry Attributes
 
-Attributes that apply to a specific resource in the file are referred to as "Per-Entry Attributes". In addition to the [per-entry attributes
-defined by the JAR specification](http://docs.oracle.com/javase/7/docs/technotes/guides/jar/jar.html#Per-Entry_Attributes), the GEDCOM X file
+Attributes that apply to a specific resource in the file are referred to as
+["Per-Entry Attributes" defined by the JAR specification](http://docs.oracle.com/javase/7/docs/technotes/guides/jar/jar.html#Per-Entry_Attributes).
+All entries in a GEDCOM X file _MUST_ supply a `Name` and `Content-Type` attributes.
+The the GEDCOM X file
 format supports the following per-entry attributes:
 
-(Note that all entries in a GEDCOM X file _MUST_ supply a `Content-Type` attribute.)
+#### Name
+
+The `Name` attribute is **required** for all entries of a GEDCOM X file and is the attribute that begins a new section for the next entry.
+The `Name` attribute specifies the name of the resource and the value should always be a relative path i.e. it should not begin with a `/`.
 
 #### Content-Type
 
@@ -85,4 +86,11 @@ file as the relationship and the other presumably found external to the file in 
   ...
 &lt;/person>
 </pre>
+
+# Digital Signatures
+
+The GEDCOM X File Format also specifies how genealogical data within the file can be digitally signed. A
+digital signature can be used to identify the provider of the data and to verify that the data was not
+modified since it was signed. Signing entries is optional and if provided is defined
+by the [JAR specification](http://docs.oracle.com/javase/7/docs/technotes/guides/jar/jar.html)
 
