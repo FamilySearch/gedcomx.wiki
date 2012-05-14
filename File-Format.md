@@ -94,3 +94,13 @@ digital signature can be used to identify the provider of the data and to verify
 modified since it was signed. Signing entries is optional and if provided is defined
 by the [JAR specification](http://docs.oracle.com/javase/7/docs/technotes/guides/jar/jar.html)
 
+# Conventions and Best Practices
+
+In order to promote familiarity and ease of use, it is recommended to conform to the following conventions and best practices:
+
+- Use the file extension: .gedx
+- Place resources of similar types in the same sub-directory. The common names are:
+  - persons
+  - relationships
+  - images
+- Name of the entry for a resource should be the Id if exists. For example a resource for a person with Id of X324 would be stored in the entry persons/X324
