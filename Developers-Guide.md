@@ -4,6 +4,7 @@
 * [Model Index](http://www.gedcomx.org/models.html)
 * [[Code]]
 * [[File Format]]
+* [[Best Practices]]
 
 Introduction
 ------------
