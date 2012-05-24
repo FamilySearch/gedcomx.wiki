@@ -5,7 +5,7 @@ No, a new parser is needed. But there is a lossless conversion from legacy GEDCO
 
 **Does GEDCOM X define a file format so I can save my data on my computer and work with it using my favorite applications?**
 
-[[Yep|File Format]]. And it's designed to address the major issues with legacy GEDCOM such as the lack of a well-defined source
+[[Yes|File Format]]. And it's designed to address the major issues with legacy GEDCOM such as the lack of a well-defined source
 model, insufficient support for the [[proof standard|https://wiki.familysearch.org/en/Genealogical_Proof_Standard]], and no way
 to enclose multimedia files (e.g. images, audio, video, etc.).
 
