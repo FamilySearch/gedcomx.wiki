@@ -16,10 +16,6 @@ For details, see:
 
 http://creativecommons.org/licenses/by-sa/3.0/
 
-## Table Of Contents
-
-todo: create the ToC
-
 # 1. Introduction
 
 The GEDCOM X conceptual model is a specification of formal concepts and types
@@ -51,6 +47,14 @@ When a data type is specified as an extension of another data type, the extendin
 data type inherits the corresponding requirements from the extended data type's
 definition.
 
+Data types are defined by the following sections:
+
+1. The *identifier* for the data type, which takes the form of a URI.
+2. The *extension* of the data type (if any) which specifies which data type
+   is extended by the data type.
+3. The *properties* of the data type, which define the information the data type
+   encapsulates.
+
 The key words "MUST", "MUST NOT", "REQUIRED", "SHALL", "SHALL NOT",
 "SHOULD", "SHOULD NOT", "RECOMMENDED", "MAY", and "OPTIONAL" in this
 document are to be interpreted as described in BCP 14, 
@@ -68,7 +72,7 @@ reference by the other data type definitions.
 The Uniform Resource Identifier ("URI") is fundamental to the GEDCOM X conceptual model.
 The URI is used to identify specific resources, such as persons, relationships, and 
 sources. The URI is also used to identify the data structures that describe those resources
-and even the data types that define those data types. The URI is specified by 
+and even the data types that define those data structures. The URI is specified by
 [RFC3986](http://tools.ietf.org/html/rfc3986).
 
 
@@ -223,14 +227,13 @@ The identifier for the "GenealogicalResource" data type is:
 
 name  | description | data type
 ------|-------------|----------
-id | A local identifier for the data. Note that this id MUST NOT be processed as an identifier for the resource being described by the data, but instead as a transient identifier for the data. As such, the id may only be used to resolve references within a well-defined scope (such as a single web service request or a single file). | string
+id | A local, transient identifier for the genealogical resource being described. Note that as a local, transient identifier, the id may only be used to resolve references within a well-defined scope (such as a single web service request or a single file). | string
 attribution | The attribution of this resource. | `http://gedcomx.org/Attribution`
 
 
 ## 2.7 The "Note" Data Type
 
-The `Note` data type defines a note that was contributed from genealogical research. The `Note`
-data type extends the `GenealogicalResource` data type.
+The `Note` data type defines a note that was contributed from genealogical research.
 
 ### extension
 
@@ -299,7 +302,9 @@ name  | description | data type
 id | A local identifier for the value. | string
 type  | Reference to the type of the value. | `http://www.w3.org/1999/02/22-rdf-syntax-ns#ResourceReference` - MUST resolve to a resource type
 value | The string form of the value. | string
-lang | The language of the literal value. | `http://www.w3.org/XML/1998/namespace#lang`
+lang | The language of the string form of the value. | `http://www.w3.org/XML/1998/namespace#lang`
+
+
 
 ## 2.10 Resource Types
 
@@ -313,6 +318,7 @@ URI | description
 In addition to the resource types defined by GEDCOM X, GEDCOM X recognizes the
 [Dublin Core Type Vocabulary](http://dublincore.org/documents/dcmi-type-vocabulary/) as
 valid resource types.
+
 
 
 # 3. Data Types for Describing Sources
@@ -341,8 +347,8 @@ The identifier for the "Description" data type is:
 
 name | description | data type
 -----|-------------|----------
-id | A local identifier for the description. Note that this id MUST NOT be processed as an identifier for the resource being described, but instead as a transient identifier for the description. As such, the id may only be used to resolve references to this description within a well-defined scope (such as a single web service request or a single file). | string
-about | The URI to the resource being described. | URI
+id | A local, transient identifier for the resource being described. Note that as a local, transient identifier, the id may only be used to resolve references to the resource within a well-defined scope (such as a single web service request or a single file). | string
+about | A uniform resource identifier (URI) for the resource being described. | URI
 type  | Reference to the type of the resource being described. | `http://www.w3.org/1999/02/22-rdf-syntax-ns#ResourceReference` - MUST resolve to a resource type
 
 ### standard extension properties
@@ -380,7 +386,7 @@ name | description | data type
 -----|-------------|----------
 id | A local identifier for the source reference. Note that this id MUST NOT be processed as an identifier for the resource being referenced, but instead as a transient identifier for the reference itself. | string
 type  | Reference to the type of the resource being referenced. | `http://www.w3.org/1999/02/22-rdf-syntax-ns#ResourceReference` - MUST resolve to a resource type.
-description  | Reference to a _description_ of the resource being referenced. | `http://www.w3.org/1999/02/22-rdf-syntax-ns#ResourceReference` - MUST resolve to an instance of `http://www.w3.org/1999/02/22-rdf-syntax-ns#Description`
+description  | Reference to a _description_ of the source being referenced. | `http://www.w3.org/1999/02/22-rdf-syntax-ns#ResourceReference` - MUST resolve to an instance of `http://www.w3.org/1999/02/22-rdf-syntax-ns#Description`
 about | The URI to the resource being described. | URI
 attribution | The attribution of this source reference. | `http://gedcomx.org/Attribution`
 
@@ -391,8 +397,9 @@ Genealogical research is performed and data is gathered by a living person or or
 This section describes the data types that are used to provide information about
 contributors of genealogical data.
 
-GEDCOM X refers to the "Friend of a Friend" project to define the data types for describing
-contributors. The data types are duplicated here for convenience and consistency.
+GEDCOM X refers to the [Friend of a Friend](http://www.foaf-project.org/) project to define the
+data types for describing contributors. The data types are duplicated here for convenience
+and consistency.
 
 
 ## 4.1 The "OnlineAccount" Data Type
@@ -409,7 +416,7 @@ The identifier for the `OnlineAccount` data type is:
 
 name | description | data type
 -----|-------------|----------
-id | A local identifier for the online account. | string
+id | A local, transient identifier for the online account. | string
 serviceHomepage  | The home page of the service. | `http://www.w3.org/1999/02/22-rdf-syntax-ns#ResourceReference`
 accountName | The name of the account. | `http://www.w3.org/2000/01/rdf-schema#Literal`
 displayName | A display name for the account. | `http://www.w3.org/2000/01/rdf-schema#Literal`
@@ -430,7 +437,7 @@ The identifier for the `Address` data type is:
 
 name | description | data type
 -----|-------------|----------
-id | A local identifier for the address. | string
+id | A local, transient identifier for the address. | string
 city | The city. | string
 country | The country. | string
 postalCode | The postal code. | string
@@ -443,7 +450,8 @@ street3 | The street (third line). | string
 ## 4.3 The "Agent" Data Type
 
 The `Agent` data type defines data that is common to a living entity, such as a person (user)
-or organization. The `Agent` data type is an extension of the RDF Description.
+or organization. The `Agent` data type use used as an abstraction to share properties
+between contributor data types such as FOAF `Person` and `Organization`.
 
 ### identifier
 
@@ -472,8 +480,7 @@ addresses  | The addresses of the person or organization. | Ordered list of `htt
 
 ## 4.4 The "Organization" Data Type
 
-The `Organization` data type defines data describing an organization. It is an extension of the
-`Agent` data type.
+The `Organization` data type defines data describing an organization.
 
 ### identifier
 
@@ -515,7 +522,7 @@ This data type extends the following data type:
 name | description | data type
 -----|-------------|----------
 familyName | The family name of the person. | `http://www.w3.org/2000/01/rdf-schema#Literal`
-givenName | The family name of the person. | `http://www.w3.org/2000/01/rdf-schema#Literal`
+givenName | The given name of the person. | `http://www.w3.org/2000/01/rdf-schema#Literal`
 language | The language of the person. | `http://www.w3.org/2000/01/rdf-schema#Literal`
 
 
@@ -546,7 +553,7 @@ This data type extends the following data type:
 
 name | description | data type
 -----|-------------|----------
-sources | The list of references to the sources of the conclusion. The sources of a conclusion MUST also be sources of the conclusion's containing `Person` or `Relationship`.| Ordered list of `http://gedcomx.org/conclusion/v1/SourceReference`
+sources | The list of references to the sources of the conclusion. The sources of a conclusion MUST also be sources of the conclusion's containing entity (i.e. `Person` or `Relationship`).| Ordered list of `http://gedcomx.org/conclusion/v1/SourceReference`
 
 
 ## 5.2 The "Date" Data Type
@@ -878,7 +885,7 @@ notes | Contributed notes about the person. | Ordered list of `http://gedcomx.or
 
 A relationship describes the relationship between two persons.
 
-## 6.1 The "Relationship" Data Type
+## 7.1 The "Relationship" Data Type
 
 The `Relationship` data type defines a description of a relationship. The `Relationship` data type
 extends the `GenealogicalResource` data type.
@@ -918,7 +925,7 @@ URI | description
 `http://gedcomx.org/ParentChild`|
 
 
-# 6. Extensibility
+# 8. Extensibility
 
 todo: notes about extension properties
 
@@ -926,7 +933,7 @@ todo: notes about extension types
 
 todo: notes about user-defined types
 
-# 7. Miscenllaneous To Do
+# 9. Miscenllaneous To Do
 
 todo: add details about which properties are required.
 
