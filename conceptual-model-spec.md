@@ -67,6 +67,8 @@ Many data types of the GEDCOM X conceptual model share common structures. This s
 defines the data types of those shared structures and their requirements for convenient
 reference by the other data type definitions.
 
+<a id="uri"/>
+
 ## 2.1 The URI
 
 The Uniform Resource Identifier ("URI") is fundamental to the GEDCOM X conceptual model.
@@ -75,6 +77,7 @@ sources. The URI is also used to identify the data structures that describe thos
 and even the data types that define those data structures. The URI is specified by
 [RFC3986](http://tools.ietf.org/html/rfc3986).
 
+<a id="resource-reference"/>
 
 ## 2.2 The "ResourceReference" Data Type
 
@@ -95,6 +98,7 @@ name | description | data type
 -----|-------------|----------
 resource | The URI to the resource being referenced. | URI
 
+<a id="identifier-type"/>
 
 ## 2.3 The "Identifier" Data Type
 
@@ -112,9 +116,11 @@ The identifier for the "Identifier" data type is:
 name  | description | data type
 ------|-------------|----------
 value | The value of the identifier. | string (possibly interpreted as a URI, depending on the type of the identifier).
-type  | URI identifying the type of the identifier. | `http://www.w3.org/1999/02/22-rdf-syntax-ns#ResourceReference` - MUST resolve to an identifier type.
+type  | URI identifying the type of the identifier. | [`http://www.w3.org/1999/02/22-rdf-syntax-ns#ResourceReference`](#resource-reference) - MUST resolve to an identifier type. Refer to the list of [known identifier types](#known-identifier-types).
 
-### identifier types
+<a id="known-identifier-types"/>
+
+### known identifier types
 
 The following identifier types are defined by GEDCOM X.
 
@@ -124,8 +130,9 @@ URI | description
 
 ### examples
 
-todo:
+todo: fill in some examples.
 
+<a id="attribution"/>
 
 ## 2.4 The "Attribution" Data Type
 
@@ -142,12 +149,14 @@ The identifier for the "Attribution" data type is:
 
 name  | description | data type
 ------|-------------|----------
-contributor | Reference to the contributor to whom the attributed data is attributed. | `http://www.w3.org/1999/02/22-rdf-syntax-ns#ResourceReference` - MUST resolve to an instance of `http://xmlns.com/foaf/0.1/Person` or `http://xmlns.com/foaf/0.1/Organization`
-confidence  | Reference to the confidence level of the contributor of the attributed data. | `http://www.w3.org/1999/02/22-rdf-syntax-ns#ResourceReference` - MUST resolve to a confidence level
+contributor | Reference to the contributor to whom the attributed data is attributed. | [`http://www.w3.org/1999/02/22-rdf-syntax-ns#ResourceReference`](#resource-reference) - MUST resolve to an instance of [`http://xmlns.com/foaf/0.1/Person`](#foaf-person) or [`http://xmlns.com/foaf/0.1/Organization`](#organization).
+confidence  | Reference to the confidence level of the contributor of the attributed data. | [`http://www.w3.org/1999/02/22-rdf-syntax-ns#ResourceReference`](#resource-reference) - MUST resolve to a confidence level. Refer to the list of [known confidence levels](#known-confidence-levels).
 modified | Timestamp of when the attributed data was contributed. | timestamp
 proofStatement | A statement of proof provided by the contributor of the attributed data | string
 
-### confidence levels
+<a id="known-confidence-levels"/>
+
+### known confidence levels
 
 The following confidence levels are defined by GEDCOM X. For more information, refer to 
 Mills, Elizabeth Shown. "Fundamentals of Evidence Analysis." <i>Evidence Explained.</i> 2nd ed. 
@@ -166,6 +175,7 @@ URI | description
 
 todo:
 
+<a id="formal-value"/>
 
 ## 2.5 The "FormalValue" Data Type
 
@@ -187,8 +197,8 @@ The identifier for the "FormalValue" data type is:
 name  | description | data type
 ------|-------------|----------
 value | A string supplying the value of the formal value. If the value has been standardized, a datatype will be supplied to identify how the string is to be parsed. | string
-datatype  | URI identifying the way the value is to be processed according to a specific standard. | URI
-resource | URI identifying the resource to which the formal value has been standardized. | URI
+datatype  | URI identifying the way the value is to be processed according to a specific standard. | [URI](#uri)
+resource | URI identifying the resource to which the formal value has been standardized. | [URI](#uri)
 
 ### examples
 
@@ -228,8 +238,10 @@ The identifier for the "GenealogicalResource" data type is:
 name  | description | data type
 ------|-------------|----------
 id | A local, transient identifier for the genealogical resource being described. Note that as a local, transient identifier, the id may only be used to resolve references within a well-defined scope (such as a single web service request or a single file). | string
-attribution | The attribution of this resource. | `http://gedcomx.org/Attribution`
+attribution | The attribution of this resource. | [`http://gedcomx.org/Attribution`](#attribution)
 
+
+<a id="note"/>
 
 ## 2.7 The "Note" Data Type
 
@@ -254,6 +266,7 @@ name  | description | data type
 lang | The language of the note. | `http://www.w3.org/XML/1998/namespace#lang`
 text | The text of the note. | string
 
+<a id="rdf-literal"/>
 
 ## 2.8 The "RDF Literal" Data Type
 
@@ -272,7 +285,7 @@ The identifier for the "RDF Literal" data type is:
 name  | description | data type
 ------|-------------|----------
 value | The literal value. A datatype MAY be supplied to identify how the string is to be parsed. | string
-datatype  | URI identifying the way the value is to be processed according to a specific standard. | URI
+datatype  | URI identifying the way the value is to be processed according to a specific standard. | [URI](#uri)
 lang | The language of the literal value. | `http://www.w3.org/XML/1998/namespace#lang`
 
 
@@ -300,11 +313,12 @@ This data type extends the following data type:
 name  | description | data type
 ------|-------------|----------
 id | A local identifier for the value. | string
-type  | Reference to the type of the value. | `http://www.w3.org/1999/02/22-rdf-syntax-ns#ResourceReference` - MUST resolve to a resource type
+type  | Reference to the type of the value. | [`http://www.w3.org/1999/02/22-rdf-syntax-ns#ResourceReference`](#resource-reference) - MUST resolve to a resource type. See the list of [known resource types](#known-resource-types).
 value | The string form of the value. | string
 lang | The language of the string form of the value. | `http://www.w3.org/XML/1998/namespace#lang`
 
 
+<a id="known-resource-types"/>
 
 ## 2.10 Resource Types
 
@@ -331,6 +345,8 @@ and their _description_ is provided in digital form.
 
 This section defines the data types that are used for describing and referencing sources.
 
+<a id="rdf-description"/>
+
 ## 3.1 The "Description" Data Type
 
 The `Description` data type defines a description of a resource. The `Description` is
@@ -348,8 +364,8 @@ The identifier for the "Description" data type is:
 name | description | data type
 -----|-------------|----------
 id | A local, transient identifier for the resource being described. Note that as a local, transient identifier, the id may only be used to resolve references to the resource within a well-defined scope (such as a single web service request or a single file). | string
-about | A uniform resource identifier (URI) for the resource being described. | URI
-type  | Reference to the type of the resource being described. | `http://www.w3.org/1999/02/22-rdf-syntax-ns#ResourceReference` - MUST resolve to a resource type
+about | A uniform resource identifier (URI) for the resource being described. | [URI](#uri)
+type  | Reference to the type of the resource being described. | [`http://www.w3.org/1999/02/22-rdf-syntax-ns#ResourceReference`](#resource-reference) - MUST resolve to a resource type. See the list of [known resource types](#known-resource-types).
 
 ### standard extension properties
 
@@ -361,6 +377,7 @@ standard properties for a description of a resource.
 
 todo: list the dublin core terms here with their types and descriptions for convenience.
 
+<a id="source-reference"/>
 
 ## 3.2 The "SourceReference" Data Type
 
@@ -385,10 +402,10 @@ This data type extends the following data type:
 name | description | data type
 -----|-------------|----------
 id | A local identifier for the source reference. Note that this id MUST NOT be processed as an identifier for the resource being referenced, but instead as a transient identifier for the reference itself. | string
-type  | Reference to the type of the resource being referenced. | `http://www.w3.org/1999/02/22-rdf-syntax-ns#ResourceReference` - MUST resolve to a resource type.
-description  | Reference to a _description_ of the source being referenced. | `http://www.w3.org/1999/02/22-rdf-syntax-ns#ResourceReference` - MUST resolve to an instance of `http://www.w3.org/1999/02/22-rdf-syntax-ns#Description`
-about | The URI to the resource being described. | URI
-attribution | The attribution of this source reference. | `http://gedcomx.org/Attribution`
+type  | Reference to the type of the resource being referenced. | [`http://www.w3.org/1999/02/22-rdf-syntax-ns#ResourceReference`](#resource-reference) - MUST resolve to a resource type. See the list of [known resource types](#known-resource-types).
+description  | Reference to a _description_ of the source being referenced. | [`http://www.w3.org/1999/02/22-rdf-syntax-ns#ResourceReference`](#resource-reference) - MUST resolve to an instance of [`http://www.w3.org/1999/02/22-rdf-syntax-ns#Description`](#rdf-description)
+about | The URI to the resource being described. | [URI](#uri)
+attribution | The attribution of this source reference. | [`http://gedcomx.org/Attribution`](#attribution)
 
 
 # 4. Data Types for Describing Contributors
@@ -401,6 +418,7 @@ GEDCOM X refers to the [Friend of a Friend](http://www.foaf-project.org/) projec
 data types for describing contributors. The data types are duplicated here for convenience
 and consistency.
 
+<a id="online-account"/>
 
 ## 4.1 The "OnlineAccount" Data Type
 
@@ -417,10 +435,11 @@ The identifier for the `OnlineAccount` data type is:
 name | description | data type
 -----|-------------|----------
 id | A local, transient identifier for the online account. | string
-serviceHomepage  | The home page of the service. | `http://www.w3.org/1999/02/22-rdf-syntax-ns#ResourceReference`
-accountName | The name of the account. | `http://www.w3.org/2000/01/rdf-schema#Literal`
-displayName | A display name for the account. | `http://www.w3.org/2000/01/rdf-schema#Literal`
+serviceHomepage  | The home page of the service. | [`http://www.w3.org/1999/02/22-rdf-syntax-ns#ResourceReference`](#resource-reference)
+accountName | The name of the account. | [`http://www.w3.org/2000/01/rdf-schema#Literal`](#rdf-literal)
+displayName | A display name for the account. | [`http://www.w3.org/2000/01/rdf-schema#Literal`](#rdf-literal)
 
+<a id="address"/>
 
 ## 4.2 The "Address" Data Type
 
@@ -469,14 +488,15 @@ This data type extends the following data type:
 
 name | description | data type
 -----|-------------|----------
-name | The name of the person or organization. | `http://www.w3.org/2000/01/rdf-schema#Literal`
-homepage | The homepage of the person or organization. | `http://www.w3.org/2000/01/rdf-schema#Literal`
-openid  | The [openid](http://openid.net/) of the person or organization. | `http://www.w3.org/2000/01/rdf-schema#Literal`
-accounts  | The online accounts of the person or organization. | Ordered list of `http://xmlns.com/foaf/0.1/OnlineAccount`
-emails  | The email addresses of the person or organization. | Ordered list of `http://www.w3.org/1999/02/22-rdf-syntax-ns#ResourceReference` - MUST resolve to a valid e-mail address (e.g. "mailto:someone@gedcomx.org")
-phones  | The phones (voice, fax, mobile) of the person or organization. | Ordered list of `http://www.w3.org/1999/02/22-rdf-syntax-ns#ResourceReference` - MUST resolve to a valid phone number (e.g. "tel:+1-201-555-0123")
-addresses  | The addresses of the person or organization. | Ordered list of `http://www.w3.org/2000/10/swap/pim/contact#Address`
+name | The name of the person or organization. | [`http://www.w3.org/2000/01/rdf-schema#Literal`](#rdf-literal)
+homepage | The homepage of the person or organization. | [`http://www.w3.org/2000/01/rdf-schema#Literal`](#rdf-literal)
+openid  | The [openid](http://openid.net/) of the person or organization. | [`http://www.w3.org/2000/01/rdf-schema#Literal`](#rdf-literal)
+accounts  | The online accounts of the person or organization. | Ordered list of [`http://xmlns.com/foaf/0.1/OnlineAccount`](#online-account)
+emails  | The email addresses of the person or organization. | Ordered list of [`http://www.w3.org/1999/02/22-rdf-syntax-ns#ResourceReference`](#resource-reference) - MUST resolve to a valid e-mail address (e.g. "mailto:someone@gedcomx.org")
+phones  | The phones (voice, fax, mobile) of the person or organization. | Ordered list of [`http://www.w3.org/1999/02/22-rdf-syntax-ns#ResourceReference`](#resource-reference) - MUST resolve to a valid phone number (e.g. "tel:+1-201-555-0123")
+addresses  | The addresses of the person or organization. | Ordered list of [`http://www.w3.org/2000/10/swap/pim/contact#Address`](#address)
 
+<a id="organization"/>
 
 ## 4.4 The "Organization" Data Type
 
@@ -499,6 +519,7 @@ This data type extends the following data type:
 The `Organization` data type defines no additional properties beyond those defined by
 its extended type.
 
+<a id="foaf-person"/>
 
 ## 4.5 The "FOAF Person" Data Type
 
@@ -521,9 +542,9 @@ This data type extends the following data type:
 
 name | description | data type
 -----|-------------|----------
-familyName | The family name of the person. | `http://www.w3.org/2000/01/rdf-schema#Literal`
-givenName | The given name of the person. | `http://www.w3.org/2000/01/rdf-schema#Literal`
-language | The language of the person. | `http://www.w3.org/2000/01/rdf-schema#Literal`
+familyName | The family name of the person. | [`http://www.w3.org/2000/01/rdf-schema#Literal`](#rdf-literal)
+givenName | The given name of the person. | [`http://www.w3.org/2000/01/rdf-schema#Literal`](#rdf-literal)
+language | The language of the person. | [`http://www.w3.org/2000/01/rdf-schema#Literal`](#rdf-literal)
 
 
 # 5. Data Types for Describing Conclusions
@@ -553,8 +574,9 @@ This data type extends the following data type:
 
 name | description | data type
 -----|-------------|----------
-sources | The list of references to the sources of the conclusion. The sources of a conclusion MUST also be sources of the conclusion's containing entity (i.e. `Person` or `Relationship`).| Ordered list of `http://gedcomx.org/conclusion/v1/SourceReference`
+sources | The list of references to the sources of the conclusion. The sources of a conclusion MUST also be sources of the conclusion's containing entity (i.e. [`Person`](#person) or [`Relationship`](#relationship) ).| Ordered list of [`http://gedcomx.org/conclusion/v1/SourceReference`](#source-reference).
 
+<a id="conclusion-date"/>
 
 ## 5.2 The "Date" Data Type
 
@@ -571,8 +593,9 @@ The identifier for the `Date` data type is:
 name | description | data type
 -----|-------------|----------
 original | The original value of the date as supplied by the contributor. | string
-formal | The formal value of the date. | `http://gedcomx.org/FormalValue`
+formal | The formal value of the date. | [`http://gedcomx.org/FormalValue`](#formal-value)
 
+<a id="conclusion-place"/>
 
 ## 5.3 The "Place" Data Type
 
@@ -589,8 +612,9 @@ The identifier for the `Place` data type is:
 name | description | data type
 -----|-------------|----------
 original | The original value of the place as supplied by the contributor. | string
-formal | The formal value of the place. | `http://gedcomx.org/FormalValue`
+formal | The formal value of the place. | [`http://gedcomx.org/FormalValue`](#formal-value)
 
+<a id="fact-conclusion"/>
 
 ## 5.4 The "Fact" Data Type
 
@@ -613,13 +637,15 @@ This data type extends the following data type:
 
 name | description | data type
 -----|-------------|----------
-type | URI identifying the type of the fact. | `http://www.w3.org/1999/02/22-rdf-syntax-ns#ResourceReference` - MUST resolve to a fact type.
-date | The date of applicability of the fact. | `http://gedcomx.org/conclusion/v1/Date`
-place | The place of applicability of the fact. | `http://gedcomx.org/conclusion/v1/Place`
+type | URI identifying the type of the fact. | [`http://www.w3.org/1999/02/22-rdf-syntax-ns#ResourceReference`](#resource-reference) - MUST resolve to a fact type. See the list of [known fact types](#known-fact-types).
+date | The date of applicability of the fact. | [`http://gedcomx.org/conclusion/v1/Date`](#conclusion-date)
+place | The place of applicability of the fact. | [`http://gedcomx.org/conclusion/v1/Place`](#conclusion-place)
 original | The value of the fact as supplied by the contributor. | string
-formal | The formal value of the fact. | `http://gedcomx.org/FormalValue`
+formal | The formal value of the fact. | [`http://gedcomx.org/FormalValue`](#formal-value)
 
-### fact types
+<a id="known-fact-types"/>
+
+### known fact types
 
 The following fact types are defined by GEDCOM X:
 
@@ -720,6 +746,7 @@ URI | description | scope
 `http://gedcomx.org/Foster`| | parent-child relationship
 `http://gedcomx.org/Guardianship`| | parent-child relationship
 
+<a id="gender-conclusion"/>
 
 ## 5.5 The "Gender" Data Type
 
@@ -742,9 +769,11 @@ This data type extends the following data type:
 
 name | description | data type
 -----|-------------|----------
-type | URI identifying the type of the gender. | `http://www.w3.org/1999/02/22-rdf-syntax-ns#ResourceReference` - MUST resolve to a gender type.
+type | URI identifying the type of the gender. | [`http://www.w3.org/1999/02/22-rdf-syntax-ns#ResourceReference`](#resource-reference) - MUST resolve to a gender type. Refer to the list of [known gender types](#known-gender-types).
 
-### gender types
+<a id="known-gender-types"/>
+
+### known gender types
 
 The following gender types are defined by GEDCOM X:
 
@@ -754,6 +783,7 @@ URI | description
 `http://gedcomx.org/Female`|
 `http://gedcomx.org/Unknown`|
 
+<a id="name-part"/>
 
 ## 5.6 The "NamePart" Data Type
 
@@ -769,10 +799,12 @@ The identifier for the `NamePart` data type is:
 
 name | description | data type
 -----|-------------|----------
-type | URI identifying the type of the name part. | `http://www.w3.org/1999/02/22-rdf-syntax-ns#ResourceReference` - MUST resolve to a name part type.
+type | URI identifying the type of the name part. | [`http://www.w3.org/1999/02/22-rdf-syntax-ns#ResourceReference`](#resource-reference) - MUST resolve to a name part type. Refer to the list of [known name part types](#known-name-part-types).
 text | The text of the name part. | string
 
-### name part types
+<a id="known-name-part-types"/>
+
+### known name part types
 
 The following name part types are defined by GEDCOM X:
 
@@ -799,8 +831,9 @@ The identifier for the `NameForm` data type is:
 name | description | data type
 -----|-------------|----------
 fullText | The full text of the name form. | string
-parts | The parts of the name form. | Ordered list of `http://gedcomx.org/conclusion/v1/NamePart`
+parts | The parts of the name form. | Ordered list of [`http://gedcomx.org/conclusion/v1/NamePart`](#name-part)
 
+<a id="name-conclusion"/>
 
 ## 5.8 The "Name" Data Type
 
@@ -823,12 +856,14 @@ This data type extends the following data type:
 
 name | description | data type
 -----|-------------|----------
-type | URI identifying the type of the name. | `http://www.w3.org/1999/02/22-rdf-syntax-ns#ResourceReference` - MUST resolve to a name type.
+type | URI identifying the type of the name. | [`http://www.w3.org/1999/02/22-rdf-syntax-ns#ResourceReference`](#resource-reference) - MUST resolve to a name type. Refer to the list of [known name types](#known-name-types).
 primaryForm | The primary form of the name. | `http://gedcomx.org/conclusion/v1/NameForm`
 alternateForms | The alternate forms of the name. | Ordered lits of `http://gedcomx.org/conclusion/v1/NameForm`
 preferred | Whether this name is preferred above the other names of a person. | boolean
 
-### name types
+<a id="known-name-types"/>
+
+### known name types
 
 The following name types are defined by GEDCOM X:
 
@@ -845,6 +880,7 @@ URI | description
 `http://gedcomx.org/Formal`|
 `http://gedcomx.org/Religious`|
 
+<a id="person"/>
 
 # 6. The Person
 
@@ -871,15 +907,16 @@ This data type extends the following data type:
 
 name | description | data type
 -----|-------------|----------
-persistentId | URI identifying a long-lived persistent identifier for the person. | URI
-alternateIds | Alternate identifiers for the person. | Ordered list of `http://gedcomx.org/Identifier`
+persistentId | URI identifying a long-lived persistent identifier for the person. | [URI](#uri)
+alternateIds | Alternate identifiers for the person. | Ordered list of [`http://gedcomx.org/Identifier`](#identifier-type)
 living | Whether the person is considered living. | boolean
-gender | The conclusion about the gender of the person. | `http://gedcomx.org/conclusion/v1/Gender`
-names | The conclusions about the names of the person. | Ordered list of `http://gedcomx.org/conclusion/v1/Name`
-facts | The conclusions about the facts of the life of the person. | Ordered list of `http://gedcomx.org/conclusion/v1/Fact`
-sources | The list of references to the evidence of the person. | Ordered list of `http://gedcomx.org/conclusion/v1/SourceReference`
-notes | Contributed notes about the person. | Ordered list of `http://gedcomx.org/Note`
+gender | The conclusion about the gender of the person. | [`http://gedcomx.org/conclusion/v1/Gender`](#gender)
+names | The conclusions about the names of the person. | Ordered list of [`http://gedcomx.org/conclusion/v1/Name`](#name-conclusion)
+facts | The conclusions about the facts of the life of the person. | Ordered list of [`http://gedcomx.org/conclusion/v1/Fact`](#fact-conclusion)
+sources | The list of references to the evidence of the person. | Ordered list of [`http://gedcomx.org/conclusion/v1/SourceReference`](#source-reference)
+notes | Contributed notes about the person. | Ordered list of [`http://gedcomx.org/Note`](#note)
 
+<a id="relationship"/>
 
 # 7. The Relationship
 
@@ -906,16 +943,21 @@ This data type extends the following data type:
 
 name | description | data type
 -----|-------------|----------
-type | URI identifying the type of the relationship. | `http://www.w3.org/1999/02/22-rdf-syntax-ns#ResourceReference` - MUST resolve to a relationship type.
-person1 | Reference to the first person in the relationship. | `http://www.w3.org/1999/02/22-rdf-syntax-ns#ResourceReference` - MUST resolve to an instance of `http://gedcomx.org/conclusion/v1/Person`
-person2 | Reference to the second person in the relationship. | `http://www.w3.org/1999/02/22-rdf-syntax-ns#ResourceReference` - MUST resolve to an instance of `http://gedcomx.org/conclusion/v1/Person`
-facts | The conclusions about the facts of the life of the person. | Ordered list of `http://gedcomx.org/conclusion/v1/Fact`
-sources | The list of references to the evidence of the person. | Ordered list of `http://gedcomx.org/conclusion/v1/SourceReference`
-notes | Contributed notes about the person. | Ordered list of `http://gedcomx.org/Note`
+type | URI identifying the type of the relationship. | [`http://www.w3.org/1999/02/22-rdf-syntax-ns#ResourceReference`](#resource-reference) - MUST resolve to a relationship type. Refer to the list of [known relationship types](#known-relationship-types)
+person1 | Reference to the first person in the relationship. | [`http://www.w3.org/1999/02/22-rdf-syntax-ns#ResourceReference`](#resource-reference) - MUST resolve to an instance of [`http://gedcomx.org/conclusion/v1/Person`](#person)
+person2 | Reference to the second person in the relationship. | [`http://www.w3.org/1999/02/22-rdf-syntax-ns#ResourceReference`](#resource-reference) - MUST resolve to an instance of [`http://gedcomx.org/conclusion/v1/Person`](#person)
+facts | The conclusions about the facts of the life of the person. | Ordered list of [`http://gedcomx.org/conclusion/v1/Fact`](#fact-conclusion)
+sources | The list of references to the evidence of the person. | Ordered list of [`http://gedcomx.org/conclusion/v1/SourceReference`](#source-reference)
+notes | Contributed notes about the person. | Ordered list of [`http://gedcomx.org/Note`](#note)
 
-todo: describe the directionality of the relationship.
+Note: when a relationship type implies direction, the relationship is said to
+to *from* person1 *to* person2. For example, in a parent-child relationship, the
+`person1` property refers to the parent and the `person2` property refers to the
+child.
 
-### relationship types
+<a id="known-relationship-types"/>
+
+### known relationship types
 
 The following relationship types are defined by GEDCOM X:
 
