@@ -1,5 +1,6 @@
 ### Quick Links
 
+* [[Specs]]
 * [[Data Models]]
 * [Model Index](http://www.gedcomx.org/models.html)
 * [[Code]]
@@ -16,6 +17,11 @@ for a specific model, refer to one of the following:
 * [[Conclusion Model]]
 * [[Source Metadata Model]]
 * [[Contributor Metadata Model]]
+
+The Specifications
+------------------
+
+Some of you may actually enjoy reading formal specifications. If this is you, [[start here|Specs]].
 
 Serialization Formats
 ---------------------

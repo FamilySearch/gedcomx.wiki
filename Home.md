@@ -55,6 +55,8 @@ in the project. If you'd rather not go through a tour, the [[Community]] page pr
 
 To learn how to produce and consume GEDCOM X from your application, take a look at the [[Developers Guide]].
 
+Some of you may actually enjoy reading formal specifications. If this is you, [[click here for the specs|Specs]].
+
 To read the documentation on the GEDCOM X domain and its different models, try starting at [[Data Models]].
 
 To consider how to migrate to the new standard, start at [[Migration Paths]].
