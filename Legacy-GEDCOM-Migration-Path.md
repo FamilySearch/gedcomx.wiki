@@ -206,7 +206,7 @@ Legacy GEDCOM|GEDCOM X
 -------------|--------
 SOUR|rdf:Description
 &nbsp;&nbsp;DATA|rdf:Description/rdf:about->rdf:Description
-&nbsp;&nbsp;&nbsp;&nbsp;EVEN|rdf:Description/gxr:recordType
+&nbsp;&nbsp;&nbsp;&nbsp;EVEN|rdf:Description/gx:recordType
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;DATE|rdf:Description/dc:temporal
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;PLAC|rdf:Description/dc:spatial
 &nbsp;&nbsp;&nbsp;&nbsp;AGNC|rdf:Description/dc:publisher
