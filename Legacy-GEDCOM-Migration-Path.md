@@ -180,15 +180,15 @@ OBJE|rdf:Description[type=dctype:Image,MovingImage,Sound,etc.]
 
 #### NOTE_RECORD ####
 
-Legacy GEDCOM|GEDCOM X
--------------|--------
-NOTE | gx:note
+Legacy GEDCOM|Status|GEDCOM X
+-------------|------|--------
+NOTE || gx:note
 
 #### REPOSITORY_RECORD ####
 
 Legacy GEDCOM|Status|GEDCOM X
 -------------|------|--------
-REPO||rdf:Description
+REPO||foaf:Organization
 &nbsp;&nbsp;NAME|Mapped|foaf:Organization/foaf:name
 &nbsp;&nbsp;ADDR|Mapped|foaf:Organization/contact:address
 &nbsp;&nbsp;PHON|Mapped|foaf:Organization/foaf:phone
