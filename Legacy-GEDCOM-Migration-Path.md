@@ -277,7 +277,7 @@ ASSO|gxc:relationship
 
 Legacy GEDCOM|GEDCOM X
 -------------|--------
-CHAN|per-entry attribute: X-DC-modified (see the [GEDCOM X file format specification](https://github.com/FamilySearch/gedcomx/blob/master/specifications/file-format-specification.md))
+CHAN|becomes per-entry attribute for the containing entity: X-DC-modified (see the [GEDCOM X file format specification](https://github.com/FamilySearch/gedcomx/blob/master/specifications/file-format-specification.md))
 
 #### CHILD_TO_FAMILY_LINK ####
 
