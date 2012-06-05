@@ -201,7 +201,7 @@ REPO|foaf:Organization
 
 Legacy GEDCOM|GEDCOM X
 -------------|--------
-SOUR|rdf:Description
+SOUR|rdf:Description[@rdf:ID="1"]
 &nbsp;&nbsp;DATA|rdf:Description[@rdf:ID="1"]/rdf:about->rdf:Description[@rdf:ID="2"]
 &nbsp;&nbsp;&nbsp;&nbsp;EVEN|rdf:Description[@rdf:ID="2"]/gx:recordType
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;DATE|rdf:Description[@rdf:ID="2"]/dc:temporal
@@ -213,13 +213,13 @@ SOUR|rdf:Description
 &nbsp;&nbsp;ABBR|rdf:Description[@rdf:ID="1"]/dc:alternative
 &nbsp;&nbsp;PUBL|rdf:Description[@rdf:ID="1"]/dc:description
 &nbsp;&nbsp;TEXT|todo
-&nbsp;&nbsp;REPO|rdf:Description[@rdf:ID="1"]/dc:isPartOf
-&nbsp;&nbsp;&nbsp;&nbsp;&lt;NOTE_STRUCTURE>|(see NOTE_STRUCTURE)
+&nbsp;&nbsp;REPO|rdf:Description[@rdf:ID="1"]/dc:isPartOf->foaf:Organization
+&nbsp;&nbsp;&nbsp;&nbsp;&lt;NOTE_STRUCTURE>|foaf:Organization[@rdf:ID="3"]/dc:description
 &nbsp;&nbsp;&nbsp;&nbsp;CALN|rdf:Description[@rdf:ID="1"]/dc:identifier
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;MEDI|rdf:Description[@rdf:ID="1"]/rdf:type
 &nbsp;&nbsp;REFN|n/a
 &nbsp;&nbsp;RIN|n/a
-&nbsp;&nbsp;CHAN|rdf:Description
+&nbsp;&nbsp;CHAN|per-entry attribute: X-DC-modified (see the [GEDCOM X file format specification](https://github.com/FamilySearch/gedcomx/blob/master/specifications/file-format-specification.md))
 &nbsp;&nbsp;&lt;NOTE_STRUCTURE>|(see NOTE_STRUCTURE)
 &nbsp;&nbsp;&lt;MULTIMEDIA_LINK>|(see MULTIMEDIA_LINK)
 
