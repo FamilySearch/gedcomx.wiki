@@ -214,7 +214,7 @@ SOUR|rdf:Description[@rdf:ID="1"]
 &nbsp;&nbsp;PUBL|rdf:Description[@rdf:ID="1"]/dc:description
 &nbsp;&nbsp;TEXT|todo
 &nbsp;&nbsp;REPO|rdf:Description[@rdf:ID="1"]/dc:isPartOf->foaf:Organization
-&nbsp;&nbsp;&nbsp;&nbsp;&lt;NOTE_STRUCTURE>|For the case this REPO represents an inline repository definition: foaf:Organization[@rdf:ID="3"]/dc:description<br\>For cases this references a &lt;REPOSITORY_RECORD>: todo
+&nbsp;&nbsp;&nbsp;&nbsp;&lt;NOTE_STRUCTURE>|For the case this REPO represents an inline repository definition: foaf:Organization[@rdf:ID="3"]/dc:description<br\>For cases this REPO references a &lt;REPOSITORY_RECORD>: map as part of the other notes associate with this &lt;SOURCE_RECORD>
 &nbsp;&nbsp;&nbsp;&nbsp;CALN|rdf:Description[@rdf:ID="1"]/dc:identifier
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;MEDI|rdf:Description[@rdf:ID="1"]/rdf:type
 &nbsp;&nbsp;REFN|n/a
