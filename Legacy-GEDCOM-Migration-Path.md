@@ -231,18 +231,7 @@ SOUR|rdf:Description
 
 Legacy GEDCOM|GEDCOM X
 -------------|--------
-SUBN|rdf:Description
-&nbsp;&nbsp;SUBM|rdf:Description/dc:contributor[rdf:resource->foaf:Agent]
-&nbsp;&nbsp;FAMF|rdf:Description/dc:description
-&nbsp;&nbsp;TEMP|n/a
-&nbsp;&nbsp;ANCE|n/a
-&nbsp;&nbsp;DESC|n/a
-&nbsp;&nbsp;ORDI|n/a
-&nbsp;&nbsp;RIN|rdf:Description/rdf:ID
-&nbsp;&nbsp;CHAN|rdf:Description
-&nbsp;&nbsp;&nbsp;&nbsp;DATE|rdf:Description/dc:modified
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;TIME|(covered in `DATE` mapping above)
-&nbsp;&nbsp;&lt;NOTE_STRUCTURE>|(see NOTE_STRUCTURE)
+SUBN|n/a
 
 #### SUBMITTER_RECORD ####
 
