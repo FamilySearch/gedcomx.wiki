@@ -212,15 +212,14 @@ SOUR|rdf:Description
 &nbsp;&nbsp;TITL|rdf:Description/dc:title
 &nbsp;&nbsp;ABBR|rdf:Description/dc:alternative
 &nbsp;&nbsp;PUBL|rdf:Description/dc:description
-&nbsp;&nbsp;TEXT|rdf:Description/dc:abstract
+&nbsp;&nbsp;TEXT|todo
 &nbsp;&nbsp;REPO|rdf:Description/dc:isPartOf
+&nbsp;&nbsp;&nbsp;&nbsp;&lt;NOTE_STRUCTURE>|(see NOTE_STRUCTURE)
 &nbsp;&nbsp;&nbsp;&nbsp;CALN|rdf:Description/dc:identifier
-&nbsp;&nbsp;REFN|rdf:Description/dc:identifier
-&nbsp;&nbsp;&nbsp;&nbsp;TYPE|rdf:Description/dc:identifier/gx:type
-&nbsp;&nbsp;RIN|rdf:Description/rdf:ID
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;MEDI|
+&nbsp;&nbsp;REFN|n/a
+&nbsp;&nbsp;RIN|n/a
 &nbsp;&nbsp;CHAN|rdf:Description
-&nbsp;&nbsp;&nbsp;&nbsp;DATE|rdf:Description/dc:modified
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;TIME|(covered in `DATE` mapping above)
 &nbsp;&nbsp;&lt;NOTE_STRUCTURE>|(see NOTE_STRUCTURE)
 &nbsp;&nbsp;&lt;MULTIMEDIA_LINK>|(see MULTIMEDIA_LINK)
 
