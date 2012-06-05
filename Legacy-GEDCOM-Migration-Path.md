@@ -214,7 +214,7 @@ SOUR|rdf:Description[@rdf:ID="1"]
 &nbsp;&nbsp;PUBL|rdf:Description[@rdf:ID="1"]/dc:description
 &nbsp;&nbsp;TEXT|todo
 &nbsp;&nbsp;REPO|rdf:Description[@rdf:ID="1"]/dc:isPartOf->foaf:Organization
-&nbsp;&nbsp;&nbsp;&nbsp;&lt;NOTE_STRUCTURE>|foaf:Organization[@rdf:ID="3"]/dc:description
+&nbsp;&nbsp;&nbsp;&nbsp;&lt;NOTE_STRUCTURE>|For the case this REPO represents an inline repository definition: foaf:Organization[@rdf:ID="3"]/dc:description<br\>For cases this references a &lt;REPOSITORY_RECORD>: todo
 &nbsp;&nbsp;&nbsp;&nbsp;CALN|rdf:Description[@rdf:ID="1"]/dc:identifier
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;MEDI|rdf:Description[@rdf:ID="1"]/rdf:type
 &nbsp;&nbsp;REFN|n/a
@@ -277,9 +277,7 @@ ASSO|gxc:relationship
 
 Legacy GEDCOM|GEDCOM X
 -------------|--------
-CHAN|rdf:Description OR gx:Attribution
-&nbsp;&nbsp;DATE|rdf:Description/dc:modified OR gx:attribution/gx:modified
-&nbsp;&nbsp;&nbsp;&nbsp;TIME|(covered in `DATE` mapping above)
+CHAN|per-entry attribute: X-DC-modified (see the [GEDCOM X file format specification](https://github.com/FamilySearch/gedcomx/blob/master/specifications/file-format-specification.md))
 
 #### CHILD_TO_FAMILY_LINK ####
 
