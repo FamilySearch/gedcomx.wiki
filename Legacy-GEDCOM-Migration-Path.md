@@ -198,7 +198,7 @@ REPO|foaf:Organization
 &nbsp;&nbsp;&lt;NOTE_STRUCTURE>|(see NOTE_STRUCTURE)
 &nbsp;&nbsp;REFN|n/a
 &nbsp;&nbsp;RIN|n/a
-&nbsp;&nbsp;CHAN|rdf:Description
+&nbsp;&nbsp;CHAN|per-entry attribute: DC-modified (see the [GEDCOM X file format specification](https://github.com/FamilySearch/gedcomx/blob/master/specifications/file-format-specification.md))
 
 #### SOURCE_RECORD ####
 
