@@ -216,7 +216,7 @@ SOUR|rdf:Description
 &nbsp;&nbsp;REPO|rdf:Description/dc:isPartOf
 &nbsp;&nbsp;&nbsp;&nbsp;&lt;NOTE_STRUCTURE>|(see NOTE_STRUCTURE)
 &nbsp;&nbsp;&nbsp;&nbsp;CALN|rdf:Description/dc:identifier
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;MEDI|
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;MEDI|rdf:Description/rdf:type
 &nbsp;&nbsp;REFN|n/a
 &nbsp;&nbsp;RIN|n/a
 &nbsp;&nbsp;CHAN|rdf:Description
