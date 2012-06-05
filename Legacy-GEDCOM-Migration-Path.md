@@ -186,22 +186,20 @@ NOTE | gx:note
 
 #### REPOSITORY_RECORD ####
 
-Legacy GEDCOM|GEDCOM X
--------------|--------
-REPO|rdf:Description
-&nbsp;&nbsp;NAME|foaf:Organization
-&nbsp;&nbsp;ADDR|foaf:Organization/contact:address
-&nbsp;&nbsp;PHON|foaf:Organization/foaf:phone
-&nbsp;&nbsp;EMAIL|foaf:Organization/foaf:mbox
-&nbsp;&nbsp;FAX|foaf:Organization/foaf:phone
-&nbsp;&nbsp;WWW|foaf:Organization/foaf:homepage
-&nbsp;&nbsp;&nbsp;&nbsp;REFN|foaf:Organization/dc:identifier
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;TYPE|foaf:Organization/dc:identifier/gx:type
-&nbsp;&nbsp;&nbsp;&nbsp;RIN|foaf:Organization/rdf:ID
-&nbsp;&nbsp;CHAN|rdf:Description
-&nbsp;&nbsp;&nbsp;&nbsp;DATE|rdf:Description/dc:modified
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;TIME|(covered in `DATE` mapping above)
-&nbsp;&nbsp;&lt;NOTE_STRUCTURE>|(see NOTE_STRUCTURE)
+Legacy GEDCOM|Status|GEDCOM X
+-------------|------|--------
+REPO||rdf:Description
+&nbsp;&nbsp;NAME|Mapped|foaf:Organization/foaf:name
+&nbsp;&nbsp;ADDR|Mapped|foaf:Organization/contact:address
+&nbsp;&nbsp;PHON|Mapped|foaf:Organization/foaf:phone
+&nbsp;&nbsp;EMAIL|Mapped|foaf:Organization/foaf:mbox
+&nbsp;&nbsp;FAX|Mapped|foaf:Organization/foaf:phone
+&nbsp;&nbsp;WWW|Mapped|foaf:Organization/foaf:homepage
+&nbsp;&nbsp;&lt;NOTE_STRUCTURE>||(see NOTE_STRUCTURE)
+&nbsp;&nbsp;REFN||foaf:Organization/dc:identifier
+&nbsp;&nbsp;&nbsp;&nbsp;TYPE||foaf:Organization/dc:identifier/gx:type
+&nbsp;&nbsp;RIN||foaf:Organization/rdf:ID
+&nbsp;&nbsp;CHAN|Mapped|per-entry attribute: DC-modified (see the [GEDCOM X file format specification](https://github.com/FamilySearch/gedcomx/blob/master/specifications/file-format-specification.md))
 
 #### SOURCE_RECORD ####
 
