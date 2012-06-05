@@ -60,3 +60,16 @@ Some of you may actually enjoy reading formal specifications. If this is you, [[
 To read the documentation on the GEDCOM X domain and its different models, try starting at [[Data Models]].
 
 To consider how to migrate to the new standard, start at [[Migration Paths]].
+
+The Formal Specs
+----------------
+
+There are five distinct specifications that comprise GEDCOM X. Some specifications
+build on others. The formal specifications are maintained in a version-controlled
+and access-controlled repository. For more information see [[Specs]].
+
+# [The GEDCOM X Conceptual Model](https://github.com/FamilySearch/gedcomx/blob/master/specifications/conceptual-model-specification.md)
+# [The GEDCOM X XML Serialization Format](https://github.com/FamilySearch/gedcomx/blob/master/specifications/xml-format-specification.md)
+# [The GEDCOM X JSON Serialization Format](https://github.com/FamilySearch/gedcomx/blob/master/specifications/json-format-specification.md)
+# [The GEDCOM X Standard Header Set](https://github.com/FamilySearch/gedcomx/blob/master/specifications/standard-header-set-specification.md)
+# [The GEDCOM X File Format](https://github.com/FamilySearch/gedcomx/blob/master/specifications/file-format-specification.md)

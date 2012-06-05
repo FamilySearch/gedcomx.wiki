@@ -107,12 +107,9 @@ FAM| (the family is expressed by a set of relationships)
 &nbsp;&nbsp;NCHI|gxc:relationship[type=gx:Couple]/gxc:fact[type=gx:CountOfChildren]/gxc:original
 &nbsp;&nbsp;SUBM|gxc:relationship/gx:attribution/gx:contributor[rdf:resource->foaf:Agent]
 &nbsp;&nbsp;&lt;LDS_SPOUSE_SEALING>| n/a (LDS ordinances are not expressed by the GEDCOM X model, but are expressed by a proprietary model defined by FamilySearch.)
-&nbsp;&nbsp;REFN|gxc:relationship/gx:alternateId
-&nbsp;&nbsp;&nbsp;&nbsp;TYPE|gxc:relationship/gx:alternateId/gx:type
-&nbsp;&nbsp;RIN|gxc:relationship/rdf:ID
-&nbsp;&nbsp;CHAN|gxc:relationship/gx:attribution
-&nbsp;&nbsp;&nbsp;&nbsp;DATE|gxc:relationship/gx:attribution/gx:modified
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;TIME|(covered in `DATE` mapping above)
+&nbsp;&nbsp;REFN|n/a
+&nbsp;&nbsp;RIN|n/a
+&nbsp;&nbsp;CHAN|per-entry attribute: X-DC-modified (see the [GEDCOM X file format specification](https://github.com/FamilySearch/gedcomx/blob/master/specifications/file-format-specification.md))
 &nbsp;&nbsp;&lt;NOTE_STRUCTURE>|(see NOTE_STRUCTURE)
 &nbsp;&nbsp;&lt;SOURCE_CITATION>|(see SOURCE_CITATION)
 &nbsp;&nbsp;&lt;MULTIMEDIA_LINK>|(see MULTIMEDIA_LINK)
@@ -198,7 +195,7 @@ REPO|foaf:Organization
 &nbsp;&nbsp;&lt;NOTE_STRUCTURE>|(see NOTE_STRUCTURE)
 &nbsp;&nbsp;REFN|n/a
 &nbsp;&nbsp;RIN|n/a
-&nbsp;&nbsp;CHAN|per-entry attribute: DC-modified (see the [GEDCOM X file format specification](https://github.com/FamilySearch/gedcomx/blob/master/specifications/file-format-specification.md))
+&nbsp;&nbsp;CHAN|per-entry attribute: X-DC-modified (see the [GEDCOM X file format specification](https://github.com/FamilySearch/gedcomx/blob/master/specifications/file-format-specification.md))
 
 #### SOURCE_RECORD ####
 
@@ -249,7 +246,7 @@ SUBM|foaf:Person
 &nbsp;&nbsp;RFN|n/a
 &nbsp;&nbsp;RIN|n/a
 &nbsp;&nbsp;&lt;NOTE_STRUCTURE>|(see NOTE_STRUCTURE)
-&nbsp;&nbsp;CHAN|per-entry attribute: DC-modified (see the [GEDCOM X file format specification](https://github.com/FamilySearch/gedcomx/blob/master/specifications/file-format-specification.md))
+&nbsp;&nbsp;CHAN|per-entry attribute: X-DC-modified (see the [GEDCOM X file format specification](https://github.com/FamilySearch/gedcomx/blob/master/specifications/file-format-specification.md))
 
 ### Substructures ###
 
@@ -257,18 +254,18 @@ SUBM|foaf:Person
 
 Legacy GEDCOM|GEDCOM X
 -------------|--------
-ADDR|rdf:Description[type=contact:Address]/contact:street
-&nbsp;&nbsp;ADR1|rdf:Description[type=contact:Address]/contact:street2
-&nbsp;&nbsp;ADR2|rdf:Description[type=contact:Address]/contact:street3
-&nbsp;&nbsp;ADR3|rdf:Description[type=contact:Address]/contact:street3
-&nbsp;&nbsp;CITY|rdf:Description[type=contact:Address]/contact:city
-&nbsp;&nbsp;STAE|rdf:Description[type=contact:Address]/contact:stateOrProvince
-&nbsp;&nbsp;POST|rdf:Description[type=contact:Address]/contact:postalCode
-&nbsp;&nbsp;CTRY|rdf:Description[type=contact:Address]/contact:country
-PHON|foaf:phone
-EMAIL|foaf:mbox
-FAX|foaf:phone
-WWW|foaf:homepage
+ADDR|rdf:Description/contact:street
+&nbsp;&nbsp;ADR1|rdf:Description/contact:street2
+&nbsp;&nbsp;ADR2|rdf:Description/contact:street3
+&nbsp;&nbsp;ADR3|rdf:Description/contact:street3
+&nbsp;&nbsp;CITY|rdf:Description/contact:city
+&nbsp;&nbsp;STAE|rdf:Description/contact:stateOrProvince
+&nbsp;&nbsp;POST|rdf:Description/contact:postalCode
+&nbsp;&nbsp;CTRY|rdf:Description/contact:country
+PHON|rdf:Description/foaf:phone
+EMAIL|rdf:Description/foaf:mbox
+FAX|rdf:Description/foaf:phone
+WWW|rdf:Description/foaf:homepage
 
 #### ASSOCIATION_STRUCTURE ####
 
@@ -323,16 +320,16 @@ WIFE|gxc:relationship/gxc:person2
 
 Legacy GEDCOM|GEDCOM X
 -------------|--------
-ANUL|gxc:relationship[type=gx:Annulment]
-CENS|gxc:relationship[type=gx:Census]
-DIV|gxc:relationship[type=gx:Divorce]
-DIVF|gxc:relationship[type=gx:DivorceFiling]
-ENGA|gxc:relationship[type=gx:Engagement]
-MARB|gxc:relationship[type=gx:MarriageBanns]
-MARC|gxc:relationship[type=gx:MarriageContract]
-MARR|gxc:relationship[type=gx:Marriage]
-MARL|gxc:relationship[type=gx:MarriageLicense]
-RESI|gxc:relationship[type=gx:Residence]
+ANUL|gxc:relationship[type=gx:Couple]/gxc:fact[type=gx:Annulment]
+CENS|gxc:relationship[type=gx:Couple]/gxc:fact[type=gx:Census]
+DIV|gxc:relationship[type=gx:Couple]/gxc:fact[type=gx:Divorce]
+DIVF|gxc:relationship[type=gx:Couple]/gxc:fact[type=gx:DivorceFiling]
+ENGA|gxc:relationship[type=gx:Couple]/gxc:fact[type=gx:Engagement]
+MARB|gxc:relationship[type=gx:Couple]/gxc:fact[type=gx:MarriageBanns]
+MARC|gxc:relationship[type=gx:Couple]/gxc:fact[type=gx:MarriageContract]
+MARR|gxc:relationship[type=gx:Couple]/gxc:fact[type=gx:Marriage]
+MARL|gxc:relationship[type=gx:Couple]/gxc:fact[type=gx:MarriageLicense]
+RESI|gxc:relationship[type=gx:Couple]/gxc:fact[type=gx:Residence]
 
 #### INDIVIDUAL_ATTRIBUTE_STRUCTURE ####
 
@@ -358,7 +355,7 @@ FACT|gxc:fact[type=custom]/gxc:original
 Legacy GEDCOM|GEDCOM X
 -------------|--------
 &lt;EVENT_DETAIL>|(see EVENT_DETAIL)
-&nbsp;&nbsp;AGE|N/A todo:
+&nbsp;&nbsp;AGE|n/a todo:
 
 
 #### INDIVIDUAL_EVENT_STRUCTURE ####
