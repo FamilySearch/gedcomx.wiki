@@ -246,9 +246,8 @@ SUBM|foaf:Person
 &nbsp;&nbsp;WWW|foaf:Person/foaf:homepage
 &nbsp;&nbsp;&lt;MULTIMEDIA_LINK>|(see MULTIMEDIA_LINK)
 &nbsp;&nbsp;LANG|foaf:Person/dc:language
-&nbsp;&nbsp;RFN|foaf:Person/dc:identifier
-&nbsp;&nbsp;&nbsp;&nbsp;TYPE|foaf:Person/dc:identifier/gx:type
-&nbsp;&nbsp;RIN|foaf:Person/rdf:ID
+&nbsp;&nbsp;RFN|n/a
+&nbsp;&nbsp;RIN|n/a
 &nbsp;&nbsp;&lt;NOTE_STRUCTURE>|(see NOTE_STRUCTURE)
 &nbsp;&nbsp;CHAN|per-entry attribute: DC-modified (see the [GEDCOM X file format specification](https://github.com/FamilySearch/gedcomx/blob/master/specifications/file-format-specification.md))
 
