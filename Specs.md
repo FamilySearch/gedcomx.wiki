@@ -4,11 +4,11 @@ There are five distinct specifications that comprise GEDCOM X. Some specificatio
 build on others. The formal specifications are maintained in a version-controlled
 and access-controlled repository.
 
-# [The GEDCOM X Conceptual Model](https://github.com/FamilySearch/gedcomx/blob/master/specifications/conceptual-model-specification.md)
-# [The GEDCOM X XML Serialization Format](https://github.com/FamilySearch/gedcomx/blob/master/specifications/xml-format-specification.md)
-# [The GEDCOM X JSON Serialization Format](https://github.com/FamilySearch/gedcomx/blob/master/specifications/json-format-specification.md)
-# [The GEDCOM X Standard Header Set](https://github.com/FamilySearch/gedcomx/blob/master/specifications/standard-header-set-specification.md)
-# [The GEDCOM X File Format](https://github.com/FamilySearch/gedcomx/blob/master/specifications/file-format-specification.md)
+* [The GEDCOM X Conceptual Model](https://github.com/FamilySearch/gedcomx/blob/master/specifications/conceptual-model-specification.md)
+* [The GEDCOM X XML Serialization Format](https://github.com/FamilySearch/gedcomx/blob/master/specifications/xml-format-specification.md)
+* [The GEDCOM X JSON Serialization Format](https://github.com/FamilySearch/gedcomx/blob/master/specifications/json-format-specification.md)
+* [The GEDCOM X Standard Header Set](https://github.com/FamilySearch/gedcomx/blob/master/specifications/standard-header-set-specification.md)
+* [The GEDCOM X File Format](https://github.com/FamilySearch/gedcomx/blob/master/specifications/file-format-specification.md)
 
 ## The GEDCOM X Conceptual Model
 
@@ -21,6 +21,10 @@ relationships, and sources.
   <a href="https://github.com/FamilySearch/gedcomx/blob/master/specifications/conceptual-model-specification.md">The GEDCOM X Conceptual Model</a>
 </div>
 
+&nbsp;
+
+-------------------------------
+
 ## The GEDCOM X XML Serialization Format
 
 The GEDCOM X XML Serialization Format is a specification that defines the way that
@@ -31,6 +35,10 @@ the GEDCOM X conceptual model is serialized to and deserialized from
   <a href="https://github.com/FamilySearch/gedcomx/blob/master/specifications/xml-format-specification.md">The GEDCOM X XML Format</a>
 </div>
 
+&nbsp;
+
+-------------------------------
+
 ## The GEDCOM X JSON Serialization Format
 
 The GEDCOM X JSON Serialization Format is a specification that defines the way that
@@ -40,6 +48,10 @@ the GEDCOM X conceptual model is serialized to and deserialized from
 <div class="get-started column span-20 first last">
   <a href="https://github.com/FamilySearch/gedcomx/blob/master/specifications/json-format-specification.md">The GEDCOM X JSON Format</a>
 </div>
+
+&nbsp;
+
+-------------------------------
 
 ## The GEDCOM X Standard Header Set
 
@@ -60,6 +72,10 @@ recognized for genealogical resources and the mechanism for providing that metad
   <a href="https://github.com/FamilySearch/gedcomx/blob/master/specifications/standard-header-set-specification.md">The GEDCOM X Standard Header Set</a>
 </div>
 
+&nbsp;
+
+-------------------------------
+
 ## The GEDCOM X File Format
 
 A GEDCOM X file is a bundle of digital genealogical resources. Resources reference other resources,
@@ -74,3 +90,7 @@ bundled in the same file or are located external to the file, such as in an onli
 <div class="get-started column span-20 first last">
   <a href="https://github.com/FamilySearch/gedcomx/blob/master/specifications/file-format-specification.md">The GEDCOM X File Format</a>
 </div>
+
+&nbsp;
+
+-------------------------------
