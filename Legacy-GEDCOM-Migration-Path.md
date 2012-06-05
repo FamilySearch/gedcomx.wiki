@@ -240,15 +240,17 @@ Legacy GEDCOM|GEDCOM X
 SUBM|foaf:Person
 &nbsp;&nbsp;NAME|foaf:Person/foaf:name
 &nbsp;&nbsp;ADDR|foaf:Person/contact:address
+&nbsp;&nbsp;PHON|foaf:Person/foaf:phone
+&nbsp;&nbsp;EMAIL|foaf:Person/foaf:mbox
+&nbsp;&nbsp;FAX|foaf:Person/foaf:phone
+&nbsp;&nbsp;WWW|foaf:Person/foaf:homepage
 &nbsp;&nbsp;&lt;MULTIMEDIA_LINK>|(see MULTIMEDIA_LINK)
 &nbsp;&nbsp;LANG|foaf:Person/dc:language
 &nbsp;&nbsp;RFN|foaf:Person/dc:identifier
 &nbsp;&nbsp;&nbsp;&nbsp;TYPE|foaf:Person/dc:identifier/gx:type
 &nbsp;&nbsp;RIN|foaf:Person/rdf:ID
-&nbsp;&nbsp;CHAN|rdf:Description
-&nbsp;&nbsp;&nbsp;&nbsp;DATE|rdf:Description/dc:modified
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;TIME|(covered in `DATE` mapping above)
 &nbsp;&nbsp;&lt;NOTE_STRUCTURE>|(see NOTE_STRUCTURE)
+&nbsp;&nbsp;CHAN|per-entry attribute: DC-modified (see the [GEDCOM X file format specification](https://github.com/FamilySearch/gedcomx/blob/master/specifications/file-format-specification.md))
 
 ### Substructures ###
 
