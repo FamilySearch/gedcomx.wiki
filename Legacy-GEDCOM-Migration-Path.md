@@ -63,31 +63,31 @@ to the way the structures are defined in the spec.
 
 Legacy GEDCOM|GEDCOM X
 -------------|--------
-HEAD|rdf:Description[type=dctype:Dataset]
-&nbsp;&nbsp;SOUR|rdf:Description[type=dctype:Dataset]/dc:source[rdf:resource->rdf:Description]
-&nbsp;&nbsp;&nbsp;&nbsp;VERS|rdf:Description[type=foaf:Agent]/dc:hasVersion
-&nbsp;&nbsp;&nbsp;&nbsp;NAME|rdf:Description[type=foaf:Agent]/dc:title
-&nbsp;&nbsp;&nbsp;&nbsp;CORP|rdf:Description[type=foaf:Agent]/dc:creator[rdf:resource->foaf:Organization]
-&nbsp;&nbsp;&nbsp;&nbsp;DATA|rdf:Description[type=foaf:Agent]/dc:source[rdf:resource->rdf:Description]
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;DATE|rdf:Description/dc:issued
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;COPR|rdf:Description/dc:rights
-&nbsp;&nbsp;DEST|rdf:Description[type=dctype:Dataset]/dc:source[rdf:resource->rdf:Description]
-&nbsp;&nbsp;DATE|rdf:Description[type=dctype:Dataset]/dc:created
+HEAD|main attributes (see the [GEDCOM X file format specification](https://github.com/FamilySearch/gedcomx/blob/master/specifications/file-format-specification.md))
+&nbsp;&nbsp;SOUR|main attribute: User-Agent
+&nbsp;&nbsp;&nbsp;&nbsp;VERS|main attribute: User-Agent
+&nbsp;&nbsp;&nbsp;&nbsp;NAME|main attribute: User-Agent
+&nbsp;&nbsp;&nbsp;&nbsp;CORP|main attribute: User-Agent
+&nbsp;&nbsp;&nbsp;&nbsp;DATA|main attribute: User-Agent
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;DATE|main attribute: User-Agent
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;COPR|main attribute: User-Agent
+&nbsp;&nbsp;DEST| n/a
+&nbsp;&nbsp;DATE| main attribute: X-DC-dateSubmitted
 &nbsp;&nbsp;&nbsp;&nbsp;TIME|(covered in `DATE` mapping above)
-&nbsp;&nbsp;SUBM|rdf:Description[type=dctype:Dataset]/dc:contributor[rdf:resource->foaf:Agent]
-&nbsp;&nbsp;SUBN|rdf:Description[type=dctype:Dataset]/dc:isPartOf[rdf:resource->dctype:Collection]
-&nbsp;&nbsp;FILE|rdf:Description[type=dctype:Dataset]/dc:identifier
-&nbsp;&nbsp;COPR|rdf:Description[type=dctype:Dataset]/dc:rights
-&nbsp;&nbsp;GEDC|rdf:Description[type=dctype:Dataset]/rdfs:isDefinedBy[rdf:resource->rdf:Description]
-&nbsp;&nbsp;&nbsp;&nbsp;VERS|rdf:Description/dc:hasVersion
-&nbsp;&nbsp;&nbsp;&nbsp;FORM|rdf:Description/dc:identifier
-&nbsp;&nbsp;CHAR|n/a
-&nbsp;&nbsp;&nbsp;&nbsp;VERS|n/a
-&nbsp;&nbsp;LANG|rdf:Description[type=dctype:Dataset]/dc:language
-&nbsp;&nbsp;PLAC|rdf:Description[type=dctype:Dataset]/dc:spatial
-&nbsp;&nbsp;&nbsp;&nbsp;FORM|(covered in `PLAC` mapping above)
-&nbsp;&nbsp;&nbsp;&nbsp;FORM|(covered in `PLAC` mapping above)
-&nbsp;&nbsp;NOTE|rdf:Description[type=dctype:Dataset]/dc:description
+&nbsp;&nbsp;SUBM| main attribute: X-DC-creator
+&nbsp;&nbsp;SUBN| n/a
+&nbsp;&nbsp;FILE| main attribute: X-DC-identifier
+&nbsp;&nbsp;COPR| main attribute: X-DC-rights
+&nbsp;&nbsp;GEDC| main attribute: X-DC-conformsTo OR X-DC-requires
+&nbsp;&nbsp;&nbsp;&nbsp;VERS|main attribute: X-DC-conformsTo OR X-DC-requires
+&nbsp;&nbsp;&nbsp;&nbsp;FORM|main attribute: X-DC-conformsTo OR X-DC-requires
+&nbsp;&nbsp;CHAR| main attribute: Content-Encoding
+&nbsp;&nbsp;&nbsp;&nbsp;VERS| main attribute: Content-Encoding
+&nbsp;&nbsp;LANG| main attribute: Content-Language
+&nbsp;&nbsp;PLAC| main attribute: X-DC-spatial
+&nbsp;&nbsp;&nbsp;&nbsp;FORM| main attribute: X-DC-spatial
+&nbsp;&nbsp;&nbsp;&nbsp;FORM| main attribute: X-DC-spatial
+&nbsp;&nbsp;NOTE| main attribute: X-DC-description
 
 #### RECORD ####
 
