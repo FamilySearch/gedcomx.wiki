@@ -188,20 +188,17 @@ NOTE | gx:note
 
 Legacy GEDCOM|GEDCOM X
 -------------|--------
-REPO|rdf:Description
-&nbsp;&nbsp;NAME|foaf:Organization
+REPO|foaf:Organization
+&nbsp;&nbsp;NAME|foaf:Organization/foaf:name
 &nbsp;&nbsp;ADDR|foaf:Organization/contact:address
 &nbsp;&nbsp;PHON|foaf:Organization/foaf:phone
 &nbsp;&nbsp;EMAIL|foaf:Organization/foaf:mbox
 &nbsp;&nbsp;FAX|foaf:Organization/foaf:phone
 &nbsp;&nbsp;WWW|foaf:Organization/foaf:homepage
-&nbsp;&nbsp;&nbsp;&nbsp;REFN|foaf:Organization/dc:identifier
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;TYPE|foaf:Organization/dc:identifier/gx:type
-&nbsp;&nbsp;&nbsp;&nbsp;RIN|foaf:Organization/rdf:ID
-&nbsp;&nbsp;CHAN|rdf:Description
-&nbsp;&nbsp;&nbsp;&nbsp;DATE|rdf:Description/dc:modified
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;TIME|(covered in `DATE` mapping above)
 &nbsp;&nbsp;&lt;NOTE_STRUCTURE>|(see NOTE_STRUCTURE)
+&nbsp;&nbsp;REFN|n/a
+&nbsp;&nbsp;RIN|n/a
+&nbsp;&nbsp;CHAN|rdf:Description
 
 #### SOURCE_RECORD ####
 
