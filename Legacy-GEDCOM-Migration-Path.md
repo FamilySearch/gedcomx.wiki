@@ -202,21 +202,21 @@ REPO|foaf:Organization
 Legacy GEDCOM|GEDCOM X
 -------------|--------
 SOUR|rdf:Description
-&nbsp;&nbsp;DATA|rdf:Description/rdf:about->rdf:Description
-&nbsp;&nbsp;&nbsp;&nbsp;EVEN|rdf:Description/gx:recordType
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;DATE|rdf:Description/dc:temporal
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;PLAC|rdf:Description/dc:spatial
-&nbsp;&nbsp;&nbsp;&nbsp;AGNC|rdf:Description/dc:publisher
+&nbsp;&nbsp;DATA|rdf:Description[@rdf:ID="1"]/rdf:about->rdf:Description[@rdf:ID="2"]
+&nbsp;&nbsp;&nbsp;&nbsp;EVEN|rdf:Description[@rdf:ID="2"]/gx:recordType
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;DATE|rdf:Description[@rdf:ID="2"]/dc:temporal
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;PLAC|rdf:Description[@rdf:ID="2"]/dc:spatial
+&nbsp;&nbsp;&nbsp;&nbsp;AGNC|rdf:Description[@rdf:ID="2"]/dc:publisher
 &nbsp;&nbsp;&nbsp;&nbsp;&lt;NOTE_STRUCTURE>|(see NOTE_STRUCTURE)
-&nbsp;&nbsp;AUTH|rdf:Description/dc:creator
-&nbsp;&nbsp;TITL|rdf:Description/dc:title
-&nbsp;&nbsp;ABBR|rdf:Description/dc:alternative
-&nbsp;&nbsp;PUBL|rdf:Description/dc:description
+&nbsp;&nbsp;AUTH|rdf:Description[@rdf:ID="1"]/dc:creator
+&nbsp;&nbsp;TITL|rdf:Description[@rdf:ID="1"]/dc:title
+&nbsp;&nbsp;ABBR|rdf:Description[@rdf:ID="1"]/dc:alternative
+&nbsp;&nbsp;PUBL|rdf:Description[@rdf:ID="1"]/dc:description
 &nbsp;&nbsp;TEXT|todo
-&nbsp;&nbsp;REPO|rdf:Description/dc:isPartOf
+&nbsp;&nbsp;REPO|rdf:Description[@rdf:ID="1"]/dc:isPartOf
 &nbsp;&nbsp;&nbsp;&nbsp;&lt;NOTE_STRUCTURE>|(see NOTE_STRUCTURE)
-&nbsp;&nbsp;&nbsp;&nbsp;CALN|rdf:Description/dc:identifier
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;MEDI|rdf:Description/rdf:type
+&nbsp;&nbsp;&nbsp;&nbsp;CALN|rdf:Description[@rdf:ID="1"]/dc:identifier
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;MEDI|rdf:Description[@rdf:ID="1"]/rdf:type
 &nbsp;&nbsp;REFN|n/a
 &nbsp;&nbsp;RIN|n/a
 &nbsp;&nbsp;CHAN|rdf:Description
