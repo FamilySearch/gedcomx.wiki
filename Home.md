@@ -61,6 +61,8 @@ To read the documentation on the GEDCOM X domain and its different models, try s
 
 To consider how to migrate to the new standard, start at [[Migration Paths]].
 
+If you've got a question that starts with "How does GEDCOM X handle...", try browsing through the [[Recipe Book]].
+
 The Formal Specs
 ----------------
 

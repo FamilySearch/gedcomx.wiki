@@ -38,11 +38,12 @@ Got a question? Try [searching the issues database](https://github.com/FamilySea
 But don't be shy if your question still isn't answered! We recommend that you put your question in the form of an issue and submit it
 so we can discuss it. For example, if you've got a question about something regarding source references, create a new issue
 entitled "clarify source references regarding ..." and put a statement about what needs to be clarified in the description.
-there is always room for another [[recipe request|Recipe Book]]. Or if it's a technical question, consider submitting
-it to [stackoverflow using tag "gedcomx"](http://stackoverflow.com/questions/tagged/gedcomx) or tweet at "#gedcomx".
+There is always room for another [[recipe request|Recipe Book]]. Or if it's a technical question, consider submitting
+it to [stackoverflow using tag "gedcomx"](http://stackoverflow.com/questions/tagged/gedcomx).
 
-We don't have a mailing list. At least, not yet. We just haven't needed one. If you feel like you'd like to take a stab
-at convincing us that we need one, leave your comment on [issue #42](https://github.com/FamilySearch/gedcomx/issues/42)
+We don't have a mailing list. Yet. If you feel like you'd like to take a stab
+at convincing us that we need one, leave your comment on
+[issue #42](https://github.com/FamilySearch/gedcomx/issues/42)
 
 GEDCOM X Development Platform
 -----------------------------
