@@ -13,3 +13,4 @@ Mikkel Eide Eriksen | n/a | [mikkelee](https://github.com/mikkelee) | Been worki
 Kent Schaeffer | n/a | [silentkent](https://github.com/silentkent) | User/beta tester of archaic GEDCOM and PAF file formats.
 Scott Miskiv | n/a | [rc126mt](https://github.com/rc126mt) | Developer in the Data Warehouse metadata tools space in the past, and with GEDCOM (my own projects) and see real value in this approach!
 Tim Powys-Lybbe | n/a | [TimPL](https://github.com/TimPL) | Enthusiast for Open GEDCOM.
+Louis Kessler | beholdgenealogy.com | [lkessler](https://github.com/lkessler) | Developer of [Behold](https://www.beholdgenealogy.com) and [GenSoftReviews](https://www.gensoftreviews.com)
