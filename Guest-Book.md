@@ -9,3 +9,8 @@ Neal McBurnett | Gramps user | [nealmcb](https://github.com/nealmcb) | I've been
 Joe Everett | Ancestry.com | [jbeverett](https://github.com/jbeverett) | I'm surprised there are not more participants at this stage.
 [John Ralls](https://plus.google.com/107652260338546615938/about) | [Gramps](http://www.gramps-project.org) Mac Maintainer | [jralls](https://github.com/jralls) | Good to see that FamilySearch has reconsidered abandoning GEDCOM.
 Luther Tychonievich | | [luther](https://github.com/luther) | 
+Mikkel Eide Eriksen | n/a | [mikkelee](https://github.com/mikkelee) | Been working on/off on an [Objective-C library](https://github.com/mikkelee/Gedcom-Framework) but GEDCOM's shortcomings and idiosyncracies make it time-consuming
+Kent Schaeffer | n/a | [silentkent](https://github.com/silentkent) | User/beta tester of archaic GEDCOM and PAF file formats.
+Scott Miskiv | n/a | [rc126mt](https://github.com/rc126mt) | Developer in the Data Warehouse metadata tools space in the past, and with GEDCOM (my own projects) and see real value in this approach!
+Tim Powys-Lybbe | n/a | [TimPL](https://github.com/TimPL) | Enthusiast for Open GEDCOM.
+Louis Kessler | beholdgenealogy.com | [lkessler](https://github.com/lkessler) | Developer of [Behold](https://www.beholdgenealogy.com) and [GenSoftReviews](https://www.gensoftreviews.com)

@@ -1,80 +1,51 @@
-Introduction
-------------
+GEDCOM X defines an open data model and an open serialization format for exchanging the components of the genealogical proof standard.
 
-Genealogy work is complicated. Fortunately, we have computers to help us manage complex work. But that puts a significant
-responsibility on software developers to create the right tools to get the job done well.
+The following is a snippet of [Mark Tucker](http://www.thinkgenealogy.com/)'s Genealogy Research Process Map, used
+with permission. Click on the image to download the full map with text, or download it directly from
+[thinkgenealogy.com](http://www.thinkgenealogy.com/map/):
 
-In the past, genealogical software was primarily used to manage somebody's conclusions about their genealogy. In order to
-share those conclusions with their family or to transport their conclusions to a new computer, the conclusions had to be
-saved to a disk. GEDCOM was the name of the standard way to save those files to disk.
+<div><a href="http://www.thinkgenealogy.com/wp-content/uploads/Genealogy%20Research%20Map%20v2.pdf"><img src="genealogical_research_process.png" width="740" alt="Research Process Map"></a></div>
 
-The world has shifted. Computers are being used much more broadly across all aspects of the genealogical research process.
-With the arrival of the Internet and the World Wide Web, genealogists are using computers to:
+The intent of GEDCOM X is to define a standard for modeling and exchanging the components of the research process that comprise
+the [genealogical proof standard](http://www.bcgcertification.org/resources/standard.html):
 
-* Make records available online as digital artifacts
-* Extract and annotate online artifacts so as to make them searchable
-* Search for records and other genealogical information
-* Make conclusions based on sound evidence found in records
-* Support conclusions by accurately citing the sources of the evidence
-* Identify contradictory evidence and alternate theories
-* Share and collaborate on genealogy work
+* Search Reliable Sources
+* Cite Each Source
+* Analyze Sources, Information, and Evidence
+* Resolve Conflicts
+* Make a Soundly-Reasoned Conclusion
 
-GEDCOM X is the industry standard for facilitating these activities.
+(Note that a model for defining research goals is not currently within the scope of the core GEDCOM X project, but it might
+be a good candidate for a future [[GEDCOM X extension|Extensions]].)
 
-The Conceptual Model
---------------------
+### Search Reliable Sources ###
 
-<img src="gedcomx_conceptual_model.png" width="740" alt="GEDCOM X Conceptual Model"/>
+Since many sources (especially original sources) don't have a digital form, GEDCOM X defines a standard way to _describe_ sources. GEDCOM X
+also provides for the means to exchange sources that _do_ have a digital form such as digital images.
 
-Consider the depiction above, illustrating how GEDCOM X can be used to facilitate genealogy work.
+For more information about describing sources, see [[Source Metadata Model]].
 
-### Sources and Records ###
+### Cite Each Source ###
 
-Information on an ancestor can be gathered from multiple sources. The depiction above shows three (of the many) possibilities:
-a book, a photo, and a census. Note the important distinction between the real, physical manifestation of the sources
-and their digital representation. The GEDCOM X domain refers to the former as _physical artifacts_ and the latter as
-_digital artifacts_.
+GEDCOM X defines the mechanism for referencing sources and their associated descriptions. For more information, see "Source References" in
+the [[Developers Guide]].
 
-Both physical artifacts and digital artifacts can be cited as sources for genealogical data. And sources can, in turn, cite
-other sources as the "source of the source". A [JPEG](http://en.wikipedia.org/wiki/Jpeg) image of a birth certificate, for example,
-can cite the certificate itself (the physical artifact) as its source. The concept of the "source of the source" is important to
-measuring the validity and accuracy of genealogical data.
+### Analyze Sources, Information, and Evidence ###
 
-GEDCOMX specifies a model for describing a source in terms of its _metadata_ and for transcribing the _contents_ of the source.
+GEDCOM X defines the standard data elements that are used to model the analysis and correlation of collected information. As data is collected
+and interpreted, it is organized into logical structures that correspond to concepts such as persons, relationships, and events. These
+data structures are defined as part of the GEDCOM X [[Conclusion Model]].
 
-The _metadata_ of the source is data "about" the source. Metadata includes things like the title, publisher, publication date, author,
-and (especially important to genealogical research) the bibliographic citation for the source. GEDCOM X uses the terms defined by the
-[[Dublin Core Metadata Initiative|http://dublincore.org/]] to define standard source metadata.
+### Resolve Conflicts ###
 
-The process of making the _contents_ of the source available is called _extraction_. For example, if the source is a census that lists
-a John Smith born January 1, 1880 then the result of _extracting_ the source will be a piece of structured digital data called a _record_
-that specifies a _persona_ with a name "John Smith" and a birth fact with "January 1, 1880" as the text of the date.  Technically, the
-_record_ is also data "about" the source (and hence can be considered source "metadata") but it's useful to distinguish it as a special
-case because it is separate from the Dublin Core terms and has particular significance to genealogical applications.
+GEDCOM X defines data elements and types that are used in the process and to capture the results of resolving conflicts. This includes a
+controlled vocabulary for stating a contributor's confidence level and notes that be attached to the data. For more information about these
+concepts, see the [[Developers Guide]].
 
-The brown elements in the illustration above represent the record data.
+### Make a Soundly-Reasoned Conclusion ###
 
-### Conclusions ###
-
-Genealogical conclusions should be based on sound evidence supported by properly cited sources. The source _metadata_ can be
-used to properly cite the evidence for conclusion data and to support the genealogical proof standard. The _record_ data can be 
-used to supply conclusion data and to measure its validity. The conclusion data is represented in blue above.
-
-Models and Profiles
--------------------
-
-GEDCOM X is neatly partitioned in such a way so as to allow developers to easily use the pieces they need without
-having to swallow the entirety of the specification. The data is divided into different [[Data Models]] that define the genealogical data types
-and their properties.
-
-But the GEDCOM X specification defines not only the _data models_ used to describe genealogical data, but it also
-defines a set of APIs that describe standard operations on genealogical resources. The API specifications
-are divided into different [[Application Profiles]] that are intended to address specific sets of
-well-defined requirements and use cases.
-
-To read about the different GEDCOM X data models, [[see the data model documentation|Data Models]].
-
-To read about the application profiles, [[try starting with the developer's guide|RS Developers Guide]].
+Every piece of evidence modeled by GEDCOM X defines an `attribution` property that supplies the contributor of the information and the proof
+statement that was provided by the contributor of the information. For more information about these concepts, see the [[Developers Guide]].
 
 Getting Started
 ---------------
@@ -84,6 +55,23 @@ in the project. If you'd rather not go through a tour, the [[Community]] page pr
 
 To learn how to produce and consume GEDCOM X from your application, take a look at the [[Developers Guide]].
 
+Some of you may actually enjoy reading formal specifications. If this is you, [[click here for the specs|Specs]].
+
 To read the documentation on the GEDCOM X domain and its different models, try starting at [[Data Models]].
 
 To consider how to migrate to the new standard, start at [[Migration Paths]].
+
+If you've got a question that starts with "How does GEDCOM X handle...", try browsing through the [[Recipe Book]].
+
+The Formal Specs
+----------------
+
+There are five distinct specifications that comprise GEDCOM X. Some specifications
+build on others. The formal specifications are maintained in a version-controlled
+and access-controlled repository. For more information see [[Specs]].
+
+* [The GEDCOM X Conceptual Model](https://github.com/FamilySearch/gedcomx/blob/master/specifications/conceptual-model-specification.md)
+* [The GEDCOM X XML Serialization Format](https://github.com/FamilySearch/gedcomx/blob/master/specifications/xml-format-specification.md)
+* [The GEDCOM X JSON Serialization Format](https://github.com/FamilySearch/gedcomx/blob/master/specifications/json-format-specification.md)
+* [The GEDCOM X Standard Header Set](https://github.com/FamilySearch/gedcomx/blob/master/specifications/standard-header-set-specification.md)
+* [The GEDCOM X File Format](https://github.com/FamilySearch/gedcomx/blob/master/specifications/file-format-specification.md)

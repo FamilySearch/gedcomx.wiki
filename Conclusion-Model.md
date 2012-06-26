@@ -1,13 +1,15 @@
+### Quick Links ###
+
 * [[General Developers Guide|Developers Guide]]
-* [Conclusion Model Elements and Types](http://www.gedcomx.org/model/gxc.html)
+* [Conclusion Model Elements and Types](http://www.gedcomx.org/gxc.html)
 * [[Code]]
 
 Introduction
 ------------
 
-The GEDCOM X conclusion model provides the data structures that are used for making genealogical conclusions. One of the
-most common uses of the conclusion model is to build a pedigree. The GEDCOM X conclusion model is designed to encourage
-sound conclusions based on strong evidence.
+The GEDCOM X conclusion model provides the data structures that are used to model genealogical conclusions.
+Sound conclusions include the evidence that was gathered from the relevant information and a record of the analysis that was done
+to arrive at the conclusion.
 
 #### Open Issues ####
 
@@ -24,15 +26,15 @@ To see it closer, click on the image.
 The Entities
 ------------
 
-The basic building blocks of the the conclusion model are the _person_ and the _relationships_ that link persons. Persons
-and relationships consist of conclusions. Examples of conclusions are names, facts, and gender. For details about the
-structure of person and to see an example of the person in XML and JSON, see the [Person Data Type](http://www.gedcomx.org/model/gxc_Person.html).
-Likewise for [relationship](http://www.gedcomx.org/model/gxc_Relationship.html).
+The basic building blocks of the the conclusion model are the _person_ and the _relationships_ that connect persons. Persons
+and relationships are made up of other conclusions like names, facts, and genders. For details about the
+structure of person and to see an example of the person in XML and JSON, see the [Person Data Type](http://www.gedcomx.org/gxc_Person.html).
+Likewise for [relationship](http://www.gedcomx.org/gxc_Relationship.html).
 
 Source References
 -----------------
 
 Conclusions should be supported by strong evidence. Persons and relationships link to sources via
-[resource references](http://www.gedcomx.org/model/rdf_ResourceReference.html). For more information on data references, see the
+[source references](http://www.gedcomx.org/gxc_SourceReference.html). For more information on data references, see the
 [[general developers guide|Developers Guide]].
 

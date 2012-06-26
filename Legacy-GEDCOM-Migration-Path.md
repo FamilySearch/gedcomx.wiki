@@ -31,8 +31,8 @@ Lineage-Linked Data
 -------------------
 
 The legacy GEDCOM specification defines a model and structure for representing "lineage-linked" data. It is recommended
-that legacy GEDCOM lineage-linked data be migrated to the [[Conclusion Model]] and, as needed, to the [[Metadata Model]].
-To learn more about how the associations between data defined by the [[Metadata Model]] and data defined by the
+that legacy GEDCOM lineage-linked data be migrated to the [[Conclusion Model]] and, as needed, to the [[Source Metadata Model]].
+To learn more about how the associations between data defined by the [[Source Metadata Model]] and data defined by the
 [[Conclusion Model]], see the [[Developers Guide]] and [[RDF Integration]].
 
 The migration path is defined by using a table to map from legacy GEDCOM structures to GEDCOM X structures. Since
@@ -63,31 +63,31 @@ to the way the structures are defined in the spec.
 
 Legacy GEDCOM|GEDCOM X
 -------------|--------
-HEAD|rdf:Description[type=dctype:Dataset]
-&nbsp;&nbsp;SOUR|rdf:Description[type=dctype:Dataset]/dc:source[rdf:resource->rdf:Description]
-&nbsp;&nbsp;&nbsp;&nbsp;VERS|rdf:Description[type=foaf:Agent]/dc:hasVersion
-&nbsp;&nbsp;&nbsp;&nbsp;NAME|rdf:Description[type=foaf:Agent]/dc:title
-&nbsp;&nbsp;&nbsp;&nbsp;CORP|rdf:Description[type=foaf:Agent]/dc:creator[rdf:resource->foaf:Organization]
-&nbsp;&nbsp;&nbsp;&nbsp;DATA|rdf:Description[type=foaf:Agent]/dc:source[rdf:resource->rdf:Description]
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;DATE|rdf:Description/dc:issued
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;COPR|rdf:Description/dc:rights
-&nbsp;&nbsp;DEST|rdf:Description[type=dctype:Dataset]/dc:source[rdf:resource->rdf:Description]
-&nbsp;&nbsp;DATE|rdf:Description[type=dctype:Dataset]/dc:created
+HEAD|main attributes (see the [GEDCOM X file format specification](https://github.com/FamilySearch/gedcomx/blob/master/specifications/file-format-specification.md))
+&nbsp;&nbsp;SOUR|main attribute: User-Agent
+&nbsp;&nbsp;&nbsp;&nbsp;VERS|main attribute: User-Agent
+&nbsp;&nbsp;&nbsp;&nbsp;NAME|main attribute: User-Agent
+&nbsp;&nbsp;&nbsp;&nbsp;CORP|main attribute: User-Agent
+&nbsp;&nbsp;&nbsp;&nbsp;DATA|main attribute: User-Agent
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;DATE|main attribute: User-Agent
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;COPR|main attribute: User-Agent
+&nbsp;&nbsp;DEST| n/a
+&nbsp;&nbsp;DATE| main attribute: X-DC-dateSubmitted
 &nbsp;&nbsp;&nbsp;&nbsp;TIME|(covered in `DATE` mapping above)
-&nbsp;&nbsp;SUBM|rdf:Description[type=dctype:Dataset]/dc:contributor[rdf:resource->foaf:Agent]
-&nbsp;&nbsp;SUBN|rdf:Description[type=dctype:Dataset]/dc:isPartOf[rdf:resource->dctype:Collection]
-&nbsp;&nbsp;FILE|rdf:Description[type=dctype:Dataset]/dc:identifier
-&nbsp;&nbsp;COPR|rdf:Description[type=dctype:Dataset]/dc:rights
-&nbsp;&nbsp;GEDC|rdf:Description[type=dctype:Dataset]/rdfs:isDefinedBy[rdf:resource->rdf:Description]
-&nbsp;&nbsp;&nbsp;&nbsp;VERS|rdf:Description/dc:hasVersion
-&nbsp;&nbsp;&nbsp;&nbsp;FORM|rdf:Description/dc:identifier
-&nbsp;&nbsp;CHAR|n/a
-&nbsp;&nbsp;&nbsp;&nbsp;VERS|n/a
-&nbsp;&nbsp;LANG|rdf:Description[type=dctype:Dataset]/dc:language
-&nbsp;&nbsp;PLAC|rdf:Description[type=dctype:Dataset]/dc:spatial
-&nbsp;&nbsp;&nbsp;&nbsp;FORM|(covered in `PLAC` mapping above)
-&nbsp;&nbsp;&nbsp;&nbsp;FORM|(covered in `PLAC` mapping above)
-&nbsp;&nbsp;NOTE|rdf:Description[type=dctype:Dataset]/dc:description
+&nbsp;&nbsp;SUBM| main attribute: X-DC-creator
+&nbsp;&nbsp;SUBN| n/a
+&nbsp;&nbsp;FILE| main attribute: X-DC-identifier
+&nbsp;&nbsp;COPR| main attribute: X-DC-rights
+&nbsp;&nbsp;GEDC| main attribute: X-DC-conformsTo OR X-DC-requires
+&nbsp;&nbsp;&nbsp;&nbsp;VERS|main attribute: X-DC-conformsTo OR X-DC-requires
+&nbsp;&nbsp;&nbsp;&nbsp;FORM|main attribute: X-DC-conformsTo OR X-DC-requires
+&nbsp;&nbsp;CHAR| main attribute: Content-Encoding
+&nbsp;&nbsp;&nbsp;&nbsp;VERS| main attribute: Content-Encoding
+&nbsp;&nbsp;LANG| main attribute: Content-Language
+&nbsp;&nbsp;PLAC| main attribute: X-DC-spatial
+&nbsp;&nbsp;&nbsp;&nbsp;FORM| main attribute: X-DC-spatial
+&nbsp;&nbsp;&nbsp;&nbsp;FORM| main attribute: X-DC-spatial
+&nbsp;&nbsp;NOTE| main attribute: X-DC-description
 
 #### RECORD ####
 
@@ -104,15 +104,12 @@ FAM| (the family is expressed by a set of relationships)
 &nbsp;&nbsp;HUSB|gxc:relationship[type=gx:Couple]/gxc:person1
 &nbsp;&nbsp;WIFE|gxc:relationship[type=gx:Couple]/gxc:person2
 &nbsp;&nbsp;CHIL|gxc:relationship[type=gx:ParentChild]/gxc:person2
-&nbsp;&nbsp;NCHI| n/a todo:
+&nbsp;&nbsp;NCHI|gxc:relationship[type=gx:Couple]/gxc:fact[type=gx:CountOfChildren]/gxc:original
 &nbsp;&nbsp;SUBM|gxc:relationship/gx:attribution/gx:contributor[rdf:resource->foaf:Agent]
 &nbsp;&nbsp;&lt;LDS_SPOUSE_SEALING>| n/a (LDS ordinances are not expressed by the GEDCOM X model, but are expressed by a proprietary model defined by FamilySearch.)
-&nbsp;&nbsp;REFN|gxc:relationship/gx:alternateId
-&nbsp;&nbsp;&nbsp;&nbsp;TYPE|gxc:relationship/gx:alternateId/gx:type
-&nbsp;&nbsp;RIN|gxc:relationship/rdf:ID
-&nbsp;&nbsp;CHAN|gxc:relationship/gx:attribution
-&nbsp;&nbsp;&nbsp;&nbsp;DATE|gxc:relationship/gx:attribution/gx:modified
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;TIME|(covered in `DATE` mapping above)
+&nbsp;&nbsp;REFN|n/a
+&nbsp;&nbsp;RIN|n/a
+&nbsp;&nbsp;CHAN|per-entry attribute: X-DC-modified (see the [GEDCOM X file format specification](https://github.com/FamilySearch/gedcomx/blob/master/specifications/file-format-specification.md))
 &nbsp;&nbsp;&lt;NOTE_STRUCTURE>|(see NOTE_STRUCTURE)
 &nbsp;&nbsp;&lt;SOURCE_CITATION>|(see SOURCE_CITATION)
 &nbsp;&nbsp;&lt;MULTIMEDIA_LINK>|(see MULTIMEDIA_LINK)
@@ -188,45 +185,41 @@ NOTE | gx:note
 
 Legacy GEDCOM|GEDCOM X
 -------------|--------
-REPO|rdf:Description
-&nbsp;&nbsp;NAME|foaf:Organization
+REPO|foaf:Organization
+&nbsp;&nbsp;NAME|foaf:Organization/foaf:name
 &nbsp;&nbsp;ADDR|foaf:Organization/contact:address
 &nbsp;&nbsp;PHON|foaf:Organization/foaf:phone
 &nbsp;&nbsp;EMAIL|foaf:Organization/foaf:mbox
 &nbsp;&nbsp;FAX|foaf:Organization/foaf:phone
 &nbsp;&nbsp;WWW|foaf:Organization/foaf:homepage
-&nbsp;&nbsp;&nbsp;&nbsp;REFN|foaf:Organization/dc:identifier
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;TYPE|foaf:Organization/dc:identifier/gx:type
-&nbsp;&nbsp;&nbsp;&nbsp;RIN|foaf:Organization/rdf:ID
-&nbsp;&nbsp;CHAN|rdf:Description
-&nbsp;&nbsp;&nbsp;&nbsp;DATE|rdf:Description/dc:modified
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;TIME|(covered in `DATE` mapping above)
 &nbsp;&nbsp;&lt;NOTE_STRUCTURE>|(see NOTE_STRUCTURE)
+&nbsp;&nbsp;REFN|n/a
+&nbsp;&nbsp;RIN|n/a
+&nbsp;&nbsp;CHAN|per-entry attribute: X-DC-modified (see the [GEDCOM X file format specification](https://github.com/FamilySearch/gedcomx/blob/master/specifications/file-format-specification.md))
 
 #### SOURCE_RECORD ####
 
 Legacy GEDCOM|GEDCOM X
 -------------|--------
-SOUR|rdf:Description
-&nbsp;&nbsp;DATA|rdf:Description/rdf:about->rdf:Description
-&nbsp;&nbsp;&nbsp;&nbsp;EVEN|rdf:Description/gxr:recordType
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;DATE|rdf:Description/dc:temporal
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;PLAC|rdf:Description/dc:spatial
-&nbsp;&nbsp;&nbsp;&nbsp;AGNC|rdf:Description/dc:publisher
+SOUR|rdf:Description[@rdf:ID="1"]
+&nbsp;&nbsp;DATA|rdf:Description[@rdf:ID="1"]/rdf:about->rdf:Description[@rdf:ID="2"]
+&nbsp;&nbsp;&nbsp;&nbsp;EVEN|rdf:Description[@rdf:ID="2"]/gx:recordType
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;DATE|rdf:Description[@rdf:ID="2"]/dc:temporal
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;PLAC|rdf:Description[@rdf:ID="2"]/dc:spatial
+&nbsp;&nbsp;&nbsp;&nbsp;AGNC|rdf:Description[@rdf:ID="2"]/dc:publisher
 &nbsp;&nbsp;&nbsp;&nbsp;&lt;NOTE_STRUCTURE>|(see NOTE_STRUCTURE)
-&nbsp;&nbsp;AUTH|rdf:Description/dc:creator
-&nbsp;&nbsp;TITL|rdf:Description/dc:title
-&nbsp;&nbsp;ABBR|rdf:Description/dc:alternative
-&nbsp;&nbsp;PUBL|rdf:Description/dc:description
-&nbsp;&nbsp;TEXT|rdf:Description/dc:abstract
-&nbsp;&nbsp;REPO|rdf:Description/dc:isPartOf
-&nbsp;&nbsp;&nbsp;&nbsp;CALN|rdf:Description/dc:identifier
-&nbsp;&nbsp;REFN|rdf:Description/dc:identifier
-&nbsp;&nbsp;&nbsp;&nbsp;TYPE|rdf:Description/dc:identifier/gx:type
-&nbsp;&nbsp;RIN|rdf:Description/rdf:ID
-&nbsp;&nbsp;CHAN|rdf:Description
-&nbsp;&nbsp;&nbsp;&nbsp;DATE|rdf:Description/dc:modified
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;TIME|(covered in `DATE` mapping above)
+&nbsp;&nbsp;AUTH|rdf:Description[@rdf:ID="1"]/dc:creator
+&nbsp;&nbsp;TITL|rdf:Description[@rdf:ID="1"]/dc:title
+&nbsp;&nbsp;ABBR|rdf:Description[@rdf:ID="1"]/dc:alternative
+&nbsp;&nbsp;PUBL|rdf:Description[@rdf:ID="1"]/dc:description
+&nbsp;&nbsp;TEXT|todo
+&nbsp;&nbsp;REPO|rdf:Description[@rdf:ID="1"]/dc:isPartOf->foaf:Organization
+&nbsp;&nbsp;&nbsp;&nbsp;&lt;NOTE_STRUCTURE>|For the case this REPO represents an inline repository definition: foaf:Organization[@rdf:ID="3"]/dc:description<br\>For cases this REPO references a &lt;REPOSITORY_RECORD>: map as part of the other notes associate with this &lt;SOURCE_RECORD>
+&nbsp;&nbsp;&nbsp;&nbsp;CALN|rdf:Description[@rdf:ID="1"]/dc:identifier
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;MEDI|rdf:Description[@rdf:ID="1"]/rdf:type
+&nbsp;&nbsp;REFN|n/a
+&nbsp;&nbsp;RIN|n/a
+&nbsp;&nbsp;CHAN|per-entry attribute: X-DC-modified (see the [GEDCOM X file format specification](https://github.com/FamilySearch/gedcomx/blob/master/specifications/file-format-specification.md))
 &nbsp;&nbsp;&lt;NOTE_STRUCTURE>|(see NOTE_STRUCTURE)
 &nbsp;&nbsp;&lt;MULTIMEDIA_LINK>|(see MULTIMEDIA_LINK)
 
@@ -234,18 +227,7 @@ SOUR|rdf:Description
 
 Legacy GEDCOM|GEDCOM X
 -------------|--------
-SUBN|rdf:Description
-&nbsp;&nbsp;SUBM|rdf:Description/dc:contributor[rdf:resource->foaf:Agent]
-&nbsp;&nbsp;FAMF|rdf:Description/dc:description
-&nbsp;&nbsp;TEMP|n/a
-&nbsp;&nbsp;ANCE|n/a
-&nbsp;&nbsp;DESC|n/a
-&nbsp;&nbsp;ORDI|n/a
-&nbsp;&nbsp;RIN|rdf:Description/rdf:ID
-&nbsp;&nbsp;CHAN|rdf:Description
-&nbsp;&nbsp;&nbsp;&nbsp;DATE|rdf:Description/dc:modified
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;TIME|(covered in `DATE` mapping above)
-&nbsp;&nbsp;&lt;NOTE_STRUCTURE>|(see NOTE_STRUCTURE)
+SUBN|n/a
 
 #### SUBMITTER_RECORD ####
 
@@ -254,15 +236,16 @@ Legacy GEDCOM|GEDCOM X
 SUBM|foaf:Person
 &nbsp;&nbsp;NAME|foaf:Person/foaf:name
 &nbsp;&nbsp;ADDR|foaf:Person/contact:address
+&nbsp;&nbsp;PHON|foaf:Person/foaf:phone
+&nbsp;&nbsp;EMAIL|foaf:Person/foaf:mbox
+&nbsp;&nbsp;FAX|foaf:Person/foaf:phone
+&nbsp;&nbsp;WWW|foaf:Person/foaf:homepage
 &nbsp;&nbsp;&lt;MULTIMEDIA_LINK>|(see MULTIMEDIA_LINK)
 &nbsp;&nbsp;LANG|foaf:Person/dc:language
-&nbsp;&nbsp;RFN|foaf:Person/dc:identifier
-&nbsp;&nbsp;&nbsp;&nbsp;TYPE|foaf:Person/dc:identifier/gx:type
-&nbsp;&nbsp;RIN|foaf:Person/rdf:ID
-&nbsp;&nbsp;CHAN|rdf:Description
-&nbsp;&nbsp;&nbsp;&nbsp;DATE|rdf:Description/dc:modified
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;TIME|(covered in `DATE` mapping above)
+&nbsp;&nbsp;RFN|n/a
+&nbsp;&nbsp;RIN|n/a
 &nbsp;&nbsp;&lt;NOTE_STRUCTURE>|(see NOTE_STRUCTURE)
+&nbsp;&nbsp;CHAN|per-entry attribute: X-DC-modified (see the [GEDCOM X file format specification](https://github.com/FamilySearch/gedcomx/blob/master/specifications/file-format-specification.md))
 
 ### Substructures ###
 
@@ -270,18 +253,18 @@ SUBM|foaf:Person
 
 Legacy GEDCOM|GEDCOM X
 -------------|--------
-ADDR|rdf:Description[type=contact:Address]/contact:street
-&nbsp;&nbsp;ADR1|rdf:Description[type=contact:Address]/contact:street2
-&nbsp;&nbsp;ADR2|rdf:Description[type=contact:Address]/contact:street3
-&nbsp;&nbsp;ADR3|rdf:Description[type=contact:Address]/contact:street3
-&nbsp;&nbsp;CITY|rdf:Description[type=contact:Address]/contact:city
-&nbsp;&nbsp;STAE|rdf:Description[type=contact:Address]/contact:stateOrProvince
-&nbsp;&nbsp;POST|rdf:Description[type=contact:Address]/contact:postalCode
-&nbsp;&nbsp;CTRY|rdf:Description[type=contact:Address]/contact:country
-PHON|foaf:phone
-EMAIL|foaf:mbox
-FAX|foaf:phone
-WWW|foaf:homepage
+ADDR|rdf:Description/contact:street
+&nbsp;&nbsp;ADR1|rdf:Description/contact:street2
+&nbsp;&nbsp;ADR2|rdf:Description/contact:street3
+&nbsp;&nbsp;ADR3|rdf:Description/contact:street3
+&nbsp;&nbsp;CITY|rdf:Description/contact:city
+&nbsp;&nbsp;STAE|rdf:Description/contact:stateOrProvince
+&nbsp;&nbsp;POST|rdf:Description/contact:postalCode
+&nbsp;&nbsp;CTRY|rdf:Description/contact:country
+PHON|rdf:Description/foaf:phone
+EMAIL|rdf:Description/foaf:mbox
+FAX|rdf:Description/foaf:phone
+WWW|rdf:Description/foaf:homepage
 
 #### ASSOCIATION_STRUCTURE ####
 
@@ -294,9 +277,7 @@ ASSO|gxc:relationship
 
 Legacy GEDCOM|GEDCOM X
 -------------|--------
-CHAN|rdf:Description OR gx:Attribution
-&nbsp;&nbsp;DATE|rdf:Description/dc:modified OR gx:attribution/gx:modified
-&nbsp;&nbsp;&nbsp;&nbsp;TIME|(covered in `DATE` mapping above)
+CHAN|becomes per-entry attribute for the containing entity: X-DC-modified (see the [GEDCOM X file format specification](https://github.com/FamilySearch/gedcomx/blob/master/specifications/file-format-specification.md))
 
 #### CHILD_TO_FAMILY_LINK ####
 
@@ -336,71 +317,71 @@ WIFE|gxc:relationship/gxc:person2
 
 Legacy GEDCOM|GEDCOM X
 -------------|--------
-ANUL|gxc:relationship[type=gx:Annulment]
-CENS|gxc:relationship[type=gx:Census]
-DIV|gxc:relationship[type=gx:Divorce]
-DIVF|gxc:relationship[type=gx:DivorceFiling]
-ENGA|gxc:relationship[type=gx:Engagement]
-MARB|gxc:relationship[type=gx:MarriageBanns]
-MARC|gxc:relationship[type=gx:MarriageContract]
-MARR|gxc:relationship[type=gx:Marriage]
-MARL|gxc:relationship[type=gx:MarriageLicense]
-RESI|gxc:relationship[type=gx:Residence]
+ANUL|gxc:relationship[type=gx:Couple]/gxc:fact[type=gx:Annulment]
+CENS|gxc:relationship[type=gx:Couple]/gxc:fact[type=gx:Census]
+DIV|gxc:relationship[type=gx:Couple]/gxc:fact[type=gx:Divorce]
+DIVF|gxc:relationship[type=gx:Couple]/gxc:fact[type=gx:DivorceFiling]
+ENGA|gxc:relationship[type=gx:Couple]/gxc:fact[type=gx:Engagement]
+MARB|gxc:relationship[type=gx:Couple]/gxc:fact[type=gx:MarriageBanns]
+MARC|gxc:relationship[type=gx:Couple]/gxc:fact[type=gx:MarriageContract]
+MARR|gxc:relationship[type=gx:Couple]/gxc:fact[type=gx:Marriage]
+MARL|gxc:relationship[type=gx:Couple]/gxc:fact[type=gx:MarriageLicense]
+RESI|gxc:relationship[type=gx:Couple]/gxc:fact[type=gx:Residence]
 
 #### INDIVIDUAL_ATTRIBUTE_STRUCTURE ####
 
 Legacy GEDCOM|GEDCOM X
 -------------|--------
-CAST|gxc:fact[type=gx:CasteName]/gxc:value
-DSCR|gxc:fact[type=gx:PhysicalDescription]/gxc:value
-EDUC|gxc:fact[type=gx:Education]/gxc:value
-IDNO|gxc:fact[type=gx:NationalId]/gxc:value
-NATI|gxc:fact[type=gx:Nationality]/gxc:value
-NCHI|gxc:fact[type=gx:CountOfChildren]/gxc:value
-NMR|gxc:fact[type=gx:CountOfMarriages]/gxc:value
-OCCU|gxc:fact[type=gx:Occupation]/gxc:value
-PROP|gxc:fact[type=gx:Property]/gxc:value
-RELI|gxc:fact[type=gx:Religion]/gxc:value
-RESI|gxc:fact[type=gx:Dwelling]/gxc:value
-SSN|gxc:fact[type=gx:SocialSecurityNumber]/gxc:value
-TITL|gxc:fact[type=gx:TitleOfNobility]/gxc:value
-FACT|gxc:fact[type=custom]/gxc:value
+CAST|gxc:fact[type=gx:CasteName]/gxc:original
+DSCR|gxc:fact[type=gx:PhysicalDescription]/gxc:original
+EDUC|gxc:fact[type=gx:ScholasticAchievement]/gxc:original
+IDNO|gxc:fact[type=gx:NationalId]/gxc:original
+NATI|gxc:fact[type=gx:NationalOrigin]/gxc:original
+NCHI|gxc:fact[type=gx:CountOfChildren]/gxc:original
+NMR|gxc:fact[type=gx:CountOfMarriages]/gxc:original
+OCCU|gxc:fact[type=gx:Occupation]/gxc:original
+PROP|gxc:fact[type=gx:Possessions]/gxc:original
+RELI|gxc:fact[type=gx:ReligiousAffiliation]/gxc:original
+RESI|gxc:fact[type=gx:Residence]/gxc:original
+SSN|gxc:fact[type=gx:SocialSecurityNumber]/gxc:original
+TITL|gxc:fact[type=gx:TitleOfNobility]/gxc:original
+FACT|gxc:fact[type=custom]/gxc:original
 
 #### INDIVIDUAL_EVENT_DETAIL ####
 
 Legacy GEDCOM|GEDCOM X
 -------------|--------
 &lt;EVENT_DETAIL>|(see EVENT_DETAIL)
-&nbsp;&nbsp;AGE|gxc:fact[type=gx:Age]/gxc:value
+&nbsp;&nbsp;AGE|n/a todo:
 
 
 #### INDIVIDUAL_EVENT_STRUCTURE ####
 
 Legacy GEDCOM|GEDCOM X
 -------------|--------
-BIRT|gxc:fact[type=gx:Birth]/gxc:value
-CHR|gxc:fact[type=gx:Christening]/gxc:value
-DEAT|gxc:fact[type=gx:Death]/gxc:value
-BURI|gxc:fact[type=gx:Burial]/gxc:value
-CREM|gxc:fact[type=gx:CasteName]/gxc:value
+BIRT|gxc:fact[type=gx:Birth]/gxc:original
+CHR|gxc:fact[type=gx:Christening]/gxc:original
+DEAT|gxc:fact[type=gx:Death]/gxc:original
+BURI|gxc:fact[type=gx:Burial]/gxc:original
+CREM|gxc:fact[type=gx:CasteName]/gxc:original
 ADOP|gxc:relationship/gxc:fact[type=gx:Adopted]
-BAPM|gxc:fact[type=gx:Baptism]/gxc:value
-BARM|gxc:fact[type=gx:BarMitzvah]/gxc:value
-BASM|gxc:fact[type=gx:BasMitzvah]/gxc:value
-BLES|gxc:fact[type=gx:Blessing]/gxc:value
-CHRA|gxc:fact[type=gx:Christening]/gxc:value
-CONF|gxc:fact[type=gx:Confirmation]/gxc:value
-FCOM|gxc:fact[type=gx:FirstCommunion]/gxc:value
-ORDN|gxc:fact[type=gx:Ordination]/gxc:value
-NATU|gxc:fact[type=gx:Naturalization]/gxc:value
-EMIG|gxc:fact[type=gx:Emigration]/gxc:value
-IMMI|gxc:fact[type=gx:Immigration]/gxc:value
-CENS|gxc:fact[type=gx:Census]/gxc:value
-PROB|gxc:fact[type=gx:Probate]/gxc:value
-WILL|gxc:fact[type=gx:Will]/gxc:value
-GRAD|gxc:fact[type=gx:Graduation]/gxc:value
-RETI|gxc:fact[type=gx:Retirement]/gxc:value
-EVEN|gxc:fact[type=custom]/gxc:value
+BAPM|gxc:fact[type=gx:Baptism]/gxc:original
+BARM|gxc:fact[type=gx:BarMitzvah]/gxc:original
+BASM|gxc:fact[type=gx:BatMitzvah]/gxc:original
+BLES|gxc:fact[type=gx:Blessing]/gxc:original
+CHRA|gxc:fact[type=gx:AdultChristening]/gxc:original
+CONF|gxc:fact[type=gx:Confirmation]/gxc:original
+FCOM|gxc:fact[type=gx:FirstCommunion]/gxc:original
+ORDN|gxc:fact[type=gx:Ordination]/gxc:original
+NATU|gxc:fact[type=gx:Naturalization]/gxc:original
+EMIG|gxc:fact[type=gx:Emigration]/gxc:original
+IMMI|gxc:fact[type=gx:Immigration]/gxc:original
+CENS|gxc:fact[type=gx:Census]/gxc:original
+PROB|gxc:fact[type=gx:Probate]/gxc:original
+WILL|gxc:fact[type=gx:Will]/gxc:original
+GRAD|gxc:fact[type=gx:Graduation]/gxc:original
+RETI|gxc:fact[type=gx:Retirement]/gxc:original
+EVEN|gxc:fact[type=custom]/gxc:original
 
 #### LDS_INDIVIDUAL_ORDINANCE ####
 

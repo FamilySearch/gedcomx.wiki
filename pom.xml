@@ -10,21 +10,14 @@
   <properties>
     <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
     <gollum.site.sh>${basedir}/gollum-site.sh</gollum.site.sh>
-    <gae.version>1.5.1</gae.version>
-    <gedcomx.version>0.12.0.RELEASE</gedcomx.version>
+    <gae.version>1.6.3</gae.version>
+    <gedcomx.version>0.18.0-SNAPSHOT</gedcomx.version>
   </properties>
 
   <dependencies>
     <dependency>
       <groupId>org.gedcomx</groupId>
-      <artifactId>gedcomx-record</artifactId>
-      <version>${gedcomx.version}</version>
-      <scope>provided</scope>
-    </dependency>
-
-    <dependency>
-      <groupId>org.gedcomx</groupId>
-      <artifactId>gedcomx-conclusion-rs</artifactId>
+      <artifactId>gedcomx-conclusion</artifactId>
       <version>${gedcomx.version}</version>
       <scope>provided</scope>
     </dependency>
