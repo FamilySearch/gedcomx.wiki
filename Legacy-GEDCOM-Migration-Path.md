@@ -334,14 +334,14 @@ Legacy GEDCOM|GEDCOM X
 -------------|--------
 CAST|gxc:fact[type=gx:CasteName]/gxc:original
 DSCR|gxc:fact[type=gx:PhysicalDescription]/gxc:original
-EDUC|gxc:fact[type=gx:ScholasticAchievement]/gxc:original
+EDUC|gxc:fact[type=gx:Education]/gxc:original
 IDNO|gxc:fact[type=gx:NationalId]/gxc:original
-NATI|gxc:fact[type=gx:NationalOrigin]/gxc:original
+NATI|gxc:fact[type=gx:Nationality]/gxc:original
 NCHI|gxc:fact[type=gx:CountOfChildren]/gxc:original
 NMR|gxc:fact[type=gx:CountOfMarriages]/gxc:original
 OCCU|gxc:fact[type=gx:Occupation]/gxc:original
-PROP|gxc:fact[type=gx:Possessions]/gxc:original
-RELI|gxc:fact[type=gx:ReligiousAffiliation]/gxc:original
+PROP|gxc:fact[type=gx:Property]/gxc:original
+RELI|gxc:fact[type=gx:Religion]/gxc:original
 RESI|gxc:fact[type=gx:Residence]/gxc:original
 SSN|gxc:fact[type=gx:SocialSecurityNumber]/gxc:original
 TITL|gxc:fact[type=gx:TitleOfNobility]/gxc:original
@@ -379,7 +379,7 @@ IMMI|gxc:fact[type=gx:Immigration]/gxc:original
 CENS|gxc:fact[type=gx:Census]/gxc:original
 PROB|gxc:fact[type=gx:Probate]/gxc:original
 WILL|gxc:fact[type=gx:Will]/gxc:original
-GRAD|gxc:fact[type=gx:Graduation]/gxc:original
+GRAD|gxc:fact[type=gx:Education]/gxc:original
 RETI|gxc:fact[type=gx:Retirement]/gxc:original
 EVEN|gxc:fact[type=custom]/gxc:original
 
