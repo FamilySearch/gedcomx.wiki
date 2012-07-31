@@ -1,4 +1,5 @@
 Cannibalized from the [Place Model](https://github.com/daveyse/gedcomx/wiki/Place+Model) page
+
 [Issue #79](https://github.com/daveyse/gedcomx/issues/79) has triggered an extended discussion on what sort of Place model would best meet the needs of the genealogical community. This page is intended as a spot to put use cases, requirements, and proposals with summaries of the arguments for and against. Hopefully it results in more focused discussion and, ultimately, a consensus on the best way to proceed.
 
 # Use Cases
