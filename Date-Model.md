@@ -47,7 +47,7 @@ Leverage the work that is done by ISO 8601, including it's enhancements which su
     - Specify start and end dates: &lt;start&gt;/&lt;end&gt;
     - Specify start and duration: &lt;start&gt;/&lt;duration&gt;
     - Specify duration and end: &lt;duration&gt;/&lt;end&gt;
-- A _recurring time interval_ is a _date range_ preceded by **R[n]/**, where _n_ is the number of cycles to repeat.
+- A _recurring time interval_ is a _date range_ preceded by **R[n]/**, where _n_ is the number of cycles to repeat. (If no value is present, it represents a continuing recurrence.)
 - An optional Boolean property of "ABOUT" indicates the date is approximate.
 - TODO: identify the syntax for "before date" and "after date"
 
