@@ -20,35 +20,36 @@ The GEDCOM X date model must be able to...
 6. support dates prior to 1582 (Gregorian), and Chinese and Jewish dates long before the year 1 B.C. (Julian).
 
 
-# Proposals
-1. Leverage the work that is done by ISO 8601, including it's enhancements which support dates, date ranges (duration), and level of accuracy.  Extend with an optional Boolean flag property for an ABOUT modifier. (BEFORE and AFTER can be handled explicitly in the ISO 8606 syntax. ABOUT is subjective in the window of precision.)
+# Proposal
+Leverage the work that is done by ISO 8601, including it's enhancements which support dates, date ranges (duration), and level of accuracy.  Extend with an optional Boolean flag property for an ABOUT modifier. (BEFORE and AFTER can be handled explicitly in the ISO 8606 syntax. ABOUT is subjective in the window of precision.)
 
 ## Details
-* Dates are **always** represented in the Gregorian calendar.
-* In order to represent dates before the year 0000, **five digits** for the year will be used, with a required _±_ sign preceding it: ±YYYYY
-* The ISO 8601 extended format is recommended, but not required
-    * Basic format: **±**_Y_YYYYMMDDTHHMMSS[**Z**]
-    * Extended format: **±**_Y_YYY-MM-DD**T**HH:MM:SS[**Z**]
-* A single instance is represented with units up to, and including the unit of precision.
-    * Truncate the portions of the date format below the units of precision. (To specify the date February 1706: +01706-02)
-    * All units coarser than the units of precision **must** be present. (There **is** not representation for the date February 16 as a single date.)
-* A _duration_ is represented using the format: P[n]Y[n]M[n]DT[n]H[n]M[n]S or P[n]W
-    * P is the duration designator (historically called "period") placed at the start of the duration representation.
-    * Y is the year designator that follows the value for the number of years.
-    * M is the month designator that follows the value for the number of months.
-    * W is the week designator that follows the value for the number of weeks.
-    * D is the day designator that follows the value for the number of days.
-    * T is the time designator that precedes the time components of the representation.
-    * H is the hour designator that follows the value for the number of hours.
-    * M is the minute designator that follows the value for the number of minutes.
-    * S is the second designator that follows the value for the number of seconds.
-
-
-
-
-**PRO:** 
-
-**CON:** 
+- Dates are **always** represented in the Gregorian calendar.
+- In order to represent dates before the year 0000, **five digits** for the year will be used, with a required _±_ sign preceding it: ±YYYYY
+- The ISO 8601 extended format is recommended, but not required
+    - Basic format: **±**_Y_YYYYMMDDTHHMMSS[**Z**]
+    - Extended format: **±**_Y_YYY-MM-DD**T**HH:MM:SS[**Z**]
+- A single instance is represented with units up to, and including the unit of precision.
+    - Truncate the portions of the date format below the units of precision. (To specify the date February 1706: +01706-02)
+    - All units coarser than the units of precision **must** be present. (There **is** not representation for the date February 16 as a single date.)
+- A _duration_ is represented using the format: P[n]Y[n]M[n]DT[n]H[n]M[n]S or P[n]W
+    - P is the duration designator (historically called "period") placed at the start of the duration representation.
+    - Y is the year designator that follows the value for the number of years.
+    - M is the month designator that follows the value for the number of months.
+    - W is the week designator that follows the value for the number of weeks.
+    - D is the day designator that follows the value for the number of days.
+    - T is the time designator that precedes the time components of the representation.
+    - H is the hour designator that follows the value for the number of hours.
+    - M is the minute designator that follows the value for the number of minutes.
+    - S is the second designator that follows the value for the number of seconds.
+    - Unused units may be omitted; Use "P1M" to state 1 month, and "PTM" to state 1 minute.
+- A _date range_ includes two components: a _date_ and either another _date_ or a _duration_. A _solidus_ (forward slash, "/") delimits the components
+    - Specify start and end dates: &lt;start&gt;/&lt;end&gt;
+    - Specify start and duration: &lt;start&gt;/&lt;duration&gt;
+    - Specify duration and end: &lt;duration&gt;/&lt;end&gt;
+- A _recurring time interval_ is a _date range_ preceded by **R[n]/**, where _n_ is the number of cycles to repeat.
+- An optional Boolean property of "ABOUT" indicates the date is approximate.
+- TODO: identify the syntax for "before date" and "after date"
 
 **Comments:**
-
+Alternate values (such as "June or July 1634") are not directly supported in this model. Two separate dates would be expected.
