@@ -1,22 +1,50 @@
 This page is intended as a spot to put use cases, requirements, and proposals for solving the needs of a Date entity, either as GEDCOM X specifications, or as an extension to GEDCOM X.
 
 # Use Cases
-1. A user needs to store dates with different levels of accuracy: "1872", "January 1873", and "February 12, 1868".
-2. A user has collected a date from a non-Julian calendaring system, namely from the Hebrew calendar:"ט״ז בְּאֱלוּל תר״ג", or "16th of Elul, 5603", which is equivalent to "11 September 1843".
+1. A user needs to store dates with different levels of precision: "1872", "January 1873", and "February 12, 1868".
+2. A user has collected a date from a non-Julian calendaring system, namely from the Hebrew calendar:"ט״ז בְּאֱלוּל תר״ג", or translated to "16th of Elul, 5603", which is equivalent to "11 September 1843".
 3. A user needs to document the date range for his grandfather's mission: "July 18, 1927 - June 26, 1930".
 4. A user has estimated the birth date of her ancestor: "about March 1896", and a death date of "before April 16, 1954".
-5. A user has found a birth date for his ancestor in China, which in English would read: "Xin Si (19th) Day, Wu Shen (7th) Month, Ren Xu Year". This date is _ambiguous_ and could represent one of several dates, including: "September 12, 1862", "September 10, 1922", or "September 6, 1982" (**NB:** The Chinese luni-solar calendar system has a 60-year cycle. So **every** 60 years will be named the same.)
-6. A user finds a text of Arabic in which the year is given in latin characters: "ولد في 1561". The year could be interpreted as 1651 or 1561 because in Arabic the numerals can be written either left-to-right or right-to-left when using latin numerals.
+5. A user has found a birth date for his ancestor in China, which in English would read: "Xin Si (19th) Day, Wu Shen (7th) Month, Ren Xu Year". This date is _ambiguous_ and could represent one of several dates, including: "September 12, 1862", "September 10, 1922", or "September 6, 1982" (**NB:** The Chinese luni-solar calendar system has a 60-year cycle. So **every** 60 years the year will be named the same.)
+6. A user finds a date in an Arabic document in which the year is given in Latin characters: "ولد في 1561". The year could be interpreted as 1651 or 1561 because in Arabic the numerals can be written either left-to-right or right-to-left when using Latin numerals.
 
 
 # Requirements
 The GEDCOM X date model must be able to...
 
 1. keep original string representation alongside normalized model representation
+2. specify the level of precision. (I.e., don't store more precision than is declared.)
+3. represent a date range
+4. specify a modifier of the set {about, before, after}, yet be language-agnostic. Interpretation of "about" range is not specified in GEDCOM X, but implies a different degree of accuracy depending on the accuracy of the date provided.
+5. store original string with date from other calendaring systems.
+6. support dates prior to 1582 (Gregorian), and Chinese and Jewish dates long before the year 1 B.C. (Julian).
 
 
 # Proposals
-### 1. 
+1. Leverage the work that is done by ISO 8601, including it's enhancements which support dates, date ranges (duration), and level of accuracy.  Extend with an optional Boolean flag property for an ABOUT modifier. (BEFORE and AFTER can be handled explicitly in the ISO 8606 syntax. ABOUT is subjective in the window of precision.)
+
+## Details
+* Dates are **always** represented in the Gregorian calendar.
+* In order to represent dates before the year 0000, **five digits** for the year will be used, with a required _±_ sign preceding it: ±YYYYY
+* The ISO 8601 extended format is recommended, but not required
+    * Basic format: **±**_Y_YYYYMMDDTHHMMSS[**Z**]
+    * Extended format: **±**_Y_YYY-MM-DD**T**HH:MM:SS[**Z**]
+* A single instance is represented with units up to, and including the unit of precision.
+    * Truncate the portions of the date format below the units of precision. (To specify the date February 1706: +01706-02)
+    * All units coarser than the units of precision **must** be present. (There **is** not representation for the date February 16 as a single date.)
+* A _duration_ is represented using the format: P[n]Y[n]M[n]DT[n]H[n]M[n]S or P[n]W
+    * P is the duration designator (historically called "period") placed at the start of the duration representation.
+    * Y is the year designator that follows the value for the number of years.
+    * M is the month designator that follows the value for the number of months.
+    * W is the week designator that follows the value for the number of weeks.
+    * D is the day designator that follows the value for the number of days.
+    * T is the time designator that precedes the time components of the representation.
+    * H is the hour designator that follows the value for the number of hours.
+    * M is the minute designator that follows the value for the number of minutes.
+    * S is the second designator that follows the value for the number of seconds.
+
+
+
 
 **PRO:** 
 
