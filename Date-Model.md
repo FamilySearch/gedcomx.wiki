@@ -21,7 +21,12 @@ The GEDCOM X date model must be able to...
 
 
 # Proposal
-Leverage the work that is done by ISO 8601, including it's enhancements which support dates, date ranges (duration), and level of accuracy.  Extend with an optional Boolean flag property for an ABOUT modifier. (BEFORE and AFTER can be handled explicitly in the ISO 8606 syntax. ABOUT is subjective in the window of precision.)
+1. Leverage the work that is done by ISO 8601, including it's enhancements which support dates, date ranges (duration), and level of accuracy.
+2. Extend the syntax with an optional flag to indicate an _ABOUT_ modifier.
+    1.  ABOUT is subjective in the interpretation of precision. This tags the date as an _approximation_ but leaves the interpretation thereof to the consumer.
+3. Adopt the _Dublin Core_ representation for open-ended date ranges.
+    1. _BEFORE_ and _AFTER_ are not supported concepts in the ISO 8606 syntax.
+    2. The syntax proposed would be interpreted differently by ISO 8601 (and is **not** 8601 compliant). 
 
 ## Details
 - Dates are **always** represented in the Gregorian calendar.
@@ -47,9 +52,11 @@ Leverage the work that is done by ISO 8601, including it's enhancements which su
     - Specify start and end dates: &lt;start&gt;/&lt;end&gt;
     - Specify start and duration: &lt;start&gt;/&lt;duration&gt;
     - Specify duration and end: &lt;duration&gt;/&lt;end&gt;
+    - Specify _before_ a date: /&lt;end&gt;
+    - Specify _after_ a date: &lt;start&gt;/
 - A _recurring time interval_ is a _date range_ preceded by **R[n]/**, where _n_ is the number of cycles to repeat. (If no value is present, it represents a continuing recurrence.)
-- An optional Boolean property of "ABOUT" indicates the date is approximate.
-- TODO: identify the syntax for "before date" and "after date"
+- _ABOUT_ is indicated by preceding the _date_ with **A/**.
+    - No _duration_ is allowed with an approximated date.
 
 **Comments:**
-Alternate values (such as "June or July 1634") are not directly supported in this model. Two separate dates would be expected.
+Alternative values (such as "June or July 1634") are not directly supported in this model. Two separate dates would be expected.
