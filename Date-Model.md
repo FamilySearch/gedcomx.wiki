@@ -24,13 +24,14 @@ The GEDCOM X date model must be able to...
 
 
 # Proposal
-Because the requirements 
-1. Leverage the work that is done by ISO 8601, including it's enhancements which support dates, date ranges (duration), and level of accuracy.
-2. Extend the syntax with an optional flag to indicate an _ABOUT_ modifier.
-    1.  ABOUT is subjective in the interpretation of precision. This tags the date as an _approximation_ but leaves the interpretation thereof to the consumer.
-3. Adopt the _Dublin Core_ representation for open-ended date ranges.
-    1. _BEFORE_ and _AFTER_ are not supported concepts in the ISO 8601 syntax.
-    2. The syntax proposed would be interpreted differently by ISO 8601 (and is **not** 8601 compliant). 
+The requirements above align well with the [_Dublin Core Date and Time Requirements_](http://dublincore.org/datewiki/DateRequirements). DCMI does **not** provide a recommended implementation (yet), but suggests following the [ISO 8601](http://dotat.at/tmp/ISO_8601-2004_E.pdf) standard or W3C's _profile_ of [ISO8601](http://dotat.at/tmp/ISO_8601-2004_E.pdf). DCMI does suggest a format for open-ended date ranges which adheres to neither specification. The following proposal gleans concepts and syntax from both of these sources:
+ 
+1. Leverage the work that is done by ISO 8601, including it's enhancements which support dates, date ranges (duration), and level of precision.
+2. Adopt the _Dublin Core_ representation for open-ended date ranges.
+    1. The syntax proposed would be interpreted differently by ISO 8601, so is **not** 8601 compliant. 
+3. Extend the syntax to indicate an _approximate_ date.
+    1. The implied precision of an approximate date is subjective. Utilizing an _approximation_ tag without a range value leaves the interpretation to the consumer.
+    2. Neither specification describes how this should be done, but DCMI also declares it as a requirement.
 
 ## Details
 - Dates are **always** represented in the Gregorian calendar.
