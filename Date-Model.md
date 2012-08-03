@@ -24,6 +24,7 @@ The GEDCOM X date model must be able to...
 
 
 # Proposal
+Because the requirements 
 1. Leverage the work that is done by ISO 8601, including it's enhancements which support dates, date ranges (duration), and level of accuracy.
 2. Extend the syntax with an optional flag to indicate an _ABOUT_ modifier.
     1.  ABOUT is subjective in the interpretation of precision. This tags the date as an _approximation_ but leaves the interpretation thereof to the consumer.
