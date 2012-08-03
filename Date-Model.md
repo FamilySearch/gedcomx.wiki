@@ -15,8 +15,8 @@ The GEDCOM X date model must be able to...
 1. keep original string representation alongside normalized model representation
 2. specify the level of precision. (I.e., don't store more precision than is declared.)
 3. represent a date range
-4. specify a modifier of the set {about, before, after}, yet be language-agnostic. Interpretation of "about" range is not specified in GEDCOM X, but implies a different degree of accuracy depending on the accuracy of the date provided.
-5. store original string with date from other calendaring systems.
+4. specify a modifier of the set {about, before, after}, yet be language-agnostic. Interpretation of "about" range is not specified in GEDCOM X, but implies a different degree of precision depending on the  date provided.
+5. support dates from other calendaring systems within the original string.
 6. support dates prior to 1582 (Gregorian), and Chinese and Jewish dates long before the year 1 B.C. (Julian).
 
 
@@ -25,18 +25,18 @@ The GEDCOM X date model must be able to...
 2. Extend the syntax with an optional flag to indicate an _ABOUT_ modifier.
     1.  ABOUT is subjective in the interpretation of precision. This tags the date as an _approximation_ but leaves the interpretation thereof to the consumer.
 3. Adopt the _Dublin Core_ representation for open-ended date ranges.
-    1. _BEFORE_ and _AFTER_ are not supported concepts in the ISO 8606 syntax.
+    1. _BEFORE_ and _AFTER_ are not supported concepts in the ISO 8601 syntax.
     2. The syntax proposed would be interpreted differently by ISO 8601 (and is **not** 8601 compliant). 
 
 ## Details
 - Dates are **always** represented in the Gregorian calendar.
-- In order to represent dates before the year 0000, **five digits** for the year will be used, with a required _±_ sign preceding it: ±YYYYY
+- In order to represent dates before the year 1 AD, **four digits** for the year will be used, with a required _+_ or _-_ sign preceding it: ±YYYY
 - The ISO 8601 extended format is recommended, but not required
-    - Basic format: **±**_Y_YYYYMMDDTHHMMSS[**Z**]
-    - Extended format: **±**_Y_YYY-MM-DD**T**HH:MM:SS[**Z**]
+    - Basic format: ±YYYYMMDDTHHMMSS[**Z**]
+    - Extended format: ±YYYY-MM-DD**T**HH:MM:SS[**Z**]
 - A single instance is represented with units up to, and including the unit of precision.
     - Truncate the portions of the date format below the units of precision. (To specify the date February 1706: +01706-02)
-    - All units coarser than the units of precision **must** be present. (There **is** not representation for the date February 16 as a single date.)
+    - All units coarser than the units of precision **must** be present. (There **is** no representation for the date February 16 as a single date.)
 - A _duration_ is represented using the format: P[n]Y[n]M[n]DT[n]H[n]M[n]S or P[n]W
     - P is the duration designator (historically called "period") placed at the start of the duration representation.
     - Y is the year designator that follows the value for the number of years.
@@ -59,4 +59,4 @@ The GEDCOM X date model must be able to...
     - No _duration_ is allowed with an approximated date.
 
 **Comments:**
-Alternative values (such as "June or July 1634") are not directly supported in this model. Two separate dates would be expected.
+Alternative values (such as "June or July 1634") are not supported in this model: two separate dates would be expected.
