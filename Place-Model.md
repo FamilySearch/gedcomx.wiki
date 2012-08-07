@@ -5,9 +5,10 @@
 2. Digging through 500 year-old archives, a researcher finds a record stating that a person of interest was the proprietor of an estate in an obscure jurisdiction whose location is not exactly known. Nevertheless, she wishes to record this information, with the possibility of adding additional knowledge about the jurisdiction as it may become available.
 3. A researcher knows that a family lived in a particular town but nothing more. He wants to know which counties ever included that town so that he can know where to look for additional records.
 4. A researcher has identified the name of the cemetery where a family member is buried.
-5. A researcher has found an entry for a child who was stillborn in a particular village. However, the researcher also knows that stillborn in some countries means that the child could have died within a certain number of days or weeks after birth. So, identifying the country is considered paramount.
+5. A researcher has found an entry for a child who was stillborn in a particular village. However, the researcher knows that in some countries _stillborn_ means that the child could have died days or weeks after birth. So, identifying the country is considered paramount.
 6. A researcher records the birth place of an ancestor as _New Amsterdam_, which later was renamed to _New York_.
 7. A birth certificate lists the place of birth as _Wien, Österreich_, but the Hungarian family bible lists the birth place as _Bécs, Ausztria_. The researcher realizes these are the same place: _Vienna, Austria_.
+8. A researcher finds a church record for _Diedenhofen, Elsaß-Lothringen, Germany_. The town no longer exists by this name, but is now _Thionville, Moselle, Lorraine, France_.
 
 # Requirements
 The GedcomX place model must be able to...
