@@ -32,7 +32,7 @@ You can see this page, for example, [right here](https://github.com/FamilySearch
 A wiki page can actually be authored in a variety of different wiki formats (see [GitHub markup](https://github.com/github/markup))
 but the majority of pages are authored in [Markdown](http://daringfireball.net/projects/markdown/).
 
-We'd like you to invite you to sign our [guest book](https://github.com/FamilySearch/gedcomx/wiki/Guest-Book). If you need
+We'd like to invite you to sign our [guest book](https://github.com/FamilySearch/gedcomx/wiki/Guest-Book). If you need
 to, take some time to learn a bit of [Markdown](http://daringfireball.net/projects/markdown/), then edit the wiki page
 and add your name to the end of the table.
 
