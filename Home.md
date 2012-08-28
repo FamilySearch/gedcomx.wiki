@@ -16,36 +16,37 @@ the [genealogical proof standard](http://www.bcgcertification.org/resources/stan
 * Make a Soundly-Reasoned Conclusion
 
 (Note that a model for defining research goals is not currently within the scope of the core GEDCOM X project, but it might
-be a good candidate for a future [[GEDCOM X extension|Extensions]].)
+be a good candidate for a future [[extension|Extensions]].)
 
 ### Search Reliable Sources ###
 
 Since many sources (especially original sources) don't have a digital form, GEDCOM X defines a standard way to _describe_ sources. GEDCOM X
-also provides for the means to exchange sources that _do_ have a digital form such as digital images.
-
-For more information about describing sources, see [[Source Metadata Model]].
+also provides for the means to exchange sources that _do_ have a digital form such as digital images. For more information about
+describing sources, see the [[Data Model]].
 
 ### Cite Each Source ###
 
-GEDCOM X defines the mechanism for referencing sources and their associated descriptions. For more information, see "Source References" in
-the [[Developers Guide]].
+GEDCOM X defines a mechanism for referencing sources and their associated descriptions. A GEDCOM X source is cited by creating a description
+of the source that includes all the fields that are needed to property cite the source. As evidence is gathered, references to the source
+descriptions are maintained.
 
 ### Analyze Sources, Information, and Evidence ###
 
-GEDCOM X defines the standard data elements that are used to model the analysis and correlation of collected information. As data is collected
-and interpreted, it is organized into logical structures that correspond to concepts such as persons, relationships, and events. These
-data structures are defined as part of the GEDCOM X [[Conclusion Model]].
+GEDCOM X supports the notion of an analysis document that can be used to capture a researcher's analysis. Analysis documents can be cited
+like any other source. GEDCOM X also supports creating documents for abstracts, extracts, and transcriptions of sources. Evidence can also
+be extracted from a source in the form of structured data for persons, events, and relationships.
 
 ### Resolve Conflicts ###
 
-GEDCOM X defines data elements and types that are used in the process and to capture the results of resolving conflicts. This includes a
-controlled vocabulary for stating a contributor's confidence level and notes that be attached to the data. For more information about these
-concepts, see the [[Developers Guide]].
+Conflicts are resolved as evidence is gathered, analyzed, and a decision is made to uphold or reject specific evidence. GEDCOM X provides
+a controlled vocabulary for expressing a researcher's confidence about certain evidence and provides a way to mark specific data as
+rejected. As data is upheld or rejected, a user's reasoning can be captured in analysis documents.
 
 ### Make a Soundly-Reasoned Conclusion ###
 
-Every piece of evidence modeled by GEDCOM X defines an `attribution` property that supplies the contributor of the information and the proof
-statement that was provided by the contributor of the information. For more information about these concepts, see the [[Developers Guide]].
+As data is collected and interpreted, it is organized into logical structures that correspond to a researchers working conclusions
+for persons, relationships, and events. Each working conclusion may reference the analysis that was done to arrive at the
+conclusion. These data structures are defined as part of the GEDCOM X [[Data Model]].
 
 Getting Started
 ---------------
@@ -57,9 +58,7 @@ To learn how to produce and consume GEDCOM X from your application, take a look 
 
 Some of you may actually enjoy reading formal specifications. If this is you, [[click here for the specs|Specs]].
 
-To read the documentation on the GEDCOM X domain and its different models, try starting at [[Data Models]].
-
-To consider how to migrate to the new standard, start at [[Migration Paths]].
+You might want to take a look at the [[Data Model]].
 
 If you've got a question that starts with "How does GEDCOM X handle...", try browsing through the [[Recipe Book]].
 

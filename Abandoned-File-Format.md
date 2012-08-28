@@ -20,7 +20,7 @@ This document defines the GEDCOM X File Format, which is the means by which gene
 a file on a file system and (2) exchanged in bulk.
 
 The File Format is designed to be robust and flexible enough to be able to encode a broad set of types of
-genealogical data, including [[conclusion|Conclusion Model]] data and binary data like images, audio, or
+genealogical data, including [[model|Data Model]] data and binary data like images, audio, or
 video files. Extensibility to the File Format is also provided, allowing for future (or otherwise unrecognized)
 types of genealogical data to be included in the file.
 

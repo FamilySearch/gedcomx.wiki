@@ -13,7 +13,7 @@ and access-controlled repository.
 ## The GEDCOM X Conceptual Model
 
 The GEDCOM X conceptual model is a specification of formal concepts and types
-that are used to provide a standard model and vocabulary for describing genealogical
+that are used to provide a model and vocabulary for describing genealogical
 data. Genealogical data is structured by data types such as persons,
 relationships, and sources.
 

@@ -1,9 +1,9 @@
-Genealogy work is complicated. Fortunately, we have computers to help us manage complex work. But that puts a significant
-responsibility on software developers to create the right tools to get the job done well.
+Genealogy work is complicated. It's nice that we have computers to help us manage complex work, but that
+puts a significant responsibility on software developers to create the right tools to get the job done well.
 
-In the past, genealogical software was primarily used to manage somebody's conclusions about their genealogy. In order to
+In the past, genealogical software was primarily used to manage somebody's family tree. In order to
 share those conclusions with their family or to transport their conclusions to a new computer, the conclusions had to be
-saved to a disk. GEDCOM was the name of the standard way to save those files to disk.
+saved to a disk. GEDCOM was the name of the standard way to save that data to disk.
 
 The world has shifted. Computers are being used much more broadly across all aspects of the genealogical research process.
 With the arrival of the Internet and the World Wide Web, genealogists are using computers to:
@@ -16,13 +16,14 @@ With the arrival of the Internet and the World Wide Web, genealogists are using 
 * Identify contradictory evidence and alternate theories
 * Share and collaborate on genealogy work
 
-GEDCOM X is the industry standard for facilitating these activities.
+The GEDCOM X project defines a set of specifications, libraries, and tools that can be used to exchange the
+data for these kinds of activities.
 
 A Long Time Coming
 ------------------
 
 A lot of things have evolved with genealogical technology since the original GEDCOM format
-was specified. Genealogical applications aren't just about making conclusions anymore. Indeed,
+was provided. Genealogical applications aren't just about making conclusions anymore. Indeed,
 a much more sound research philosophy focuses more on records and evidence than it does
 on making conclusions. Furthermore, with the advent of powerful search engines, software as a
 service (SaaS) offerings, and social networking applications, the legacy GEDCOM model just isn't
@@ -38,10 +39,10 @@ Project Scope
 -------------
 
 The goal of GEDCOM X is to define a data model and serialization format for exchanging the
-components of the genealogical proof standard in a standard way.
+components of the genealogical proof standard.
 
 Nobody's going to blame you if you think that sounds a lot like legacy GEDCOM. The difference
-between GEDCOM X and legacy GEDCOM isn't so much in the project scope as much as it's in the capacity to
+between GEDCOM X and legacy GEDCOM isn't so much in the project scope as much as it is in the capacity to
 achieve the same goals with the latest tools and technologies.
 
 A ferryboat may have goals similar to those of a ten-lane cable-stayed bridge, but the latter has
@@ -58,17 +59,16 @@ search engines and mobile applications.
 Models, Formats, and Extensions
 -------------------------------
 
-GEDCOM X is partitioned into different [[data models|Data Models]] that each support a distinct aspect of
-the genealogical proof standard. Specific serialization formats (e.g. XML, JSON) are defined to describe
-the ways the data is written to a file or exchanged over the Internet. You may also be interested in
-learning more about how [[GEDCOM X is being extended|Extensions]] to provide for specific use cases and requirements
-such as [field-based image extraction](http://record.gedcomx.org/) and [standard Web Service APIs](http://rs.gedcomx.org/).
+The GEDCOM X [[data model|Data Model]] defines the genealogical data types with associated properties.
+Specific serialization formats (e.g. XML, JSON) are defined to describe how the data is written to a file or
+exchanged over the Internet. You may also be interested in learning more about how [[GEDCOM X is being extended|Extensions]]
+to provide for additional use cases, such as [Web Service APIs](http://rs.gedcomx.org/).
 
 Here for the Long Term
 ----------------------
 
 GEDCOM X is designed for the long-term. Through [[solid design principles|http://en.wikipedia.org/wiki/Solid_%28object-oriented_design%29]]
-and active an [[community support|Community]], GEDCOM X is the standard mechanism to establish a rich and collaborative
-environment for the noble work of genealogical research.
+and engagement with the [[community|Community]], GEDCOM X hopes to become a well-established mechanism for providing a
+rich and collaborative environment for the noble work of genealogical research.
 
 Welcome!

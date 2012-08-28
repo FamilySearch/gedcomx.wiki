@@ -11,7 +11,7 @@
     <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
     <gollum.site.sh>${basedir}/gollum-site.sh</gollum.site.sh>
     <gae.version>1.6.3</gae.version>
-    <gedcomx.version>0.20.0</gedcomx.version>
+    <gedcomx.version>0.21.0-SNAPSHOT</gedcomx.version>
   </properties>
 
   <dependencies>
@@ -124,6 +124,31 @@
         <configuration>
           <docsDir>${project.build.directory}/${project.build.finalName}</docsDir>
         </configuration>
+      </plugin>
+      <plugin>
+        <groupId>org.apache.maven.plugins</groupId>
+        <artifactId>maven-dependency-plugin</artifactId>
+        <executions>
+          <execution>
+            <id>unpack</id>
+            <phase>package</phase>
+            <goals>
+              <goal>unpack</goal>
+            </goals>
+            <configuration>
+              <artifactItems>
+                <artifactItem>
+                  <groupId>org.gedcomx</groupId>
+                  <artifactId>gedcomx-model</artifactId>
+                  <version>${gedcomx.version}</version>
+                  <type>zip</type>
+                  <classifier>uml</classifier>
+                  <outputDirectory>${project.build.directory}/${project.build.finalName}</outputDirectory>
+                </artifactItem>
+              </artifactItems>
+            </configuration>
+          </execution>
+        </executions>
       </plugin>
       <plugin>
         <groupId>org.apache.maven.plugins</groupId>

@@ -8,13 +8,12 @@ Community
 * [Blog](http://familysearch.github.com/gedcomx/) ([Feed](http://familysearch.github.com/gedcomx/atom.xml))
 * [[Wiki|https://github.com/FamilySearch/gedcomx/wiki]]
 * [[Issue Tracker|https://github.com/FamilySearch/gedcomx/issues]]
-* [Calendar](http://www.google.com/calendar/embed?src=gedcomx.org_j2q5ncshhtou4fed3mdgrbrpe4%40group.calendar.google.com&ctz=UTC)
 
 Getting Started
 ---------------
 
-The GEDCOM X project is maintained at [[Github|https://github.com]], allowing us to
-leverage the powerful collaboration features that Github provides.
+The GEDCOM X project is maintained at [[Github|https://github.com]], allowing us to leverage the powerful
+collaboration features that Github provides.
 
 If you haven't worked with Git yet, now's the time to start! (We promise, you'll never go back.) Github
 has accumulated a lot of great resources on how to get started at [github:help](http://help.github.com/).
@@ -55,7 +54,7 @@ The official GEDCOM X repository is established by [FamilySearch](http://familys
 
 Continuous development is generously supported by [CloudBees](http://cloudbees.com/) through
 their [open source program](http://www.cloudbees.com/foss/). Builds of the
-GEDCOM X model, schemas, and site are done by the [GEDCOM Jenkins instance](https://gedcom.ci.cloudbees.com/).
+GEDCOM X data model, schemas, and site are done by the [GEDCOM Jenkins instance](https://gedcom.ci.cloudbees.com/).
 The [gedcomx.org](http://gedcomx.org) site is powered by an instance of [Google App Engine](https://appengine.google.com/)
 paid for by [FamilySearch](http://familysearch.org).
 
