@@ -86,9 +86,8 @@ The following seem to be outside the requirements for GEDCOM X:
 
 # Proposals
 
-1. The current proposal can be found [here](https://github.com/FamilySearch/gedcomx/issues/79#issuecomment-9877110).
-2. An alternative based on feedback was posted [here](https://github.com/FamilySearch/gedcomx/issues/79#issuecomment-9987430)
-
-# Anticipated Model Changes
-
-GEDCOM X will need to specify a new `Place` entity and data type. No other changes are anticipated.
+1. An initial proposal for representing place
+    * [Proposal v1](https://github.com/FamilySearch/gedcomx/issues/79#issuecomment-9877110)
+2. An alternative based on feedback was posted
+    * [Alternate v1](https://github.com/FamilySearch/gedcomx/issues/79#issuecomment-9987430)
+    * [Alternate v2](https://github.com/FamilySearch/gedcomx/issues/79#issuecomment-10121005)
