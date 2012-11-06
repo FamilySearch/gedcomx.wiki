@@ -87,6 +87,7 @@ The following seem to be outside the requirements for GEDCOM X:
 # Proposals
 
 1. The current proposal can be found [here](https://github.com/FamilySearch/gedcomx/issues/79#issuecomment-9877110).
+2. An alternative based on feedback was posted [here](https://github.com/FamilySearch/gedcomx/issues/79#issuecomment-9987430)
 
 # Anticipated Model Changes
 
