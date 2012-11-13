@@ -11,7 +11,7 @@
     <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
     <gollum.site.sh>${basedir}/gollum-site.sh</gollum.site.sh>
     <gae.version>1.6.3</gae.version>
-    <gedcomx.version>0.21.0</gedcomx.version>
+    <gedcomx.version>0.23.0-SNAPSHOT</gedcomx.version>
   </properties>
 
   <dependencies>

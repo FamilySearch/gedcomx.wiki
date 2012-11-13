@@ -1,5 +1,5 @@
-Canonical Java Code
--------------------
+Java Code
+---------
 
 As specified on [[the community page|Community]], the GEDCOM X data model is defined in
 [[Java|http://en.wikipedia.org/wiki/Java_%28programming_language%29]]. Access to these definitions is through

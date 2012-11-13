@@ -4,11 +4,25 @@ There are five distinct specifications that comprise GEDCOM X. Some specificatio
 build on others. The formal specifications are maintained in a version-controlled
 and access-controlled repository.
 
+* [The GEDCOM X Date Format](https://github.com/FamilySearch/gedcomx/blob/master/specifications/date-model-specification.md)
 * [The GEDCOM X Conceptual Model](https://github.com/FamilySearch/gedcomx/blob/master/specifications/conceptual-model-specification.md)
 * [The GEDCOM X XML Serialization Format](https://github.com/FamilySearch/gedcomx/blob/master/specifications/xml-format-specification.md)
 * [The GEDCOM X JSON Serialization Format](https://github.com/FamilySearch/gedcomx/blob/master/specifications/json-format-specification.md)
 * [The GEDCOM X Standard Header Set](https://github.com/FamilySearch/gedcomx/blob/master/specifications/standard-header-set-specification.md)
 * [The GEDCOM X File Format](https://github.com/FamilySearch/gedcomx/blob/master/specifications/file-format-specification.md)
+
+## The GEDCOM X Date Format
+
+The GEDCOM X date format specifies a mechanism for representing dates, with specific attention given to the
+need to represent genealogical dates.
+
+<div class="get-started column span-20 first last">
+  <a href="https://github.com/FamilySearch/gedcomx/blob/master/specifications/date-model-specification.md">The GEDCOM X Date Format</a>
+</div>
+
+&nbsp;
+
+-------------------------------
 
 ## The GEDCOM X Conceptual Model
 
