@@ -91,4 +91,5 @@ The following seem to be outside the requirements for GEDCOM X:
 2. An alternative based on feedback was posted
     * [Alternate v1](https://github.com/FamilySearch/gedcomx/issues/79#issuecomment-9987430)
     * [Alternate v2](https://github.com/FamilySearch/gedcomx/issues/79#issuecomment-10121005)
-3. The current proposal has been made available for review as part of this [pull request](https://github.com/FamilySearch/gedcomx/pull/79).
+3. After implementing _Alternate v2_ as part of this [pull request](https://github.com/FamilySearch/gedcomx/pull/79), we received additional feedback and revised the model
+    * [De-normalization of Alternate v2](https://github.com/FamilySearch/gedcomx/pull/79#issuecomment-10424275)
