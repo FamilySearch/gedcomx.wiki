@@ -7,7 +7,7 @@ gem install rdiscount -v 1.6.8 -i $1 --no-rdoc --no-ri -f
 #textile
 gem install RedCloth -v 4.2.8 -i $1 --no-rdoc --no-ri -f
 
-gem install gollum -v 1.3.1 -i $1 --no-rdoc --no-ri -f
+gem install gollum -v 1.4.3 -i $1 --no-rdoc --no-ri -f
 gem install gollum-site -v 0.1.10 -i $1 --no-rdoc --no-ri -f
 gem install gollum-site -v 0.1.10 -i $1 --no-rdoc --no-ri -f
 gem install gollum-site -v 0.1.10 -i $1 --no-rdoc --no-ri -f
