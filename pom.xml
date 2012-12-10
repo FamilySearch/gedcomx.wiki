@@ -106,7 +106,7 @@
       <plugin>
         <groupId>org.codehaus.enunciate</groupId>
         <artifactId>maven-enunciate-plugin</artifactId>
-        <version>1.25</version>
+        <version>1.26.2</version>
         <executions>
           <execution>
             <goals>
