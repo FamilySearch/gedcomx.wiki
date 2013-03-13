@@ -12,9 +12,16 @@
     <gollum.site.sh>${basedir}/gollum-site.sh</gollum.site.sh>
     <gae.version>1.6.3</gae.version>
     <gedcomx.version>0.35.0</gedcomx.version>
+    <gedcomx.specs.version>0.34.0</gedcomx.specs.version>
   </properties>
 
   <dependencies>
+    <dependency>
+      <groupId>org.gedcomx</groupId>
+      <artifactId>gedcomx-specifications</artifactId>
+      <version>${gedcomx.version}</version>
+      <scope>provided</scope>
+    </dependency>
     <dependency>
       <groupId>org.gedcomx</groupId>
       <artifactId>gedcomx-model</artifactId>
@@ -139,7 +146,7 @@
               <artifactItems>
                 <artifactItem>
                   <groupId>org.gedcomx</groupId>
-                  <artifactId>gedcomx-model</artifactId>
+                  <artifactId>gedcomx-specifications</artifactId>
                   <version>${gedcomx.version}</version>
                   <type>zip</type>
                   <classifier>uml</classifier>
