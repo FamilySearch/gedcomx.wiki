@@ -1,7 +1,7 @@
 ### Quick Links
 
 * [[Specs]]
-* [[Data Model]]
+* [Conceptual Model](https://github.com/FamilySearch/gedcomx/blob/master/specifications/conceptual-model-specification.md)
 * [[Code]]
 * [[File Format]]
 * [[Best Practices]]

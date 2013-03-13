@@ -16,8 +16,8 @@ code.
 
 The GEDCOM X project defines a _conceptual model_ for genealogical data, which can be expressed in multiple formats,
 the most common being [XML](http://en.wikipedia.org/wiki/Xml) or [JSON](http://en.wikipedia.org/wiki/JSON). To start
-digging into the details the model, check out the [[Data Model]] page. One of the first things you'll note is that
-there are actually multiple models that are each designed for a distinct purpose.
+digging into the details the model, check out the [conceptual model](https://github.com/FamilySearch/gedcomx/blob/master/specifications/conceptual-model-specification.md)
+spec. One of the first things you'll note is that there are actually multiple models that are each designed for a distinct purpose.
 
 The UML diagrams are maintained "by hand" and thereby differ from the more detailed documentation that is generated
 from the canonical definitions of the types and properties, maintained in the [source repository](https://github.com/FamilySearch/gedcomx)
@@ -41,5 +41,3 @@ will replace GEDCOM 5.5. Take the time to understand the file format and let us 
 ### Extensions ###
 
 GEDCOM X is designed to be extensible. Take a look at the [[Extensions]] index to see if anything piques your interest.
-
-[[Next Stop: Building The Project|Self Guided Tour Building The Project]]

@@ -16,23 +16,20 @@ tools and an open platform that is second to none.
 
 The official home for the GEDCOM X project is at [FamilySearch/gedcomx](https://github.com/FamilySearch/gedcomx).
 Note that the first thing you'll see when you visit the project is the source repository. The source repository
-is the canonical place for the definition of the model. It's where both the model is defined (in source code) and
-where a large part of it is documented (using comments in the source code).
-
-Note in particular the [/specifications](https://github.com/FamilySearch/gedcomx/tree/master/specifications) directory
-where the canonical specifications are defined and maintained. For more information about the specifications,
-see [[Specs]].
+is the canonical place for the specification documents that define GEDCOM X, which are located in the
+[/specifications](https://github.com/FamilySearch/gedcomx/tree/master/specifications) directory. For more information
+about the specifications, see [[Specs]].
 
 Since you're here at the main project, go ahead and click on the "Watch" button at the top-right of the page.
 When you "watch" a project, you'll start getting notifications about the project's activity. You can configure
 how noisy those notifications are at the [notification center](https://github.com/account/notifications).
 
-The [issue tracker](https://github.com/FamilySearch/gedcomx/issues) is where all of the issues logged. The issue
+The [issue tracker](https://github.com/FamilySearch/gedcomx/issues) is where all of the issues are logged. The issue
 tracker is for more than just bugs; it's also the place where the community can submit suggestions or start up
 conversations about important topics relevant to the project.
 
 The [wiki](https://github.com/FamilySearch/gedcomx/wiki) is the place where the documentation pages are maintained.
-You can see this page, for example, [right here](https://github.com/FamilySearch/gedcomx/wiki/Self-Guided-Tour).
+You can see _this_ page, for example, [right here](https://github.com/FamilySearch/gedcomx/wiki/Self-Guided-Tour).
 A wiki page can actually be authored in a variety of different wiki formats (see [GitHub markup](https://github.com/github/markup))
 but the majority of pages are authored in [Markdown](http://daringfireball.net/projects/markdown/).
 

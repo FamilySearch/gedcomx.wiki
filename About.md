@@ -59,10 +59,11 @@ search engines and mobile applications.
 Models, Formats, and Extensions
 -------------------------------
 
-The GEDCOM X [[data model|Data Model]] defines the genealogical data types with associated properties.
-Specific serialization formats (e.g. XML, JSON) are defined to describe how the data is written to a file or
-exchanged over the Internet. You may also be interested in learning more about how [[GEDCOM X is being extended|Extensions]]
-to provide for additional use cases, such as [Web Service APIs](http://rs.gedcomx.org/).
+The GEDCOM X [conceptual model](https://github.com/FamilySearch/gedcomx/blob/master/specifications/conceptual-model-specification.md)
+defines the genealogical data types with associated properties. Specific serialization formats (e.g. [XML](https://github.com/FamilySearch/gedcomx/blob/master/specifications/xml-format-specification.md),
+[JSON](https://github.com/FamilySearch/gedcomx/blob/master/specifications/json-format-specification.md)) are defined to describe
+how the data is written to a file or exchanged over the Internet. You may also be interested in learning more about
+how [[GEDCOM X is being extended|Extensions]] to provide for additional use cases, such as [Web Service APIs](http://rs.gedcomx.org/).
 
 Here for the Long Term
 ----------------------

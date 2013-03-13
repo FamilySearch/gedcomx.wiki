@@ -22,7 +22,7 @@ be a good candidate for a future [[extension|Extensions]].)
 
 Since many sources (especially original sources) don't have a digital form, GEDCOM X defines a standard way to _describe_ sources. GEDCOM X
 also provides for the means to exchange sources that _do_ have a digital form such as digital images. For more information about
-describing sources, see the [[Data Model]].
+describing sources, see the [conceptual model specification](https://github.com/FamilySearch/gedcomx/blob/master/specifications/conceptual-model-specification.md).
 
 ### Cite Each Source ###
 
@@ -46,7 +46,7 @@ rejected. As data is upheld or rejected, a user's reasoning can be captured in a
 
 As data is collected and interpreted, it is organized into logical structures that correspond to a researchers working conclusions
 for persons, relationships, and events. Each working conclusion may reference the analysis that was done to arrive at the
-conclusion. These data structures are defined as part of the GEDCOM X [[Data Model]].
+conclusion. These data structures are defined as part of the GEDCOM X [Model](https://github.com/FamilySearch/gedcomx/blob/master/specifications/conceptual-model-specification.md).
 
 Getting Started
 ---------------
@@ -57,8 +57,6 @@ in the project. If you'd rather not go through a tour, the [[Community]] page pr
 To learn how to produce and consume GEDCOM X from your application, take a look at the [[Developers Guide]].
 
 Some of you may actually enjoy reading formal specifications. If this is you, [[click here for the specs|Specs]].
-
-You might want to take a look at the [[Data Model]].
 
 If you've got a question that starts with "How does GEDCOM X handle...", try browsing through the [[Recipe Book]].
 

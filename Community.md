@@ -37,8 +37,7 @@ Got a question? Try [searching the issues database](https://github.com/FamilySea
 But don't be shy if your question still isn't answered! We recommend that you put your question in the form of an issue and submit it
 so we can discuss it. For example, if you've got a question about something regarding source references, create a new issue
 entitled "clarify source references regarding ..." and put a statement about what needs to be clarified in the description.
-There is always room for another [[recipe request|Recipe Book]]. Or if it's a technical question, consider submitting
-it to [stackoverflow using tag "gedcomx"](http://stackoverflow.com/questions/tagged/gedcomx).
+There is always room for another [[recipe request|Recipe Book]].
 
 We don't have a mailing list. Yet. If you feel like you'd like to take a stab
 at convincing us that we need one, leave your comment on
@@ -47,22 +46,11 @@ at convincing us that we need one, leave your comment on
 GEDCOM X Development Platform
 -----------------------------
 
-The official GEDCOM X repository is established by [FamilySearch](http://familysearch.org) at
-[FamilySearch/gedcomx](https://github.com/FamilySearch/gedcomx). Issues are managed by the
-[issue tracker](https://github.com/FamilySearch/gedcomx/issues). Documentation is managed
+GEDCOM X is defined by its set of [specification documents|Specs], which are maintained at
+[Github](https://github.com). The official GEDCOM X repository is established by
+[FamilySearch](http://familysearch.org) at [FamilySearch/gedcomx](https://github.com/FamilySearch/gedcomx).
+Issues are managed by the [issue tracker](https://github.com/FamilySearch/gedcomx/issues). Documentation is managed
 [by the wiki](https://github.com/FamilySearch/gedcomx/wiki).
-
-Continuous development is generously supported by [CloudBees](http://cloudbees.com/) through
-their [open source program](http://www.cloudbees.com/foss/). Builds of the
-GEDCOM X data model, schemas, and site are done by the [GEDCOM Jenkins instance](https://gedcom.ci.cloudbees.com/).
-The [gedcomx.org](http://gedcomx.org) site is powered by an instance of [Google App Engine](https://appengine.google.com/)
-paid for by [FamilySearch](http://familysearch.org).
-
-The GEDCOM X schemas and interfaces are defined in [Java](http://en.wikipedia.org/wiki/Java_%28programming_language%29).
-The [XML](http://en.wikipedia.org/wiki/Xml) structures are defined using [JAXB](http://en.wikipedia.org/wiki/JAXB). The
-[JSON](http://en.wikipedia.org/wiki/Json) structures are defined using the [Jackson](http://jackson.codehaus.org/) library.
-Documentation of the schemas and interfaces are pulled from the Java source code using [Enunciate](http://enunciate.codehaus.org).
-Enunciate also generates stubs for GEDCOM X client-side libraries (for more information, see [[Code]]).
 
 Contributing Patches, Proposals, and Extensions
 -----------------------------------------------
