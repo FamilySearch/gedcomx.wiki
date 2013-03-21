@@ -17,17 +17,16 @@ code.
 The GEDCOM X project defines a _conceptual model_ for genealogical data, which can be expressed in multiple formats,
 the most common being [XML](http://en.wikipedia.org/wiki/Xml) or [JSON](http://en.wikipedia.org/wiki/JSON). To start
 digging into the details the model, check out the [conceptual model](https://github.com/FamilySearch/gedcomx/blob/master/specifications/conceptual-model-specification.md)
-spec. One of the first things you'll note is that there are actually multiple models that are each designed for a distinct purpose.
+spec. The conceptual model is used to define the concepts and abstract data types. The conceptual model can be
+represented using either the [XML media type](https://github.com/FamilySearch/gedcomx/blob/master/specifications/xml-format-specification.md),
+or the [JSON media type](https://github.com/FamilySearch/gedcomx/blob/master/specifications/json-format-specification.md).
 
-The UML diagrams are maintained "by hand" and thereby differ from the more detailed documentation that is generated
-from the canonical definitions of the types and properties, maintained in the [source repository](https://github.com/FamilySearch/gedcomx)
-that you visited at the last stop. This detailed generated documentation is published under the [models](http://www.gedcomx.org/models.html)
-path of the site. The detailed generated documentation provides documentation for each type and its properties. You'll
-also find some example XML and JSON to help you see what the data looks like in its serialized form.
-
-Let's take a look at the [documentation for the person type](http://www.gedcomx.org/gx_Person.html). Note
-the properties of `person` and what an instance of the `person` type looks like in XML and JSON. Do the same for
-[relationship](http://www.gedcomx.org/gx_Relationship.html).
+The official specifications provide the canonical definitions, but there is also some non-normative documentation that is generated from the
+[Java implementation of the GEDCOM X specifications](https://github.com/FamilySearch/gedcomx-java). You can see this documentation
+at the [media types index](http://www.gedcomx.org/media-types.html), where you can see how GEDCOM X is formatted in XML and/or JSON. As you descend
+into this documentation, you'll find the documentation for each data type. For example, the
+[person XML type](http://www.gedcomx.org/gx_Person_xml.html) provides some details about how a `Person`
+is serialized to XML. There is similar documentation for the [person JSON type](http://www.gedcomx.org/gx_Person_json.html).
 
 We'd like you to note any inconsistencies, rough edges, or missing pieces to each model and
 [open an issue](https://github.com/FamilySearch/gedcomx/issues/new) so those things can be tracked and addressed.
