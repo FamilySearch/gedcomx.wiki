@@ -7,7 +7,7 @@ The Genealogical Research Process
 
 The GEDCOM X project identifies the following essential data concepts in the genealogical research process:
 
-<div><img src="Genealogy%20Research%20Process.png" width="740" alt="Genealogical Research Process" /></div>
+<div><img src="Genealogy%20Research%20Process%20-%20Domain%20Model.png" width="740" alt="Genealogical Research Process - Data Domain" /></div>
 
 * _Source_ &mdash; a container of _Information_ 
 * _Information_ &mdash; statements based on experience, fabrication, hearsay, intuition, observation, reading, research, or some other means; a _Source_’s surface content, including its physical characteristics; what we see or hear when we examine a source, not what we interpret .
