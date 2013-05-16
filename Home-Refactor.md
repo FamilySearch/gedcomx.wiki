@@ -24,9 +24,3 @@ and access-controlled repository. For more information see [[Specs]].
 * [The GEDCOM X JSON Serialization Format](https://github.com/FamilySearch/gedcomx/blob/master/specifications/json-format-specification.md)
 * [The GEDCOM X Standard Header Set](https://github.com/FamilySearch/gedcomx/blob/master/specifications/standard-header-set-specification.md)
 * [The GEDCOM X File Format](https://github.com/FamilySearch/gedcomx/blob/master/specifications/file-format-specification.md)
-
-----
-<div><a name="footnote1" /><a href="#footnoteref1">1</a>. Thomas W. Jones, <i>Mastering Genealogical Proof</i> (Arlington, VA: National Genealogical Society, 2013), 139.</div>
-<div><a name="footnote2" /><a href="#footnoteref2">2</a>. Jones, <i>Mastering Genealogical Proof</i>, 136.</div>
-<div><a name="footnote3" /><a href="#footnoteref3">3</a>. Jones, <i>Mastering Genealogical Proof</i>, 138-9.</div>
-<div><a name="footnote4" /><a href="#footnoteref4">4</a>. Jones, <i>Mastering Genealogical Proof</i>, 133.</div>
