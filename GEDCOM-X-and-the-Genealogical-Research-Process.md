@@ -1,10 +1,10 @@
-<div><a href="Genealogical%20Research%20Process.pdf"><img src="Genealogical%20Research%20Process.png" width="740" alt="Genealogical Research Process" /></a></div>
+<div><a href="Genealogical%20Research%20Process.pdf"><img src="Genealogical%20Research%20Process.png" width="800" alt="Genealogical Research Process" /></a></div>
 
 ###Essential Data Concepts from the Genealogical Research Process
 The GEDCOM X project identifies the following as essential data concepts from the genealogical research process:
 
  
-<div><img src="Genealogical%20Research%20Process%20-%20Domain%20Model.png" width="740" alt="Genealogical Research Process - Data Domain" /></div>
+<div><img src="Genealogical%20Research%20Process%20-%20Domain%20Model.png" width="799" alt="Genealogical Research Process - Data Domain" /></div>
 * __*Source*__ &mdash; a container of _Information_<sup><a name="footnoteref1"/><a href="#footnote1">1</a></sup>
 * __*Information*__ &mdash; statements based on experience, fabrication, hearsay, intuition, observation, reading, research, or some other means; a _Source_’s surface content, including its physical characteristics; what we see or hear when we examine a source, not what we interpret<sup><a name="footnoteref2"/><a href="#footnote2">2</a></sup>
 * __*Question*__ &mdash; a question that research aims to answer; in genealogy, a focused question that seeks unknown _Information_ about a documented person and that helps frame research scope, lead to relevant _Information_, and identify _Evidence_<sup><a name="footnoteref3"/><a href="#footnote3">3</a></sup>
