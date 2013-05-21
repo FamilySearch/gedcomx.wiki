@@ -1,3 +1,5 @@
+The research process begins with a research _question_&mdash;i.e., "Question Asking".  Armed with an appropriate _question_, a researcher creates a search plan that identifies the _sources_ that need to be searched&mdash;the _sources_ (a) that are needed to satisfy the "reasonably exhaustive search" [Genealogical Proof Standard (GPS)](http://www.bcgcertification.org/resources/standard.html) requirement, and (b) that may contain _information_ suggesting answer(s) to the research _question_.  As the researcher executes this search plan, he gathers all of the _information_ that might suggest an answer the research question&mdash;i.e., "Information Gathering".  During this gathering phase, the researcher should avoid forming _answers_ to the _question_ (i.e., no _hypotheses_), focusing only on potential _evidence_ (i.e., _information_ suggesting _tentative answers_ to the research _question_).  When the researcher is done executing his search plan, he is presumably in possession of all "reasonably available" _evidence_.  The researcher then uses his gathered _evidence_ to form _hypotheses_ (i.e., _tentative answers_ to the research _question_ based on all gathered _evidence_) and subjects these _hypotheses_ to testing&mdash;i.e., "Hypothesis Testing".  A thorough researcher will consider all _hypotheses_ that can be reasonably construed from the _evidence_ gathered, testing each of them.  If a sole _hypothesis_ passes testing and all conflicting _evidence_ can be resolved&mdash;i.e. "Conclusion Accepting", this sole hypothesis is called a _conclusion_.  If he goes on to explain his _conclusion_ by demonstrating the five [GPS](http://www.bcgcertification.org/resources/standard.html) elements&mdash;i.e., "Proof Explained", the _conclusion_ becomes _proven_.
+
 <div><a href="Genealogical%20Research%20Process.pdf"><img src="Genealogical%20Research%20Process.png" alt="Genealogical Research Process" /></a></div>
 
 ---
@@ -11,11 +13,11 @@ The GEDCOM X project identifies the following as essential data concepts from th
 * __*Source*__ &mdash; a container of _Information_<sup><a name="footnoteref1"/><a href="#footnote1">1</a></sup>
 * __*Information*__ &mdash; statements based on experience, fabrication, hearsay, intuition, observation, reading, research, or some other means; a _Source_’s surface content, including its physical characteristics; what we see or hear when we examine a source, not what we interpret<sup><a name="footnoteref2"/><a href="#footnote2">2</a></sup>
 * __*Question*__ &mdash; a question that research aims to answer; in genealogy, a focused question that seeks unknown _Information_ about a documented person and that helps frame research scope, lead to relevant _Information_, and identify _Evidence_<sup><a name="footnoteref3"/><a href="#footnote3">3</a></sup>
-* __*Evidence*__ &mdash; _Information_ used to answer a research _Question_
-* __*Analysis*__ &mdash; refers to two processes: _(a)_ recognizing the _Information_ items a _Source_ contains that are likely to answer a research question; _(b)_ considering the characteristics, purpose, and history of a _Source_ and its relevant _Information_ items in order to determine their likely accuracy<sup><a name="footnoteref4"/><a href="#footnote4">4</a></sup>
-* __*Hypothesis*__ &mdash; a potential _Answer_ to a research _Question_
-* __*Conclusion*__ &mdash; an accepted _Answer_ to a research _Question_
-* __*Proof*__ &mdash; a _Conclusion_ **explained**
+* __*Evidence*__ &mdash; a tentative _Answer_ to a research _Question_ that is a product of using _Information_ to answer a research _Question_<sup><a name="footnoteref4"/><a href="#footnote4">4</a></sup>
+* __*Analysis*__ &mdash; refers to two processes: _(a)_ recognizing the _Information_ items a _Source_ contains that are likely to answer a research question; _(b)_ considering the characteristics, purpose, and history of a _Source_ and its relevant _Information_ items in order to determine their likely accuracy<sup><a name="footnoteref5"/><a href="#footnote5">5</a></sup>
+* __*Hypothesis*__ &mdash; a tentative _Answer_ to a research _Question_ resulting from correlating two or more independent items of _Evidence_
+* __*Conclusion*__ &mdash; an accepted _Answer_ to a research _Question_; a _Hypothesis_ that has passed testing and for which conflicts can be resolved
+* __*Proof*__ &mdash; a _Conclusion_ **explained**; an explanation that demonstrates the five [GPS](http://www.bcgcertification.org/resources/standard.html) elements
 
 ###Modeling Data Concepts from the Genealogical Research Process in GEDCOM X
 
@@ -41,4 +43,5 @@ Use a [`Document`](https://github.com/FamilySearch/gedcomx/blob/master/specifica
 <div><a name="footnote1" /><a href="#footnoteref1">1</a>. Thomas W. Jones, <i>Mastering Genealogical Proof</i> (Arlington, VA: National Genealogical Society, 2013), 139.</div>
 <div><a name="footnote2" /><a href="#footnoteref2">2</a>. Jones, <i>Mastering Genealogical Proof</i>, 136.</div>
 <div><a name="footnote3" /><a href="#footnoteref3">3</a>. Jones, <i>Mastering Genealogical Proof</i>, 138-9.</div>
-<div><a name="footnote4" /><a href="#footnoteref4">4</a>. Jones, <i>Mastering Genealogical Proof</i>, 133.</div>
+<div><a name="footnote4" /><a href="#footnoteref4">4</a>. Jones, <i>Mastering Genealogical Proof</i>, 13-14, 134.</div>
+<div><a name="footnote5" /><a href="#footnoteref5">5</a>. Jones, <i>Mastering Genealogical Proof</i>, 133.</div>
