@@ -31,9 +31,12 @@ Use specializations of [`Subject`](https://github.com/FamilySearch/gedcomx/blob/
 Use specializations of [`Subject`](https://github.com/FamilySearch/gedcomx/blob/master/specifications/conceptual-model-specification.md#subject) to record _Information_ found in a single _Source_.  Configure the [`Subject`](https://github.com/FamilySearch/gedcomx/blob/master/specifications/conceptual-model-specification.md#subject) to adhere to the [Extracted Conclusion Constraints](https://github.com/FamilySearch/gedcomx/blob/master/specifications/conceptual-model-specification.md#extracted-conclusion-constraints).
 
 ####_Evidence_
-Use an [`EvidenceReference`](https://github.com/FamilySearch/gedcomx/blob/master/specifications/conceptual-model-specification.md#evidence-reference) to association a [`Subject`](https://github.com/FamilySearch/gedcomx/blob/master/specifications/conceptual-model-specification.md#subject) containing an _Answer_ with a [`Subject`](https://github.com/FamilySearch/gedcomx/blob/master/specifications/conceptual-model-specification.md#subject) containing _Information_.
+Use specializations of [`Subject`](https://github.com/FamilySearch/gedcomx/blob/master/specifications/conceptual-model-specification.md#subject) to represent _Evidence_.  Configure the [`Subject`](https://github.com/FamilySearch/gedcomx/blob/master/specifications/conceptual-model-specification.md#subject) such that its `evidence` property contains only references to _Information_.
 
-####_Source_
+####_Hypotheses_ and _Conclusions_
+Use specializations of [`Subject`](https://github.com/FamilySearch/gedcomx/blob/master/specifications/conceptual-model-specification.md#subject) to represent _Hypotheses_.  Configure the [`Subject`](https://github.com/FamilySearch/gedcomx/blob/master/specifications/conceptual-model-specification.md#subject) such that its `evidence` property contains only references to _Evidence_.  _Conclusions_ are _Hypotheses_ that have been successfully tested and accepted (as represented in it _Analysis_ or _Proof_).
+
+####_Sources_
 Use a [`SourceDescription`](https://github.com/FamilySearch/gedcomx/blob/master/specifications/conceptual-model-specification.md#source-description) to describe a _Source_, then reference that description in the data entities in the [`Subject`](https://github.com/FamilySearch/gedcomx/blob/master/specifications/conceptual-model-specification.md#subject) representing the _Information_ from that _Source_ by adding instances of [`SourceReference`](https://github.com/FamilySearch/gedcomx/blob/master/specifications/conceptual-model-specification.md#source-reference) as appropriate.
 
 ####_Analysis_ and _Proof_
