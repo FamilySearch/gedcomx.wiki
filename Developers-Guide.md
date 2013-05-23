@@ -3,7 +3,7 @@
 * [[Specs]]
 * [Conceptual Model](https://github.com/FamilySearch/gedcomx/blob/master/specifications/conceptual-model-specification.md)
 * [[Code]]
-* [[File Format]]
+* [File Format](https://github.com/FamilySearch/gedcomx/blob/master/specifications/file-format-specification.md)
 * [[Best Practices]]
 
 Introduction
