@@ -25,7 +25,7 @@ The Conceptual Model
 --------------------
 
 The first place you'll probably want to start is with an understanding of the
-(GEDCOM X conceptual model)[https://github.com/FamilySearch/gedcomx/blob/master/specifications/conceptual-model-specification.md], which defines
+[GEDCOM X conceptual model](https://github.com/FamilySearch/gedcomx/blob/master/specifications/conceptual-model-specification.md), which defines
 the GEDCOM X data types (e.g. person, relationship, etc.) and how they relate to each other. The following is a
 [[UML|http://en.wikipedia.org/wiki/Unified_Modeling_Language]] diagram of the data model. To see it closer, click on the image.
 
