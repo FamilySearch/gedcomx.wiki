@@ -3,7 +3,7 @@ Community
 
 ### Quick Links ###
 
-* [[Home|http://gedcomx.org/Home.html]]
+* [[Home|http://www.gedcomx.org/Home.html]]
 * [[Official Repository|https://github.com/FamilySearch/gedcomx]]
 * [Blog](http://familysearch.github.com/gedcomx/) ([Feed](http://familysearch.github.com/gedcomx/atom.xml))
 * [[Wiki|https://github.com/FamilySearch/gedcomx/wiki]]
@@ -18,15 +18,15 @@ collaboration features that Github provides.
 If you haven't worked with Git yet, now's the time to start! (We promise, you'll never go back.) Github
 has accumulated a lot of great resources on how to get started at [github:help](http://help.github.com/).
 Get familiar with the Github [[M.O.|http://en.wiktionary.org/wiki/modus_operandi]], and take particular
-note of how to [fork a repo](http://help.github.com/fork-a-repo), how to [send a pull request](http://help.github.com/pull-requests/),
-and how to [be social](http://help.github.com/be-social/).
+note of how to [fork a repo](https://help.github.com/articles/fork-a-repo), how to [send a pull request](https://help.github.com/articles/using-pull-requests),
+and how to [be social](https://help.github.com/articles/be-social).
 
 To get started with Git, we'd recommend [[Pro Git|http://progit.org/]].
 
 Connecting With The Community
 -----------------------------
 
-Well, the first thing you'll want to do is make sure you're [watching the project](http://help.github.com/be-social/).
+Well, the first thing you'll want to do is make sure you're [watching the project](https://help.github.com/articles/be-social).
 You might even be interested in following some of the people involved in the project.
 
 The project has [a blog](http://familysearch.github.com/gedcomx/) to which news, announcements, and other articles
