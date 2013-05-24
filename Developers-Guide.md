@@ -25,7 +25,7 @@ The Conceptual Model
 --------------------
 
 The first place you'll probably want to start is with an understanding of the
-[GEDCOM X conceptual model](https://github.com/FamilySearch/gedcomx/blob/master/specifications/conceptual-model-specification.md), which defines
+[GEDCOM X Conceptual Model](https://github.com/FamilySearch/gedcomx/blob/master/specifications/conceptual-model-specification.md), which defines
 the GEDCOM X data types (e.g. person, relationship, etc.) and how they relate to each other. The following is a
 [[UML|http://en.wikipedia.org/wiki/Unified_Modeling_Language]] diagram of the data model. To see it closer, click on the image.
 
@@ -41,7 +41,7 @@ see their respective specifications:
 * [The GEDCOM X XML Serialization Format](https://github.com/FamilySearch/gedcomx/blob/master/specifications/xml-format-specification.md) (application/x-gedcom-v1+xml)
 * [The GEDCOM X JSON Serialization Format](https://github.com/FamilySearch/gedcomx/blob/master/specifications/json-format-specification.md) (application/x-gedcom-v1+json)
 
-There is also some [non-normative reference documentation provided](media-types.html).
+There is also some [non-normative reference documentation provided](http://www.gedcomx.org/media-types.html).
 
 Code
 ----
