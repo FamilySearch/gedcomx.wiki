@@ -15,3 +15,4 @@ Scott Miskiv | n/a | [rc126mt](https://github.com/rc126mt) | Developer in the Da
 Tim Powys-Lybbe | n/a | [TimPL](https://github.com/TimPL) | Enthusiast for Open GEDCOM.
 Louis Kessler | beholdgenealogy.com | [lkessler](https://github.com/lkessler) | Developer of [Behold](https://www.beholdgenealogy.com) and [GenSoftReviews](https://www.gensoftreviews.com)
 Bob Holt | n/a | [bobholt](https://github.com/bobholt) | I am an amateur genealogist, JavaScript Developer, and advocate for the Open Web
+[Thad Thomas](https://plus.google.com/114741447211724205579/about) | FamilySearch | [thomast73](https://github.com/thomast73) | Excited about GEDCOM X!
