@@ -14,19 +14,21 @@ The [[Developers Guide]] is intended to give developers the foundation for under
 practical point of view. There's also some [[Code]] documentation that will get you closer to some actual running
 code.
 
-The GEDCOM X project defines a _conceptual model_ for genealogical data, which can be expressed in multiple formats,
-the most common being [XML](http://en.wikipedia.org/wiki/Xml) or [JSON](http://en.wikipedia.org/wiki/JSON). To start
-digging into the details the model, check out the [conceptual model](https://github.com/FamilySearch/gedcomx/blob/master/specifications/conceptual-model-specification.md)
-spec. The conceptual model is used to define the concepts and abstract data types. The conceptual model can be
-represented using either the [XML media type](https://github.com/FamilySearch/gedcomx/blob/master/specifications/xml-format-specification.md),
-or the [JSON media type](https://github.com/FamilySearch/gedcomx/blob/master/specifications/json-format-specification.md).
+The GEDCOM X project specifies in a _conceptual model_ the important concepts and data types that are used to represent
+genealogical data.  These core data concepts are defined independent of their representation, leaving options open for
+representational variation.  As a need for a representational variant is identified, it should be specified and its
+specification should become a part of the set of GEDCOM X specifications.  The GEDCOM X project defines two such
+representations: one for [XML](http://en.wikipedia.org/wiki/Xml), and one for [JSON](http://en.wikipedia.org/wiki/JSON).
+To start digging into the details the model, check out the [conceptual model specification](https://github.com/FamilySearch/gedcomx/blob/master/specifications/conceptual-model-specification.md).
+To explore how these concepts are represented in XML, explore the [XML media type](https://github.com/FamilySearch/gedcomx/blob/master/specifications/xml-format-specification.md).
+To explore how these concepts are represented in JSON, explore the [JSON media type](https://github.com/FamilySearch/gedcomx/blob/master/specifications/json-format-specification.md).
 
-The official specifications provide the canonical definitions, but there is also some non-normative documentation that is generated from the
-[Java implementation of the GEDCOM X specifications](https://github.com/FamilySearch/gedcomx-java). You can see this documentation
-at the [media types index](http://www.gedcomx.org/media-types.html), where you can see how GEDCOM X is formatted in XML and/or JSON. As you descend
-into this documentation, you'll find the documentation for each data type. For example, the
-[person XML type](http://www.gedcomx.org/gx_Person_xml.html) provides some details about how a `Person`
-is serialized to XML. There is similar documentation for the [person JSON type](http://www.gedcomx.org/gx_Person_json.html).
+The official specifications of these media types provide the canonical definitions, but there is also some non-normative
+documentation that is generated from the [Java implementation of the GEDCOM X specifications](https://github.com/FamilySearch/gedcomx-java).
+You can see this documentation at the [media types index](http://www.gedcomx.org/media-types.html), where you can see how
+GEDCOM X data is represented in XML and/or JSON. As you descend into this documentation, you'll find the documentation for
+each data type. For example, the [person XML type](http://www.gedcomx.org/gx_Person_xml.html) provides some details about
+how a `Person` is serialized to XML. There is similar documentation for the [person JSON type](http://www.gedcomx.org/gx_Person_json.html).
 
 We'd like you to note any inconsistencies, rough edges, or missing pieces to each model and
 [open an issue](https://github.com/FamilySearch/gedcomx/issues/new) so those things can be tracked and addressed.
