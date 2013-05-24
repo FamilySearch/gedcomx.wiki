@@ -38,8 +38,7 @@ something new...
 Project Scope
 -------------
 
-The goal of GEDCOM X is to define a data model and serialization format for exchanging the
-components of the genealogical proof standard.
+The goal of GEDCOM X is to define an open data model and an open serialization format for exchanging the genealogical data essential to the [[genealogical research process|GEDCOM X and the Genealogical Research Process]].
 
 Nobody's going to blame you if you think that sounds a lot like legacy GEDCOM. The difference
 between GEDCOM X and legacy GEDCOM isn't so much in the project scope as much as it is in the capacity to
@@ -59,8 +58,8 @@ search engines and mobile applications.
 Models, Formats, and Extensions
 -------------------------------
 
-The GEDCOM X [conceptual model](https://github.com/FamilySearch/gedcomx/blob/master/specifications/conceptual-model-specification.md)
-defines the genealogical data types with associated properties. Specific serialization formats (e.g. [XML](https://github.com/FamilySearch/gedcomx/blob/master/specifications/xml-format-specification.md),
+The GEDCOM X [Conceptual Model](https://github.com/FamilySearch/gedcomx/blob/master/specifications/conceptual-model-specification.md)
+defines the genealogical data types with their associated properties. Specific serialization formats (e.g. [XML](https://github.com/FamilySearch/gedcomx/blob/master/specifications/xml-format-specification.md),
 [JSON](https://github.com/FamilySearch/gedcomx/blob/master/specifications/json-format-specification.md)) are defined to describe
 how the data is written to a file or exchanged over the Internet. You may also be interested in learning more about
 how [[GEDCOM X is being extended|Extensions]] to provide for additional use cases, such as [Web Service APIs](http://rs.gedcomx.org/).
