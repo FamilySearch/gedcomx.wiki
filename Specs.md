@@ -26,10 +26,9 @@ need to represent genealogical dates.
 
 ## The GEDCOM X Conceptual Model
 
-The GEDCOM X conceptual model is a specification of formal concepts and types
-that are used to provide a model and vocabulary for describing genealogical
-data. Genealogical data is structured by data types such as persons,
-relationships, and sources.
+The GEDCOM X conceptual model is a specification of formal concepts and data types that are used to model
+genealogical data. Genealogical data is represented using data types such as persons, relationships, and
+sources.
 
 <div class="get-started column span-20 first last">
   <a href="https://github.com/FamilySearch/gedcomx/blob/master/specifications/conceptual-model-specification.md">The GEDCOM X Conceptual Model</a>
@@ -69,8 +68,8 @@ the GEDCOM X conceptual model is serialized to and deserialized from
 
 ## The GEDCOM X Standard Header Set
 
-When processing a set of genealogical resources it is often useful--sometimes even
-necessary--to process metadata for the resource before processing it. Examples
+When processing a set of genealogical resources it is often useful&mdash;sometimes even
+necessary&mdash;to process metadata for the resource before processing it. Examples
 of this kind of metadata include:
 
 * The data format for the resource.
