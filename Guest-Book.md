@@ -4,7 +4,7 @@ Name | Organization | Github User | Comments
 -----|--------------|-------------|---------
 Ryan Heaton | FamilySearch | [stoicflame](https://github.com/stoicflame) | Happy to be here!
 John Vilburn | Real Time Collaboration | [johnvilburn](https://github.com/johnvilburn) | Thanks for the invitation
-Stephen Smith | Controlled Vocabularies | [sksmith5788](https://github.com/smithsk5788) | Looking forward to working with you.
+Stephen Smith | Controlled Vocabularies | [sksmith5788](https://github.com/sksmith5788) | Looking forward to working with you.
 Neal McBurnett | Gramps user | [nealmcb](https://github.com/nealmcb) | I've been wanting this since diving into the web in the the early '90's!
 Joe Everett | Ancestry.com | [jbeverett](https://github.com/jbeverett) | I'm surprised there are not more participants at this stage.
 [John Ralls](https://plus.google.com/107652260338546615938/about) | [Gramps](http://www.gramps-project.org) Mac Maintainer | [jralls](https://github.com/jralls) | Good to see that FamilySearch has reconsidered abandoning GEDCOM.
