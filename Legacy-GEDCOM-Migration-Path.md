@@ -14,7 +14,7 @@ and the structural meaning of those sequences.
 GEDCOM X leverages existing industry standards for defining a valid syntax for its data structures and their
 digital representations. The documentation for the GEDCOM X specification typically uses [XML](http://en.wikipedia.org/wiki/Xml)
 as its preferred format for examples, and it is recommended that XML be used whenever portability is a concern, such
-as when writing data to a file using the [[File Format]]. The documentation for the data types provides examples in
+as when writing data to a file using the [GEDCOM X File Format](https://github.com/FamilySearch/gedcomx/blob/master/specifications/file-format-specification.md). The documentation for the data types provides examples in
 both XML and [JSON](http://en.wikipedia.org/wiki/Json). Whatever syntax is used to represent the structured data,
 producers and consumers use [media types](http://en.wikipedia.org/wiki/Internet_media_type) to identify the format.
 
