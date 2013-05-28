@@ -50,7 +50,7 @@ to the way the structures are defined in the spec.
 
 Legacy GEDCOM|GEDCOM X
 -------------|--------
-HEAD|main attributes (see the [GEDCOM X file format specification](https://github.com/FamilySearch/gedcomx/blob/master/specifications/file-format-specification.md))
+HEAD|main attributes (see the [GEDCOM X File Format specification](https://github.com/FamilySearch/gedcomx/blob/master/specifications/file-format-specification.md))
 &nbsp;&nbsp;SOUR|main attribute: User-Agent
 &nbsp;&nbsp;&nbsp;&nbsp;VERS|main attribute: User-Agent
 &nbsp;&nbsp;&nbsp;&nbsp;NAME|main attribute: User-Agent
@@ -96,7 +96,7 @@ FAM| (the family is expressed by a set of relationships)
 &nbsp;&nbsp;&lt;LDS_SPOUSE_SEALING>| n/a (LDS ordinances are not expressed by the GEDCOM X model, but are expressed by a proprietary model defined by FamilySearch.)
 &nbsp;&nbsp;REFN|n/a
 &nbsp;&nbsp;RIN|n/a
-&nbsp;&nbsp;CHAN|per-entry attribute: X-DC-modified (see the [GEDCOM X file format specification](https://github.com/FamilySearch/gedcomx/blob/master/specifications/file-format-specification.md))
+&nbsp;&nbsp;CHAN|per-entry attribute: X-DC-modified (see the [GEDCOM X File Format specification](https://github.com/FamilySearch/gedcomx/blob/master/specifications/file-format-specification.md))
 &nbsp;&nbsp;&lt;NOTE_STRUCTURE>|(see NOTE_STRUCTURE)
 &nbsp;&nbsp;&lt;SOURCE_CITATION>|(see SOURCE_CITATION)
 &nbsp;&nbsp;&lt;MULTIMEDIA_LINK>|(see MULTIMEDIA_LINK)
@@ -182,7 +182,7 @@ REPO|gx:agent
 &nbsp;&nbsp;&lt;NOTE_STRUCTURE>|(see NOTE_STRUCTURE)
 &nbsp;&nbsp;REFN|n/a
 &nbsp;&nbsp;RIN|n/a
-&nbsp;&nbsp;CHAN|per-entry attribute: X-DC-modified (see the [GEDCOM X file format specification](https://github.com/FamilySearch/gedcomx/blob/master/specifications/file-format-specification.md))
+&nbsp;&nbsp;CHAN|per-entry attribute: X-DC-modified (see the [GEDCOM X File Format specification](https://github.com/FamilySearch/gedcomx/blob/master/specifications/file-format-specification.md))
 
 #### SOURCE_RECORD ####
 
@@ -206,7 +206,7 @@ SOUR|gx:sourceDescription
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;MEDI|gx:sourceDescription/gx:citation/gx:field
 &nbsp;&nbsp;REFN|n/a
 &nbsp;&nbsp;RIN|n/a
-&nbsp;&nbsp;CHAN|per-entry attribute: X-DC-modified (see the [GEDCOM X file format specification](https://github.com/FamilySearch/gedcomx/blob/master/specifications/file-format-specification.md))
+&nbsp;&nbsp;CHAN|per-entry attribute: X-DC-modified (see the [GEDCOM X File Format specification](https://github.com/FamilySearch/gedcomx/blob/master/specifications/file-format-specification.md))
 &nbsp;&nbsp;&lt;NOTE_STRUCTURE>|(see NOTE_STRUCTURE)
 &nbsp;&nbsp;&lt;MULTIMEDIA_LINK>|(see MULTIMEDIA_LINK)
 
@@ -232,7 +232,7 @@ SUBM|gx:agent
 &nbsp;&nbsp;RFN|n/a
 &nbsp;&nbsp;RIN|n/a
 &nbsp;&nbsp;&lt;NOTE_STRUCTURE>|(see NOTE_STRUCTURE)
-&nbsp;&nbsp;CHAN|per-entry attribute: X-DC-modified (see the [GEDCOM X file format specification](https://github.com/FamilySearch/gedcomx/blob/master/specifications/file-format-specification.md))
+&nbsp;&nbsp;CHAN|per-entry attribute: X-DC-modified (see the [GEDCOM X File Format specification](https://github.com/FamilySearch/gedcomx/blob/master/specifications/file-format-specification.md))
 
 ### Substructures ###
 
@@ -264,7 +264,7 @@ ASSO|gx:relationship
 
 Legacy GEDCOM|GEDCOM X
 -------------|--------
-CHAN|becomes per-entry attribute for the containing entity: X-DC-modified (see the [GEDCOM X file format specification](https://github.com/FamilySearch/gedcomx/blob/master/specifications/file-format-specification.md))
+CHAN|becomes per-entry attribute for the containing entity: X-DC-modified (see the [GEDCOM X File Format specification](https://github.com/FamilySearch/gedcomx/blob/master/specifications/file-format-specification.md))
 
 #### CHILD_TO_FAMILY_LINK ####
 
