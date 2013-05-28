@@ -29,7 +29,7 @@ The first place you'll probably want to start is with an understanding of the
 the GEDCOM X data types (e.g. person, relationship, etc.) and how they relate to each other. The following is a
 [[UML|http://en.wikipedia.org/wiki/Unified_Modeling_Language]] diagram of the data model. To see it closer, click on the image.
 
-<div><a href="gedcomx-conceptual-model-core-UML-diagram.png"><img src="gedcomx-conceptual-model-core-UML-diagram.png" width="740" alt="UML Diagram"/></a></div>
+<div><a href="model.png"><img src="model.png" width="740" alt="UML Diagram"/></a></div>
 
 The Media Types
 ---------------
