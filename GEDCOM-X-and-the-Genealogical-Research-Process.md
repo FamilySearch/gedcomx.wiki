@@ -1,12 +1,23 @@
-The research process begins with a research _question_&mdash;i.e., "Question Asking".  Armed with an appropriate _question_, a researcher creates a search plan that identifies the _sources_ that need to be searched&mdash;the _sources_ (a) that are needed to satisfy the "reasonably exhaustive search" [Genealogical Proof Standard (GPS)](http://www.bcgcertification.org/resources/standard.html) requirement, and (b) that may contain _information_ suggesting answer(s) to the research _question_.  As the researcher executes this search plan, he gathers all of the _information_ that might suggest an answer the research question&mdash;i.e., "Information Gathering".  During this gathering phase, the researcher should avoid forming _answers_ to the _question_ (i.e., no _hypotheses_), focusing only on potential _evidence_ (i.e., _information_ suggesting _tentative answers_ to the research _question_).  When the researcher is done executing his search plan, he is presumably in possession of all "reasonably available" _evidence_.  The researcher then uses his gathered _evidence_ to form _hypotheses_ (i.e., _tentative answers_ to the research _question_ based on all gathered _evidence_) and subjects these _hypotheses_ to testing&mdash;i.e., "Hypothesis Testing".  A thorough researcher will consider all _hypotheses_ that can be reasonably construed from the _evidence_ gathered, testing each of them.  If a sole _hypothesis_ passes testing and all conflicting _evidence_ can be resolved&mdash;i.e. "Conclusion Accepting", this sole hypothesis is called a _conclusion_.  If he goes on to explain his _conclusion_ by demonstrating the five [GPS](http://www.bcgcertification.org/resources/standard.html) elements&mdash;i.e., "Proof Explained", the _conclusion_ becomes _proven_.
+###The Genealogical Research Process
 
 <div><a href="Genealogical%20Research%20Process.pdf"><img src="Genealogical%20Research%20Process.png" alt="Genealogical Research Process" /></a></div>
+
+####Question Asking
+The research process begins with a focused research _question_.
+####Information Gathering
+Armed with an appropriate _question_, a researcher creates a search plan.  This plan identifies all of _sources_ that need to be searched to satisfy the "reasonably exhaustive search" [Genealogical Proof Standard (GPS)](http://www.bcgcertification.org/resources/standard.html) requirement&mdash;i.e., all of the _sources_ that may contain _information_ suggesting answer(s) to the research _question_.  As the researcher executes this search plan, he should avoid forming _answers_ to the _question_ (i.e., no _hypotheses_), focusing only on potential _evidence_ (i.e., _information_ suggesting _tentative answers_ to the research _question_).
+####Hypothesis Testing
+When the researcher is done executing his search plan, he is presumably in possession of all "reasonably available" _evidence_.  The researcher then uses his gathered _evidence_ to form _hypotheses_ (i.e., _tentative answers_ to the research _question_ based on all gathered _evidence_) and subjects these _hypotheses_ to testing.  A thorough researcher will consider all _hypotheses_ that can be reasonably construed from the _evidence_ gathered, testing each of them.
+####Conclusion Accepting
+If a sole _hypothesis_ passes testing and all conflicting _evidence_ can be resolved, this sole hypothesis is called a _conclusion_.
+####Proof Explained
+If the researcher goes on to explain his _conclusion_ by demonstrating the five [GPS](http://www.bcgcertification.org/resources/standard.html) elements, the _conclusion_ becomes _proven_.
 
 ---
 
 ###Essential Data Concepts from the Genealogical Research Process
 
-The GEDCOM X project identifies the following as essential data concepts from the genealogical research process:
+The GEDCOM X project identifies the following as the essential data concepts from the genealogical research process (represented here by the following data domain diagram and bulleted list of definitions):
  
 <div><img src="Genealogical%20Research%20Process%20-%20Domain%20Model.png" alt="Genealogical Research Process - Data Domain" /></div>
 
@@ -22,7 +33,7 @@ The GEDCOM X project identifies the following as essential data concepts from th
 ###Modeling Data Concepts from the Genealogical Research Process in GEDCOM X
 
 ####_Questions_
-At this time, the core GEDCOM X model does not include a provision for modeling _Questions_ (research goals), but it might be a good candidate for a future [[extension|Extensions]].)
+At this time, the core GEDCOM X model does not include a provision for modeling _Questions_ (research goals), but it might be a good candidate for a future [[extension|Extensions]].
 
 ####_Answers_
 Use specializations of [`Subject`](https://github.com/FamilySearch/gedcomx/blob/master/specifications/conceptual-model-specification.md#subject) to record _Answers_ to research _Questions_.
