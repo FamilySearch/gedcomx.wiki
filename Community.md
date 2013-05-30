@@ -32,8 +32,7 @@ You might even be interested in following some of the people involved in the pro
 The project has [a blog](http://familysearch.github.com/gedcomx/) to which news, announcements, and other articles
 are posted.
 
-Got a question? Try [searching the issues database](https://github.com/FamilySearch/gedcomx/issues), the
-[stack overflow feed](http://stackoverflow.com/questions/tagged/gedcomx), or browsing the [[modeling recommendations|Modeling Recommendations]].
+Got a question that is not answered on the site? Try [searching the issues database](https://github.com/FamilySearch/gedcomx/issues).
 But don't be shy if your question still isn't answered! We recommend that you put your question in the form of an issue and submit it
 so we can discuss it. For example, if you've got a question about something regarding source references, create a new issue
 entitled "clarify source references regarding ..." and put a statement about what needs to be clarified in the description.
