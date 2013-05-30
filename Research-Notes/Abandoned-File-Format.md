@@ -1,3 +1,8 @@
+## Notice
+
+This document is considered as a research note and does not necessarily reflect current thinking and decisions. It was preserved
+for historical purposes.
+
 # Abandoned File Format
 
 This document contains the original proposal for the GEDCOM X file format. This proposal has been abandoned 

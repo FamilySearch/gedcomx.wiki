@@ -1,3 +1,10 @@
+## Notice
+
+This document is considered as a research note and does not necessarily reflect current thinking and decisions. It was preserved
+for historical purposes.
+
+# Date Model
+
 This page is intended as a spot to put use cases, requirements, and proposals for solving the needs of modeling genealogical dates.
 
 # Use Cases

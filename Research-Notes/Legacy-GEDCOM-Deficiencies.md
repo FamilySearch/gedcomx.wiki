@@ -1,3 +1,10 @@
+## Notice
+
+This document is considered as a research note and does not necessarily reflect current thinking and decisions. It was preserved
+for historical purposes.
+
+# Legacy GEDCOM Deficiencies
+
 The following is a list of identified deficiencies in the GEDCOM 5.5 file format that need to be addressed
 (or explicitly NOT addressed) with GEDCOM X:
 

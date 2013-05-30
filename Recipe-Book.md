@@ -9,9 +9,14 @@ A recipe intends to address a specific question about how the GEDCOM X model is 
 use case, there could be multiple, equally valid ways to address the requirements and a recipe intends to facilitate
 interoperability by officially recommending a specific use of the model.
 
-#### How to submit a modeling recommendation request ####
+#### How to submit a recipe request
 
-[Open up an issue at GitHub](https://github.com/FamilySearch/gedcomx/issues).
+[Open up an issue at GitHub](https://github.com/FamilySearch/gedcomx/issues) or start a thread using
+the [Users and Developers Forum](https://groups.google.com/forum/?fromgroups#!forum/gedcomx).
+
+#### Index of Recipes
+
+(Recipes are currently built and maintained in code.)
 
 <div class="get-started column span-20 first last">
   <a href="http://www.gedcomx.org/recipes.html">Index of Recipes</a>

@@ -1,3 +1,10 @@
+## Notice
+
+This document is considered as a research note and does not necessarily reflect current thinking and decisions. It was preserved
+for historical purposes.
+
+# Place Model
+
 [Issue #79](https://github.com/FamilySearch/gedcomx/issues/79) has triggered an extended discussion on what sort of Place model would best meet the needs
 of the genealogical community. This page is intended as a spot to put use cases, requirements, and proposals with summaries of the arguments for and against.
 Hopefully it results in more focused discussion and, ultimately, a consensus on the best way to proceed.

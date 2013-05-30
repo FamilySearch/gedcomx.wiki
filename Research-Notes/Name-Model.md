@@ -1,3 +1,10 @@
+## Notice
+
+This document is considered as a research note and does not necessarily reflect current thinking and decisions. It was preserved
+for historical purposes.
+
+# Name Model
+
 [Issue #193](https://github.com/daveyse/gedcomx/issues/193) has identified (among other things) the need to provide multiple values for names due to
 language/culture considerations. Also, there needs to be a method to track variations of a person's name. This page is intended as a spot to put
 use cases, requirements, and proposals for solving these needs, either as GEDCOM X specifications, or as extensions to GEDCOM X.
