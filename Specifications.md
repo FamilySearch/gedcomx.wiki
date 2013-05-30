@@ -1,8 +1,7 @@
 # The Specifications
 
-There are five distinct specifications that comprise GEDCOM X. Some specifications
-build on others. The formal specifications are maintained in a version-controlled
-and access-controlled repository.
+The GEDCOM X specification set is comprised of the following specifications, some of which build on others. The
+formal specifications are maintained in a version-controlled and access-controlled repository.
 
 * [The GEDCOM X Date Format](https://github.com/FamilySearch/gedcomx/blob/master/specifications/date-format-specification.md)
 * [The GEDCOM X Conceptual Model](https://github.com/FamilySearch/gedcomx/blob/master/specifications/conceptual-model-specification.md)
@@ -10,6 +9,9 @@ and access-controlled repository.
 * [The GEDCOM X JSON Serialization Format](https://github.com/FamilySearch/gedcomx/blob/master/specifications/json-format-specification.md)
 * [The GEDCOM X Standard Header Set](https://github.com/FamilySearch/gedcomx/blob/master/specifications/standard-header-set-specification.md)
 * [The GEDCOM X File Format](https://github.com/FamilySearch/gedcomx/blob/master/specifications/file-format-specification.md)
+* [GEDCOM X Event Types](https://github.com/FamilySearch/gedcomx/blob/master/specifications/event-types-specification.md)
+* [GEDCOM X Fact Types](https://github.com/FamilySearch/gedcomx/blob/master/specifications/fact-types-specification.md)
+* [GEDCOM X Name Part Qualifiers](https://github.com/FamilySearch/gedcomx/blob/master/specifications/name-part-qualifiers-specification.md)
 
 ## The GEDCOM X Date Format
 
@@ -40,9 +42,8 @@ sources.
 
 ## The GEDCOM X XML Serialization Format
 
-The GEDCOM X XML Serialization Format is a specification that defines the way that
-the GEDCOM X conceptual model is serialized to and deserialized from
-[XML](http://www.w3.org/TR/REC-xml/).
+The GEDCOM X XML Serialization Format is a specification that defines the way that the GEDCOM X Conceptual Model is serialized to
+and deserialized from [XML](http://www.w3.org/TR/REC-xml/).
 
 <div class="get-started column span-20 first last">
   <a href="https://github.com/FamilySearch/gedcomx/blob/master/specifications/xml-format-specification.md">The GEDCOM X XML Format</a>
@@ -54,9 +55,8 @@ the GEDCOM X conceptual model is serialized to and deserialized from
 
 ## The GEDCOM X JSON Serialization Format
 
-The GEDCOM X JSON Serialization Format is a specification that defines the way that
-the GEDCOM X conceptual model is serialized to and deserialized from
-[JSON](http://json.org).
+The GEDCOM X JSON Serialization Format is a specification that defines the way that the GEDCOM X Conceptual Model is serialized to
+and deserialized from [JSON](http://json.org).
 
 <div class="get-started column span-20 first last">
   <a href="https://github.com/FamilySearch/gedcomx/blob/master/specifications/json-format-specification.md">The GEDCOM X JSON Format</a>
@@ -68,8 +68,7 @@ the GEDCOM X conceptual model is serialized to and deserialized from
 
 ## The GEDCOM X Standard Header Set
 
-When processing a set of genealogical resources it is often useful&mdash;sometimes even
-necessary&mdash;to process metadata for the resource before processing it. Examples
+When processing a set of genealogical resources, it is often useful to process metadata for the resource before processing it. Examples
 of this kind of metadata include:
 
 * The data format for the resource.
@@ -91,17 +90,53 @@ recognized for genealogical resources and the mechanism for providing that metad
 
 ## The GEDCOM X File Format
 
-A GEDCOM X file is a bundle of digital genealogical resources. Resources reference other resources,
-which may be located within the same file or may be located external to the file.
-
-Perhaps the most familiar use of a GEDCOM X file is to bundle together conclusions about a pedigree. This
-research is composed of a lot of different resources such as persons, relationships, citations and images.
-The GEDCOM X File Format is designed to enable the bundling of all of these resources into a single file
-and to specify how each resource may reference (or link to) other resources, which are either
-bundled in the same file or are located external to the file, such as in an online database.
+A GEDCOM X file is a bundle of digital genealogical resources, such as data that has been gathered
+through the genealogical research process about persons, relationships, sources, images, etc.
+The GEDCOM X File Format defines a mechanism to bundle all of these resources into a single file
+and defines a mechanism whereby each resource within the bundle may refer to other resources within
+the same file.
 
 <div class="get-started column span-20 first last">
   <a href="https://github.com/FamilySearch/gedcomx/blob/master/specifications/file-format-specification.md">The GEDCOM X File Format</a>
+</div>
+
+&nbsp;
+
+-------------------------------
+
+## GEDCOM X Event Types
+
+The GEDCOM X Event Types specification provides a set of enumerated values that identify common event types that are relevant to
+genealogical research.
+
+<div class="get-started column span-20 first last">
+  <a href="https://github.com/FamilySearch/gedcomx/blob/master/specifications/event-types-specification.md">GEDCOM X Event Types</a>
+</div>
+
+&nbsp;
+
+-------------------------------
+
+## GEDCOM X Fact Types
+
+The GEDCOM X Fact Types specification provides a set of enumerated values that identify common fact types that are relevant to
+genealogical research.
+
+<div class="get-started column span-20 first last">
+  <a href="https://github.com/FamilySearch/gedcomx/blob/master/specifications/fact-types-specification.md">GEDCOM X Fact Types</a>
+</div>
+
+&nbsp;
+
+-------------------------------
+
+## GEDCOM X Name Part Qualifiers
+
+The GEDCOM X Name Part Qualifiers specification provides a set of enumerated values that identify common qualifiers of name parts that
+are relevant to genealogical research.
+
+<div class="get-started column span-20 first last">
+  <a href="https://github.com/FamilySearch/gedcomx/blob/master/specifications/name-part-qualifiers-specification.md">GEDCOM X Name Part Qualifiers</a>
 </div>
 
 &nbsp;

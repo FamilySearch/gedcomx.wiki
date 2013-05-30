@@ -40,7 +40,7 @@ the development process has been playing out.
 GEDCOM X Development
 --------------------
 
-GEDCOM X is defined by its set of [specification documents|Specs], which are maintained at [Github](https://github.com).
+GEDCOM X is defined by its set of [specification documents|Specifications], which are maintained at [Github](https://github.com).
 The official GEDCOM X repository is established by [FamilySearch](http://familysearch.org) at
 [FamilySearch/gedcomx](https://github.com/FamilySearch/gedcomx). Issues are managed by the
 [issue tracker](https://github.com/FamilySearch/gedcomx/issues). Documentation is managed

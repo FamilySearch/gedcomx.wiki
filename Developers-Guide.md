@@ -1,6 +1,6 @@
 ### Quick Links
 
-* [[Specs]]
+* [[Specifications]]
 * [Conceptual Model](https://github.com/FamilySearch/gedcomx/blob/master/specifications/conceptual-model-specification.md)
 * [[Code]]
 * [File Format](https://github.com/FamilySearch/gedcomx/blob/master/specifications/file-format-specification.md)
@@ -10,14 +10,13 @@ Introduction
 
 Welcome. This developers guide is intended to help you get started using GEDCOM X in your development.
 
-GEDCOM X is actually a set of specifications, so the first thing you have to do is identify which ones
-you care about. Here's how it's laid out:
+GEDCOM X is really just a set of specifications, so the first thing you have to do is identify which ones
+you care about. For the complete specification set, refer to [[Specifications]], but here are some of
+the most relevant to developers:
 
-* [The GEDCOM X Date Format](https://github.com/FamilySearch/gedcomx/blob/master/specifications/date-format-specification.md) specifies how to represent genealogical dates.
 * [The GEDCOM X Conceptual Model](https://github.com/FamilySearch/gedcomx/blob/master/specifications/conceptual-model-specification.md) specifies an abstract conceptual model for genealogical data, independent of any serialization format.
 * [The GEDCOM X XML Serialization Format](https://github.com/FamilySearch/gedcomx/blob/master/specifications/xml-format-specification.md) specifies how to represent the conceptual model in XML.
 * [The GEDCOM X JSON Serialization Format](https://github.com/FamilySearch/gedcomx/blob/master/specifications/json-format-specification.md) specifies how to represent the conceptual model in JSON.
-* [The GEDCOM X Standard Header Set](https://github.com/FamilySearch/gedcomx/blob/master/specifications/standard-header-set-specification.md) specifies a standard set of "headers" which can be used to provide genealogical metadata for resources.
 * [The GEDCOM X File Format](https://github.com/FamilySearch/gedcomx/blob/master/specifications/file-format-specification.md) specifies how to bundle up genealogical data into a file.
 
 The Conceptual Model

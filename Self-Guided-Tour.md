@@ -15,7 +15,7 @@ The official home for the GEDCOM X project is at [FamilySearch/gedcomx](https://
 Note that the first thing you'll see when you visit the project is the source repository. The source repository
 is the canonical place for the specification documents that define GEDCOM X, which are located in the
 [/specifications](https://github.com/FamilySearch/gedcomx/tree/master/specifications) directory. For more information
-about the specifications, see [[Specs]].
+about the specifications, see [[Specifications]].
 
 Since you're here at the main project, go ahead and click on the "Watch" button at the top-right of the page.
 When you "watch" a project, you'll start getting notifications about the project's activity. You can configure
