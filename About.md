@@ -62,8 +62,9 @@ The GEDCOM X [Conceptual Model](https://github.com/FamilySearch/gedcomx/blob/mas
 defines the genealogical data types with their associated properties. Specific serialization formats (e.g. [XML](https://github.com/FamilySearch/gedcomx/blob/master/specifications/xml-format-specification.md),
 [JSON](https://github.com/FamilySearch/gedcomx/blob/master/specifications/json-format-specification.md)) are defined to describe
 how the data is written to a file or exchanged over the Internet. You may also be interested in learning more about
-how [[GEDCOM X is being extended|Extensions]] to provide for additional use cases, such as [Web service APIs](https://github.com/FamilySearch/gedcomx-rs)
-and [field-based record data extracted from digital images](https://github.com/FamilySearch/gedcomx-record).
+how [[GEDCOM X is being extended|Extensions]] to provide for additional use cases, such as [Web service APIs](https://github.com/FamilySearch/gedcomx-rs),
+[field-based record data extracted from digital images](https://github.com/FamilySearch/gedcomx-record), and
+[citation fields and citation templates](https://github.com/FamilySearch/gedcomx-citation).
 
 Here for the Long Term
 ----------------------

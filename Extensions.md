@@ -18,3 +18,7 @@ Here are some of the known GEDCOM X extensions:
 
     The GEDCOM X Record extension defines a set of data types and their associated serialization formats for the purposes of exchanging
     the results of large-scale, field-based extraction of record data from digital images.
+
+*   [Citation Extension](https://github.com/FamilySearch/gedcomx-citation)
+
+    The GEDCOM X Citation extension defines support for citation fields, citation templates, and their associated enumerated values.
