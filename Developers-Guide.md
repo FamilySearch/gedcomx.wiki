@@ -14,7 +14,7 @@ Welcome. This developers guide is intended to help you get started using GEDCOM 
 GEDCOM X is actually a set of specifications, so the first thing you have to do is identify which ones
 you care about. Here's how it's laid out:
 
-* [The GEDCOM X Date Format](https://github.com/FamilySearch/gedcomx/blob/master/specifications/date-model-specification.md) specifies how to represent genealogical dates.
+* [The GEDCOM X Date Format](https://github.com/FamilySearch/gedcomx/blob/master/specifications/date-format-specification.md) specifies how to represent genealogical dates.
 * [The GEDCOM X Conceptual Model](https://github.com/FamilySearch/gedcomx/blob/master/specifications/conceptual-model-specification.md) specifies an abstract conceptual model for genealogical data, independent of any serialization format.
 * [The GEDCOM X XML Serialization Format](https://github.com/FamilySearch/gedcomx/blob/master/specifications/xml-format-specification.md) specifies how to represent the conceptual model in XML.
 * [The GEDCOM X JSON Serialization Format](https://github.com/FamilySearch/gedcomx/blob/master/specifications/json-format-specification.md) specifies how to represent the conceptual model in JSON.
