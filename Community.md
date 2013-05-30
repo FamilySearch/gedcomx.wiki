@@ -12,8 +12,9 @@ Community
 Getting Started
 ---------------
 
-The GEDCOM X project is maintained at [[Github|https://github.com]], allowing us to leverage the powerful
-collaboration features that Github provides.
+The GEDCOM X project is developed and maintained at [[Github|https://github.com]], allowing us to leverage the powerful
+collaboration features that Github provides. Github has accumulated a lot of great resources on how to get started at
+[github:help](http://help.github.com/).
 
 If you haven't worked with Git yet, now's the time to start! (We promise, you'll never go back.) Github
 has accumulated a lot of great resources on how to get started at [github:help](http://help.github.com/).
@@ -32,33 +33,15 @@ You might even be interested in following some of the people involved in the pro
 The project has [a blog](http://familysearch.github.com/gedcomx/) to which news, announcements, and other articles
 are posted.
 
-Got a question that is not answered on the site? Try [searching the issues database](https://github.com/FamilySearch/gedcomx/issues).
-But don't be shy if your question still isn't answered! We recommend that you put your question in the form of an issue and submit it
-so we can discuss it. For example, if you've got a question about something regarding source references, create a new issue
-entitled "clarify source references regarding ..." and put a statement about what needs to be clarified in the description.
-There is always room for another [[recipe request|Recipe Book]].
+Got a question? You're welcome to use the [GEDCOM X Users and Developers Forum](https://groups.google.com/forum/?fromgroups#!forum/gedcomx).
+You could also try searching through the [Github Issue Forum](https://github.com/FamilySearch/gedcomx/issues) where much of
+the development process has been playing out.
 
-We don't have a mailing list. Yet. If you feel like you'd like to take a stab
-at convincing us that we need one, leave your comment on
-[issue #42](https://github.com/FamilySearch/gedcomx/issues/42)
+GEDCOM X Development
+--------------------
 
-GEDCOM X Development Platform
------------------------------
-
-GEDCOM X is defined by its set of [specification documents|Specs], which are maintained at
-[Github](https://github.com). The official GEDCOM X repository is established by
-[FamilySearch](http://familysearch.org) at [FamilySearch/gedcomx](https://github.com/FamilySearch/gedcomx).
-Issues are managed by the [issue tracker](https://github.com/FamilySearch/gedcomx/issues). Documentation is managed
+GEDCOM X is defined by its set of [specification documents|Specs], which are maintained at [Github](https://github.com).
+The official GEDCOM X repository is established by [FamilySearch](http://familysearch.org) at
+[FamilySearch/gedcomx](https://github.com/FamilySearch/gedcomx). Issues are managed by the
+[issue tracker](https://github.com/FamilySearch/gedcomx/issues). Documentation is managed
 [by the wiki](https://github.com/FamilySearch/gedcomx/wiki).
-
-Contributing Patches, Proposals, and Extensions
------------------------------------------------
-
-If GEDCOM X is missing something, please consider making it better! Don't be shy about 
-[forking the repo](http://help.github.com/fork-a-repo) and [sending a pull request](http://help.github.com/pull-requests).
-Also use the [issue tracker](https://github.com/FamilySearch/gedcomx/issues) to open up
-and issue and start a conversation. For larger changes (such as a new extension proposal), you
-may need to create a new document on the [[wiki|https://github.com/FamilySearch/gedcomx/wiki]] that defines 
-the formal proposal.
-
-And there's always room for another [[recipe|Recipe Book]].
