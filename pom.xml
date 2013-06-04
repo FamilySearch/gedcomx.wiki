@@ -11,15 +11,15 @@
     <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
     <gollum.site.sh>${basedir}/gollum-site.sh</gollum.site.sh>
     <gae.version>1.6.3</gae.version>
-    <gedcomx.version>0.35.0</gedcomx.version>
-    <gedcomx.specs.version>0.34.0</gedcomx.specs.version>
+    <gedcomx.version>0.40.0</gedcomx.version>
+    <gedcomx.specs.version>0.36.0-SNAPSHOT</gedcomx.specs.version>
   </properties>
 
   <dependencies>
     <dependency>
       <groupId>org.gedcomx</groupId>
       <artifactId>gedcomx-specifications</artifactId>
-      <version>${gedcomx.version}</version>
+      <version>${gedcomx.specs.version}</version>
       <scope>provided</scope>
     </dependency>
     <dependency>
@@ -147,7 +147,7 @@
                 <artifactItem>
                   <groupId>org.gedcomx</groupId>
                   <artifactId>gedcomx-specifications</artifactId>
-                  <version>${gedcomx.version}</version>
+                  <version>${gedcomx.specs.version}</version>
                   <type>zip</type>
                   <classifier>uml</classifier>
                   <outputDirectory>${project.build.directory}/${project.build.finalName}</outputDirectory>
@@ -176,6 +176,9 @@
           <dependencySourceIncludes>
             <dependencySourceInclude>org.gedcomx:*</dependencySourceInclude>
           </dependencySourceIncludes>
+          <dependencySourceExcludes>
+            <dependencySourceExclude>org.gedcomx:gedcomx-specifications:*</dependencySourceExclude>
+          </dependencySourceExcludes>
           <doctitle>GEDCOM X Java API</doctitle>
           <bottom>
             <![CDATA[<a rel="license" href="http://creativecommons.org/licenses/by-sa/3.0/"><img alt="Creative Commons License" style="border-width:0" src="http://i.creativecommons.org/l/by-sa/3.0/80x15.png" /></a><br />
