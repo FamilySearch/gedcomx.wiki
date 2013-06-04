@@ -3,6 +3,132 @@
  "http://java.sun.com/dtd/web-app_2_3.dtd" >
 
 <web-app>
+  <servlet>
+    <servlet-name>conceptual-model-identifier</servlet-name>
+    <servlet-class>org.gedcomx.servlets.RedirectServlet</servlet-class>
+    <init-param>
+      <param-name>location</param-name>
+      <param-value>https://github.com/FamilySearch/gedcomx/blob/master/specifications/conceptual-model-specification.md</param-value>
+    </init-param>
+  </servlet>
+
+  <servlet>
+    <servlet-name>date-format-identifier</servlet-name>
+    <servlet-class>org.gedcomx.servlets.RedirectServlet</servlet-class>
+    <init-param>
+      <param-name>location</param-name>
+      <param-value>https://github.com/FamilySearch/gedcomx/blob/master/specifications/date-format-specification.md</param-value>
+    </init-param>
+  </servlet>
+
+  <servlet>
+    <servlet-name>event-types-identifier</servlet-name>
+    <servlet-class>org.gedcomx.servlets.RedirectServlet</servlet-class>
+    <init-param>
+      <param-name>location</param-name>
+      <param-value>https://github.com/FamilySearch/gedcomx/blob/master/specifications/event-types-specification.md</param-value>
+    </init-param>
+  </servlet>
+
+  <servlet>
+    <servlet-name>fact-types-identifier</servlet-name>
+    <servlet-class>org.gedcomx.servlets.RedirectServlet</servlet-class>
+    <init-param>
+      <param-name>location</param-name>
+      <param-value>https://github.com/FamilySearch/gedcomx/blob/master/specifications/fact-types-specification.md</param-value>
+    </init-param>
+  </servlet>
+
+  <servlet>
+    <servlet-name>name-part-qualifiers-identifier</servlet-name>
+    <servlet-class>org.gedcomx.servlets.RedirectServlet</servlet-class>
+    <init-param>
+      <param-name>location</param-name>
+      <param-value>https://github.com/FamilySearch/gedcomx/blob/master/specifications/name-part-qualifiers-specification.md</param-value>
+    </init-param>
+  </servlet>
+
+  <servlet>
+    <servlet-name>file-format-identifier</servlet-name>
+    <servlet-class>org.gedcomx.servlets.RedirectServlet</servlet-class>
+    <init-param>
+      <param-name>location</param-name>
+      <param-value>https://github.com/FamilySearch/gedcomx/blob/master/specifications/file-format-specification.md</param-value>
+    </init-param>
+  </servlet>
+
+  <servlet>
+    <servlet-name>json-format-identifier</servlet-name>
+    <servlet-class>org.gedcomx.servlets.RedirectServlet</servlet-class>
+    <init-param>
+      <param-name>location</param-name>
+      <param-value>https://github.com/FamilySearch/gedcomx/blob/master/specifications/json-format-specification.md</param-value>
+    </init-param>
+  </servlet>
+
+  <servlet>
+    <servlet-name>xml-format-identifier</servlet-name>
+    <servlet-class>org.gedcomx.servlets.RedirectServlet</servlet-class>
+    <init-param>
+      <param-name>location</param-name>
+      <param-value>https://github.com/FamilySearch/gedcomx/blob/master/specifications/xml-format-specification.md</param-value>
+    </init-param>
+  </servlet>
+
+  <servlet>
+    <servlet-name>headers-identifier</servlet-name>
+    <servlet-class>org.gedcomx.servlets.RedirectServlet</servlet-class>
+    <init-param>
+      <param-name>location</param-name>
+      <param-value>https://github.com/FamilySearch/gedcomx/blob/master/specifications/standard-header-set-specification.md</param-value>
+    </init-param>
+  </servlet>
+
+  <servlet-mapping>
+    <servlet-name>conceptual-model-identifier</servlet-name>
+    <url-pattern>/conceptual-model/v1</url-pattern>
+  </servlet-mapping>
+
+  <servlet-mapping>
+    <servlet-name>date-format-identifier</servlet-name>
+    <url-pattern>/date/v1</url-pattern>
+  </servlet-mapping>
+
+  <servlet-mapping>
+    <servlet-name>event-types-identifier</servlet-name>
+    <url-pattern>/event-types/v1</url-pattern>
+  </servlet-mapping>
+
+  <servlet-mapping>
+    <servlet-name>fact-types-identifier</servlet-name>
+    <url-pattern>/fact-types/v1</url-pattern>
+  </servlet-mapping>
+
+  <servlet-mapping>
+    <servlet-name>name-part-qualifiers-identifier</servlet-name>
+    <url-pattern>/name-part-qualifiers/v1</url-pattern>
+  </servlet-mapping>
+
+  <servlet-mapping>
+    <servlet-name>file-format-identifier</servlet-name>
+    <url-pattern>/file/v1</url-pattern>
+  </servlet-mapping>
+
+  <servlet-mapping>
+    <servlet-name>json-format-identifier</servlet-name>
+    <url-pattern>/json/v1</url-pattern>
+  </servlet-mapping>
+
+  <servlet-mapping>
+    <servlet-name>xml-format-identifier</servlet-name>
+    <url-pattern>/xml/v1</url-pattern>
+  </servlet-mapping>
+
+  <servlet-mapping>
+    <servlet-name>headers-identifier</servlet-name>
+    <url-pattern>/headers/v1</url-pattern>
+  </servlet-mapping>
+
   <error-page>
     <error-code>404</error-code>
     <location>/404.html</location>
