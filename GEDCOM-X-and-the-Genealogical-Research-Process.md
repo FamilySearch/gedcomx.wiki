@@ -30,11 +30,6 @@ The GEDCOM X project identifies the following as the essential data concepts fro
 * __*Conclusion*__ &mdash; an accepted _Answer_ to a research _Question_; a _Hypothesis_ that has passed testing and for which conflicts can be resolved
 * __*Proof*__ &mdash; a _Conclusion_ **explained** in writing; an explanation that demonstrates the five [GPS](http://www.bcgcertification.org/resources/standard.html) elements
 
-If you are not familiar with the genealogical research process as it has been touched upon here, you might consider the following resources for a more in-depth study of the topic:
-* Jones, Thomas W. _Mastering Genealogical Proof_. Arlington, VA: National Genealogical Society, 2013.
-* Board for Certification of Genealogists. _BCG Genealogical Standards Manual_. Orem, Utah: Ancestry Publishing, 2000.
-* Rose, Christine. _Genealogical Proof Standard: Building a Solid Case_. 3rd revised edition. San Jose, California: CR Publications, 2009.
-
 
 ###Modeling Data Concepts from the Genealogical Research Process in GEDCOM X
 
@@ -58,6 +53,15 @@ Use a [`SourceDescription`](https://github.com/FamilySearch/gedcomx/blob/master/
 
 ####_Analysis_ and _Proof_
 Use a [`Document`](https://github.com/FamilySearch/gedcomx/blob/master/specifications/conceptual-model-specification.md#document) of type `http://gedcomx.org/Analysis` to record analyses and/or proof arguments.  To support more complex narrative layout needs (e.g., footnotes, tables, images, etc.), the [`Document`](https://github.com/FamilySearch/gedcomx/blob/master/specifications/conceptual-model-specification.md#document) class includes an option for XHTML text (see `Document.textType`).  Associate an analysis document with the entities being analyzed via the `analysis` property (found in [`EvidenceReference`](https://github.com/FamilySearch/gedcomx/blob/master/specifications/conceptual-model-specification.md#evidence-reference), [`SourceDescription`](https://github.com/FamilySearch/gedcomx/blob/master/specifications/conceptual-model-specification.md#source-description) and all specializations of [`Conclusion`]( https://github.com/FamilySearch/gedcomx/blob/master/specifications/conceptual-model-specification.md#conclusion)).
+
+
+###Further Reading
+
+If you are not familiar with the genealogical research process as it has been touched upon here, you might consider the following resources for a more in-depth study of the topic:
+* Jones, Thomas W. _Mastering Genealogical Proof_. Arlington, VA: National Genealogical Society, 2013.
+* Rose, Christine. _Genealogical Proof Standard: Building a Solid Case_. 3rd revised edition. San Jose, California: CR Publications, 2009.
+* Board for Certification of Genealogists. _BCG Genealogical Standards Manual_. Orem, Utah: Ancestry Publishing, 2000.
+
 
 ----
 <div><a name="footnote1" /><a href="#footnoteref1">1</a>. Thomas W. Jones, <i>Mastering Genealogical Proof</i> (Arlington, VA: National Genealogical Society, 2013), 139.</div>
