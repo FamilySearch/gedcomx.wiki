@@ -28,7 +28,13 @@ The GEDCOM X project identifies the following as the essential data concepts fro
 * __*Analysis*__ &mdash; notes or narrative text about the result of two processes: _(a)_ recognizing the _Information_ items a _Source_ contains that are likely to answer a research question; _(b)_ considering the characteristics, purpose, and history of a _Source_ and its relevant _Information_ items in order to determine their likely accuracy<sup><a name="footnoteref5"/><a href="#footnote5">5</a></sup>
 * __*Hypothesis*__ &mdash; a tentative _Answer_ to a research _Question_ resulting from correlating two or more independent items of _Evidence_
 * __*Conclusion*__ &mdash; an accepted _Answer_ to a research _Question_; a _Hypothesis_ that has passed testing and for which conflicts can be resolved
-* __*Proof*__ &mdash; a _Conclusion_ **explained**; an explanation that demonstrates the five [GPS](http://www.bcgcertification.org/resources/standard.html) elements
+* __*Proof*__ &mdash; a _Conclusion_ **explained** in writing; an explanation that demonstrates the five [GPS](http://www.bcgcertification.org/resources/standard.html) elements
+
+If you are not familiar with the genealogical research process as it has been touched upon here, you might consider the following resources for a more in-depth study of the topic:
+* Jones, Thomas W. _Mastering Genealogical Proof_. Arlington, VA: National Genealogical Society, 2013.
+* Board for Certification of Genealogists. _BCG Genealogical Standards Manual_. Orem, Utah: Ancestry Publishing, 2000.
+* Rose, Christine. _Genealogical Proof Standard: Building a Solid Case_. 3rd revised edition. San Jose, California: CR Publications, 2009.
+
 
 ###Modeling Data Concepts from the Genealogical Research Process in GEDCOM X
 
