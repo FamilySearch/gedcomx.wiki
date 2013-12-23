@@ -71,7 +71,7 @@ To explore how these concepts are represented in JSON, explore the [JSON media t
 
 The official specifications of these media types provide the canonical definitions, but there is also some non-normative
 documentation that is generated from the [Java implementation of the GEDCOM X specifications](https://github.com/FamilySearch/gedcomx-java).
-You can see this documentation at the [media types index](http://www.gedcomx.org/media-types.html), where you can see how
+You can see this documentation at the [data formats index](http://www.gedcomx.org/data-formats.html), where you can see how
 GEDCOM X data is represented in XML and/or JSON. As you descend into this documentation, you'll find the documentation for
 each data type. For example, the [person XML type](http://www.gedcomx.org/gx_Person_xml.html) provides some details about
 how a `Person` is serialized to XML. There is similar documentation for the [person JSON type](http://www.gedcomx.org/gx_Person_json.html).

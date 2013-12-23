@@ -16,10 +16,4 @@ the [Users and Developers Forum](https://groups.google.com/forum/?fromgroups#!fo
 
 #### Index of Recipes
 
-(Recipes are currently built and maintained in code.)
-
-<div class="get-started column span-20 first last">
-  <a href="http://www.gedcomx.org/recipes.html">Index of Recipes</a>
-</div>
-
-&nbsp;
+(Currently under development.)

@@ -45,7 +45,7 @@ see their respective specifications:
 * [The GEDCOM X XML Serialization Format](https://github.com/FamilySearch/gedcomx/blob/master/specifications/xml-format-specification.md) (application/x-gedcom-v1+xml)
 * [The GEDCOM X JSON Serialization Format](https://github.com/FamilySearch/gedcomx/blob/master/specifications/json-format-specification.md) (application/x-gedcom-v1+json)
 
-There is also some [non-normative reference documentation provided](http://www.gedcomx.org/media-types.html).
+There is also some [non-normative reference documentation provided](http://www.gedcomx.org/data-formats.html).
 
 Code
 ----
