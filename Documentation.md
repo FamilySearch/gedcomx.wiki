@@ -1,14 +1,19 @@
 #### Quick Links
 
+* [[Primer]]
 * [[Specifications]]
-* [Conceptual Model](https://github.com/FamilySearch/gedcomx/blob/master/specifications/conceptual-model-specification.md)
+* [[Recipe Book]]
 * [[Code]]
-* [File Format](https://github.com/FamilySearch/gedcomx/blob/master/specifications/file-format-specification.md)
 
-Introduction
-------------
+# Introduction
 
-Welcome. This developers guide is intended to help you get started using GEDCOM X in your development.
+Welcome. This developers guide is intended to help you get started using GEDCOM X to exchange genealogical data.
+
+# The Primer
+
+The [GEDCOM X Primer](Primer) is being developed to provide an overview of GEDCOM X and how it can be used to represent genealogical data.
+
+# The Specifications
 
 GEDCOM X is really just a set of specifications, so the first thing you have to do is identify which ones
 you care about. For the complete specification set, refer to [[Specifications]], but here are some of
@@ -19,36 +24,12 @@ the most relevant to developers:
 * [The GEDCOM X JSON Serialization Format](https://github.com/FamilySearch/gedcomx/blob/master/specifications/json-format-specification.md) specifies how to represent the conceptual model in JSON.
 * [The GEDCOM X File Format](https://github.com/FamilySearch/gedcomx/blob/master/specifications/file-format-specification.md) specifies how to bundle up genealogical data into a file.
 
-The Conceptual Model
---------------------
+# Recipe Book
 
-The first place you'll probably want to start is with an understanding of the
-[GEDCOM X Conceptual Model](https://github.com/FamilySearch/gedcomx/blob/master/specifications/conceptual-model-specification.md), which defines
-the GEDCOM X data types (e.g. person, relationship, etc.) and how they relate to each other.
+The [GEDCOM X Recipe Book](Recipe Book) provides a set of practical examples that demonstrate how GEDCOM X can be used to capture
+data from the genealogical research process.
 
-The following is a [[UML|http://en.wikipedia.org/wiki/Unified_Modeling_Language]] diagram of the data model. To see it closer, click
-on the image.
-
-<div><a href="gedcomx-conceptual-model-uml.png"><img src="gedcomx-conceptual-model-uml.png" width="740" alt="UML Diagram"/></a></div>
-
-And this is a different visualization of the same data model.
-
-<div><a href="conceptual-model-graph.png"><img src="conceptual-model-graph.png" width="740" alt="Model Visualization"/></a></div>
-
-The Media Types
----------------
-
-GEDCOM X defines both an XML media type and a JSON media type for the conceptual model, and there may be
-definitions provided in the future for other media types. For the formal descriptions of these media types,
-see their respective specifications:
-
-* [The GEDCOM X XML Serialization Format](https://github.com/FamilySearch/gedcomx/blob/master/specifications/xml-format-specification.md) (application/x-gedcom-v1+xml)
-* [The GEDCOM X JSON Serialization Format](https://github.com/FamilySearch/gedcomx/blob/master/specifications/json-format-specification.md) (application/x-gedcom-v1+json)
-
-There is also some [non-normative reference documentation provided](http://www.gedcomx.org/data-formats.html).
-
-Code
-----
+# Code
 
 There might be some code that you could use to start development. And as you develop, we'd love you to contribute your
 tools and libraries back to the community. Visit [[Code]] for more information.
