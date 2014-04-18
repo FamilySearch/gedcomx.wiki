@@ -16,5 +16,5 @@ the [Users and Developers Forum](https://groups.google.com/forum/?fromgroups#!fo
 
 #### Index of Recipes
 
-* [[Birth Information|recipes/birth-information]]
-* [[Death Information|recipes/death-information]]
+* [[Birth Information|recipe-birth-information]]
+* [[Death Information|recipe-death-information]]

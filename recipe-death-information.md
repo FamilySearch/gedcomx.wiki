@@ -2,7 +2,7 @@
 
 ## Summary
 
-During research for During research for WONG Aloiau (born 1848, Guangdong, China, son of WONG Hin Tai and CHUN Shee, id [`https://familysearch.org/ark:/61903/4:1:LDKP-MK3`](https://familysearch.org/ark:/61903/4:1:LDKP-MK3)), a researcher visits a grave marker in Honolulu, Hawaii, and takes a digital photograph of the grave marker.  The marker is described by providing a title, citation, and other metadata. A transcription of the marker (which is in Chinese) is provided, as is a translation. Information about the name, birth, death, and burial is extracted from the marker. The extracted information is assembled together with information extracted from other records to aggregate what is presumed to be known about WONG Aloiau.
+During research for WONG Aloiau (born 1848, Guangdong, China, son of WONG Hin Tai and CHUN Shee, id [`https://familysearch.org/ark:/61903/4:1:LDKP-MK3`](https://familysearch.org/ark:/61903/4:1:LDKP-MK3)), a researcher visits a grave marker in Honolulu, Hawaii, and takes a digital photograph of the grave marker.  The marker is described by providing a title, citation, and other metadata. A transcription of the marker (which is in Chinese) is provided, as is a translation. Information about the name, birth, death, and burial is extracted from the marker. The extracted information is assembled together with information extracted from other records to aggregate what is presumed to be known about WONG Aloiau.
 
 ## Gathering the Information
 

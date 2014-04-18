@@ -32,4 +32,6 @@ data from the genealogical research process.
 # Code
 
 There might be some code that you could use to start development. And as you develop, we'd love you to contribute your
-tools and libraries back to the community. Visit [[Code]] for more information.
+tools and libraries back to the community. Visit [[Code]] for more information. There is also some
+[non-normative reference documentation available](http://www.gedcomx.org/data-formats.html) that has been generated from the
+[`gedcomx-java`](https://github.com/FamilySearch/gedcomx-java) code.
