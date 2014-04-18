@@ -11,7 +11,7 @@ Welcome. This developers guide is intended to help you get started using GEDCOM 
 
 # The Primer
 
-The [GEDCOM X Primer](Primer) is being developed to provide an overview of GEDCOM X and how it can be used to represent genealogical data.
+The [[GEDCOM X Primer|Primer]] is being developed to provide an overview of GEDCOM X and how it can be used to represent genealogical data.
 
 # The Specifications
 
@@ -26,7 +26,7 @@ the most relevant to developers:
 
 # Recipe Book
 
-The [GEDCOM X Recipe Book](Recipe Book) provides a set of practical examples that demonstrate how GEDCOM X can be used to capture
+The [[GEDCOM X Recipe Book|Recipe Book]] provides a set of practical examples that demonstrate how GEDCOM X can be used to capture
 data from the genealogical research process.
 
 # Code
