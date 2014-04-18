@@ -6,7 +6,7 @@ Getting Started
 If you're new here, try the [[Self Guided Tour]] of the project, which is designed to help you feel comfortable participating
 in the project. If you'd rather not go through a tour, the [[Community]] page pretty much summarizes it.
 
-To learn how to produce and consume GEDCOM X from your application, take a look at the [[Developers Guide]].
+To learn how to produce and consume GEDCOM X from your application, take a look at the [[Documentation]].
 
 Some of you may actually enjoy reading formal specifications. If this is you, [[click here for the specs|Specifications]].
 

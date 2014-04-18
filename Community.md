@@ -1,7 +1,7 @@
 Community
 ---------
 
-### Quick Links ###
+#### Quick Links
 
 * [[Home|http://www.gedcomx.org/Home.html]]
 * [[Official Repository|https://github.com/FamilySearch/gedcomx]]

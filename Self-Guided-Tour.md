@@ -57,9 +57,8 @@ but will get pushed out with the next build.
 
 Now let's take a look at some of the contents of the site.
 
-The [[Developers Guide]] is intended to give developers the foundation for understanding how to use GEDCOM X from a
-practical point of view. There's also some [[Code]] documentation that will get you closer to some actual running
-code.
+The [[Documentation]] is intended to provide a reference for how to use GEDCOM X to represent genealogical data.
+We've also bootstrapped some [[Code]] you can leverage to start working GEDCOM X today.
 
 The GEDCOM X project specifies in a _conceptual model_ the important concepts and data types that are used to represent
 genealogical data.  These core data concepts are defined independent of their representation, establishing a basis for

@@ -1,4 +1,4 @@
-### Quick Links
+#### Quick Links
 
 * [[Specifications]]
 * [Conceptual Model](https://github.com/FamilySearch/gedcomx/blob/master/specifications/conceptual-model-specification.md)

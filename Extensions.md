@@ -1,4 +1,4 @@
-### Quick Links
+#### Quick Links
 
 * [GEDCOM X Web Services Extension](https://github.com/FamilySearch/gedcomx-rs)
 

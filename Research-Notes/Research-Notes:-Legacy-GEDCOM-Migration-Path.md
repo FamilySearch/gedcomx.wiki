@@ -29,7 +29,7 @@ The legacy GEDCOM grammar also defines the concept of an `xref_ID` which is used
 piece of data (i.e. "record") that can be used to reference that data from other data using a "pointer".
 
 GEDCOM X uses URIs to identify and reference resources using the `id` attribute and the `resource` attribute respectively. For
-more information, see the [[Developers Guide]].
+more information, see the [[Documentation]].
 
 Lineage-Linked Data
 -------------------
