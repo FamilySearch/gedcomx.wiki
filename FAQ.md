@@ -1,8 +1,3 @@
-**What about FHISO?**
-
-We like FHISO, and we're trying to do what we can to support their vision. We're looking forward to seeing what comes
-of their good efforts. See [Whence FHISO](http://familysearch.github.com/gedcomx//2012/08/15/whence-fhiso.html).
-
 **Is GEDCOM X backwards-compatible? Can GEDCOM X be read by consumers of legacy GEDCOM?**
 
 No, a new parser is needed. But there is a lossless conversion from legacy GEDCOM to GEDCOM X. And there are
