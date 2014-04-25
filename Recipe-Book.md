@@ -18,3 +18,4 @@ the [Users and Developers Forum](https://groups.google.com/forum/?fromgroups#!fo
 
 * [[Birth Information|recipe-birth-information]]
 * [[Death Information|recipe-death-information]]
+* [[Marriage Information|recipe-marriage-information]]
