@@ -20,3 +20,4 @@ the [Users and Developers Forum](https://groups.google.com/forum/?fromgroups#!fo
 * [[Death Information|recipe-death-information]]
 * [[Marriage Information|recipe-marriage-information]]
 * [[Names of Persons|recipe-names]]
+* [[Miscellaneous Facts and Events|recipe-misc-facts-events]]
