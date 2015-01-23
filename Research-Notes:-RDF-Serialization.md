@@ -13,8 +13,8 @@ This page is intended to post ideas about how to serialize the GEDCOMX data mode
 
 ## Questions to be answered:
 * Should the ontology be self-sufficient, with pure GEDCOMX vocabulary?
-** A linked ontology? (equivalencies and subtype relationships to FOAF, BIO, DC, REL, etc.)
-** A minimal ontology? (use FOAF, BIO, DC, REL, etc. as much as possible, and fill in the gaps)
+  * A linked ontology? (equivalencies and subtype relationships to FOAF, BIO, DC, REL, etc.)
+  * A minimal ontology? (use FOAF, BIO, DC, REL, etc. as much as possible, and fill in the gaps)
 * What are the best/most widely used ontologies to leverage, and do they model person information in the same way as GEDCOMX? [Linked Open Vocabularies](http://lov.okfn.org/dataset/lov/) can help.
 * Should it use Named Graphs (Quads), as now allowed in RDF 1.1 and SPARQL, but apparently not in OWL?
 * Should it use blank nodes?
