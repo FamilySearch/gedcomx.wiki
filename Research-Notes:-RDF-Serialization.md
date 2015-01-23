@@ -9,7 +9,7 @@ This page is intended to post ideas about how to serialize the GEDCOMX data mode
 * Sample RDF documents converted from real GEDCOMX data (FamilySearch API)
 * Documentation of the serialization
 * Conversion code
-* A serialization web service using the FamilySearch API
+* An example serialization web service using the FamilySearch API
 
 ## Questions to be answered:
 * Should the ontology be self-sufficient, with pure GEDCOMX vocabulary?
@@ -21,6 +21,7 @@ This page is intended to post ideas about how to serialize the GEDCOMX data mode
 * To what level of granularity should the information be broken up, or are there certain datatypes that should just remain packaged/structured text (e.g. Dates)?
 * Since Linked Data means accessing information in databases not based on GEDCOMX (presumably on some form of GEDCOM thinking), should the vocabulary be flexible enough to handle other models? For example, GEDCOM family in addition to GEDCOMX pairwise relationships, or various source models.
 * Should it follow the structure of the conceptual model precisely, or can it take advantage of shortcuts that could be suggested by the RDF way of doing things?
+* Is it possible to create "optional" structures, so that genealogies that don't use the advanced features of GEDCOMX don't have to include the overhead of those features (i.e., it's simple to do something simple)?
 * Can we leverage the previous attempts to do genealogy RDF, or toss them because they don't conform to GEDCOMX?
 * Should the serialization spec dictate a particular RDF serialization (RDF/XML, Turtle, TriG, N-TRIPLES, etc.) or only specify the abstract triple/quad structure and expect implementers to be able to handle different formats?
 
