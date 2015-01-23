@@ -26,12 +26,17 @@ This page is intended to post ideas about how to serialize the GEDCOMX data mode
 * Should the serialization spec dictate a particular RDF serialization (RDF/XML, Turtle, TriG, N-TRIPLES, etc.) or only specify the abstract triple/quad structure and expect implementers to be able to handle different formats?
 
 ## Crosswalks
-Create a table of GEDCOMX elements and equivalent elements of major existing vocabularies 
-* [foaf:](http://xmlns.com/foaf/0.1/)
-* [dc:](http://purl.org/dc/terms/)
-* [bio:](http://publ.org/vocab/bio/0.1/)
-* [sioc:](http://rdfs.org/sioc/ns)
-And previous semantic web ontologies:
+Create a table of GEDCOMX elements and equivalent elements of **major** existing vocabularies 
+* [foaf:](http://xmlns.com/foaf/0.1/) People, especially their online presence
+* [dc:](http://purl.org/dc/terms/) Documents and physical resources (what might be found in a library)
+* [bio:](http://purl.org/vocab/bio/0.1/) Personal histories and events
+* [sioc:](http://rdfs.org/sioc/ns) Social networks (e.g., discussion boards)
+* [rel:](http://purl.org/vocab/relationship/) Structures of personal relationships
+* [event:](http://purl.org/NET/c4dm/event.owl) Events and relationships between them
+* [time:](http://www.w3.org/2006/time) Forms of temporal expressions (dates, ranges, intervals)
+* [geo:](http://www.w3.org/2002/07/owl) A rudimentary way to express point locations (not more complex spatial/geographic phenomena)
+* [vcard:](http://www.w3.org/2006/vcard/ns) Contact information
+And previous semantic web ontologies for genealogy:
 * [Gedcom-RDF](https://github.com/BruceMWhealton/Gedcom-RDF)
 * [Genont](http://www.zandhuis.nl/sw/genealogy/)
 * [Gen](https://github.com/joshhansen/vocab-gen)
@@ -39,12 +44,12 @@ Show strong matches (the surrounding ontology matches, such as properties) in **
 
 GEDCOMX Element | matching Element | used by FamilySearch?
 ----------------|------------------|-----------------
-gx:Person | foaf:Person
-gx:Relationship |
+gx:Person | **foaf:Person**
+gx:Relationship | rel:Relationship
 gx:SourceDescription |
-gx:Agent |
-gx:Event |
-gx:Document |
+gx:Agent | **foaf:Agent**
+gx:Event | event:Event (handling of roles is different)
+gx:Document | dc:Document
 gx:PlaceDescription |
 gx:Identifier |
 gx:Attribution |
@@ -54,10 +59,10 @@ gx:SourceCitation |
 gx:SourceReference |
 gx:EvidenceReference |
 gx:OnlineAccount |
-gx:Address |
-gx:Conclusion |
+gx:Address | vcard:Address
+gx:Conclusion | (named graph?)
 gx:Subject |
-gx:Gender |
+gx:Gender | (foaf:gender)
 gx:Name |
 gx:Fact |
 gx:EventRole |
