@@ -18,6 +18,7 @@ This page is intended to post ideas about how to serialize the GEDCOMX data mode
 * What are the best/most widely used ontologies to leverage, and do they model person information in the same way as GEDCOMX? [Linked Open Vocabularies](http://lov.okfn.org/dataset/lov/) can help.
 * Should it use Named Graphs (Quads), as now allowed in RDF 1.1 and SPARQL, but apparently not in OWL?
 * Should it use blank nodes?
+* To what level of granularity should the information be broken up, or are there certain datatypes that should just remain packaged/structured text (e.g. Dates)?
 * Since Linked Data means accessing information in databases not based on GEDCOMX (presumably on some form of GEDCOM thinking), should the vocabulary be flexible enough to handle other models? For example, GEDCOM family in addition to GEDCOMX pairwise relationships, or various source models.
 * Should it follow the structure of the conceptual model precisely, or can it take advantage of shortcuts that could be suggested by the RDF way of doing things?
 * Can we leverage the previous attempts to do genealogy RDF, or toss them because they don't conform to GEDCOMX?
@@ -25,7 +26,11 @@ This page is intended to post ideas about how to serialize the GEDCOMX data mode
 
 ## Crosswalks
 Create a table of GEDCOMX elements and equivalent elements of major existing vocabularies 
-foaf: http://xmlns.com/foaf/0.1/
-dc: http://purl.org/dc/terms/
-bio: http://publ.org/vocab/bio/0.1/
-sioc: http://rdfs.org/sioc/ns
+* [foaf:](http://xmlns.com/foaf/0.1/)
+* [dc:](http://purl.org/dc/terms/)
+* [bio:](http://publ.org/vocab/bio/0.1/)
+* [sioc:](http://rdfs.org/sioc/ns)
+And previous semantic web ontologies:
+* [Gedcom-RDF](https://github.com/BruceMWhealton/Gedcom-RDF)
+* [Genont](http://www.zandhuis.nl/sw/genealogy/)
+* [Gen](https://github.com/joshhansen/vocab-gen)
