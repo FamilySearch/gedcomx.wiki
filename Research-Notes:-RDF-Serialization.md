@@ -4,7 +4,7 @@ The primary goal of GEDCOMX (and GEDCOM before it) is to facilitate the sharing 
 
 This page is intended to post ideas about how to serialize the GEDCOMX data model into RDF, leading to code in this GitHub.
 
-Components needed:
+## Components to be developed:
 * GEDCOMX (and extensions) expressed as OWL ontologies
 * Sample RDF documents converted from real GEDCOMX data (FamilySearch API)
 * Documentation of the serialization
@@ -18,7 +18,14 @@ Components needed:
 * What are the best/most widely used ontologies to leverage, and do they model person information in the same way as GEDCOMX? [Linked Open Vocabularies](http://lov.okfn.org/dataset/lov/) can help.
 * Should it use Named Graphs (Quads), as now allowed in RDF 1.1 and SPARQL, but apparently not in OWL?
 * Should it use blank nodes?
-* Since Linked Data means accessing information in databases not based on GEDCOMX (presumably on some form of GEDCOM thinking), should the vocabulary be flexible enough to handle other models? For example, family groups rather than pairwise relationships, or various source models.
+* Since Linked Data means accessing information in databases not based on GEDCOMX (presumably on some form of GEDCOM thinking), should the vocabulary be flexible enough to handle other models? For example, GEDCOM family in addition to GEDCOMX pairwise relationships, or various source models.
 * Should it follow the structure of the conceptual model precisely, or can it take advantage of shortcuts that could be suggested by the RDF way of doing things?
+* Can we leverage the previous attempts to do genealogy RDF, or toss them because they don't conform to GEDCOMX?
 * Should the serialization spec dictate a particular RDF serialization (RDF/XML, Turtle, TriG, N-TRIPLES, etc.) or only specify the abstract triple/quad structure and expect implementers to be able to handle different formats?
 
+## Crosswalks
+Create a table of GEDCOMX elements and equivalent elements of major existing vocabularies 
+foaf: http://xmlns.com/foaf/0.1/
+dc: http://purl.org/dc/terms/
+bio: http://publ.org/vocab/bio/0.1/
+sioc: http://rdfs.org/sioc/ns
