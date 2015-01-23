@@ -23,6 +23,7 @@ This page is intended to post ideas about how to serialize the GEDCOMX data mode
 * Should it follow the structure of the conceptual model precisely, or can it take advantage of shortcuts that could be suggested by the RDF way of doing things?
 * Is it possible to create "optional" structures, so that genealogies that don't use the advanced features of GEDCOMX don't have to include the overhead of those features (i.e., it's simple to do something simple)?
 * Can we leverage the previous attempts to do genealogy RDF, or toss them because they don't conform to GEDCOMX?
+* how do we deal with additions made by FamilySearch (like the way it handles some relationships)?
 * Should the serialization spec dictate a particular RDF serialization (RDF/XML, Turtle, TriG, N-TRIPLES, etc.) or only specify the abstract triple/quad structure and expect implementers to be able to handle different formats?
 
 ## Crosswalks
@@ -42,33 +43,33 @@ And previous semantic web ontologies for genealogy:
 * [Gen](https://github.com/joshhansen/vocab-gen)
 Show strong matches (the surrounding ontology matches, such as properties) in **bold**; show weak matches (similar name, but little else in common) in (parentheses).
 
-GEDCOMX Element | matching Element | used by FamilySearch?
+GEDCOMX Element | matching Element | used by FamilySearch API?
 ----------------|------------------|-----------------
-gx:Person | **foaf:Person**
-gx:Relationship | rel:Relationship
-gx:SourceDescription |
+gx:Person | **foaf:Person** | YES
+gx:Relationship | rel:Relationship | YES
+gx:SourceDescription | (dc:BibliographicResource) | YES
 gx:Agent | **foaf:Agent**
-gx:Event | event:Event (handling of roles is different)
+gx:Event | **bio:Event**, event:Event (handling of roles is different) | NO? Only facts?
 gx:Document | dc:Document
-gx:PlaceDescription |
-gx:Identifier |
-gx:Attribution |
-gx:Note |
+gx:PlaceDescription | | YES
+gx:Identifier | (owl:sameAs) | YES
+gx:Attribution | | YES
+gx:Note | | YES
 gx:TextValue | unnecessary: RDF internationalizes text with the @ syntax
 gx:SourceCitation |
 gx:SourceReference |
 gx:EvidenceReference |
 gx:OnlineAccount |
-gx:Address | vcard:Address
-gx:Conclusion | (named graph?)
+gx:Address | **vcard:Address** | NO?
+gx:Conclusion | (named graph?) | CONCLUSION
 gx:Subject |
-gx:Gender | (foaf:gender)
-gx:Name |
-gx:Fact |
+gx:Gender | (foaf:gender) | YES
+gx:Name | vcard:name | YES
+gx:Fact | | YES
 gx:EventRole |
-gx:Date |
-gx:PlaceReference |
-gx:NamePart |
-gx:NameForm |
+gx:Date | (time:TemporalEntity) (xsd:DateTime) | YES
+gx:PlaceReference | | YES
+gx:NamePart | (foaf:givenName, foaf:familyName) | YES
+gx:NameForm | | YES
 gx:Qualifier |
 _add properties, enumerations, etc._ |
