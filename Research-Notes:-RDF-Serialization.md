@@ -37,10 +37,12 @@ Create a table of GEDCOMX elements and equivalent elements of **major** existing
 * [time:](http://www.w3.org/2006/time) Forms of temporal expressions (dates, ranges, intervals)
 * [geo:](http://www.w3.org/2002/07/owl) A rudimentary way to express point locations (not more complex spatial/geographic phenomena)
 * [vcard:](http://www.w3.org/2006/vcard/ns) Contact information
+
 And previous semantic web ontologies for genealogy:
 * [Gedcom-RDF](https://github.com/BruceMWhealton/Gedcom-RDF)
 * [Genont](http://www.zandhuis.nl/sw/genealogy/)
 * [Gen](https://github.com/joshhansen/vocab-gen)
+
 Show strong matches (the surrounding ontology matches, such as properties) in **bold**; show weak matches (similar name, but little else in common) in (parentheses).
 
 GEDCOMX Element | matching Element | used by FamilySearch API?
