@@ -35,3 +35,35 @@ And previous semantic web ontologies:
 * [Gedcom-RDF](https://github.com/BruceMWhealton/Gedcom-RDF)
 * [Genont](http://www.zandhuis.nl/sw/genealogy/)
 * [Gen](https://github.com/joshhansen/vocab-gen)
+Show strong matches (the surrounding ontology matches, such as properties) in **bold**; show weak matches (similar name, but little else in common) in (parentheses).
+
+GEDCOMX Element | matching Element | used by FamilySearch?
+----------------|------------------|-----------------
+gx:Person | foaf:Person
+gx:Relationship |
+gx:SourceDescription |
+gx:Agent |
+gx:Event |
+gx:Document |
+gx:PlaceDescription |
+gx:Identifier |
+gx:Attribution |
+gx:Note |
+gx:TextValue | unnecessary: RDF internationalizes text with the @ syntax
+gx:SourceCitation |
+gx:SourceReference |
+gx:EvidenceReference |
+gx:OnlineAccount |
+gx:Address |
+gx:Conclusion |
+gx:Subject |
+gx:Gender |
+gx:Name |
+gx:Fact |
+gx:EventRole |
+gx:Date |
+gx:PlaceReference |
+gx:NamePart |
+gx:NameForm |
+gx:Qualifier |
+_add properties, enumerations, etc._ |
