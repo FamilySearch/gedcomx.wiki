@@ -17,3 +17,4 @@ Louis Kessler | beholdgenealogy.com | [lkessler](https://github.com/lkessler) | 
 Bob Holt | n/a | [bobholt](https://github.com/bobholt) | I am an amateur genealogist, JavaScript Developer, and advocate for the Open Web
 [Thad Thomas](https://plus.google.com/113172895923236418552/about) | FamilySearch | [thomast73](https://github.com/thomast73) | Excited about GEDCOM X!
 [Daniel Polanco](http://blazingaddles.com) | [UCD](http://www.ucdenver.edu/anschutz/) | [DanTheColoradan](https://github.com/DanTheColoradan) | Woohoo! A more modern standard!
+Brandon Plewe | [Brigham Young University](http://carto.byu.edu/) | [bplewe](https://github.com/bplewe) | Hoping GedcomX can help online databases talk to each other.
