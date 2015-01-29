@@ -50,28 +50,28 @@ GEDCOMX Element | matching Element | used by FamilySearch API?
 gx:Person | **foaf:Person** | YES
 gx:Relationship | rel:Relationship | YES
 gx:SourceDescription | (dc:BibliographicResource) | YES
-gx:Agent | **foaf:Agent**
+gx:Agent | **foaf:Agent** | YES (for users)
 gx:Event | **bio:Event**, event:Event (handling of roles is different) | NO? Only facts?
 gx:Document | dc:Document
-gx:PlaceDescription | | YES
+gx:PlaceDescription | (geo:spatialThing) | YES
 gx:Identifier | (owl:sameAs) | YES
-gx:Attribution | | YES
-gx:Note | | YES
+gx:Attribution | (an assertion ontology?) | YES
+gx:Note | (an assertion ontology?) | YES
 gx:TextValue | unnecessary: RDF internationalizes text with the @ syntax
-gx:SourceCitation |
-gx:SourceReference |
-gx:EvidenceReference |
-gx:OnlineAccount |
+gx:SourceCitation | (a citation ontology?)
+gx:SourceReference | (a citation ontology?)
+gx:EvidenceReference | (a citation ontology?)
+gx:OnlineAccount | **foaf:OnlineAccount**
 gx:Address | **vcard:Address** | NO?
-gx:Conclusion | (named graph?) | CONCLUSION
-gx:Subject |
+gx:Conclusion | (named graph?) (an assertion ontology?) | YES
+gx:Subject | (an assertion ontology?)
 gx:Gender | (foaf:gender) | YES
 gx:Name | vcard:name | YES
 gx:Fact | | YES
-gx:EventRole |
+gx:EventRole | (event:agent)
 gx:Date | (time:TemporalEntity) (xsd:DateTime) | YES
-gx:PlaceReference | | YES
+gx:PlaceReference | (event:place) (bio:place) | YES
 gx:NamePart | (foaf:givenName, foaf:familyName) | YES
 gx:NameForm | | YES
-gx:Qualifier |
+gx:Qualifier | (blank nodes?)
 _add properties, enumerations, etc._ |
