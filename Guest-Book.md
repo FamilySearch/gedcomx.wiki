@@ -18,3 +18,4 @@ Bob Holt | n/a | [bobholt](https://github.com/bobholt) | I am an amateur genealo
 [Thad Thomas](https://plus.google.com/113172895923236418552/about) | FamilySearch | [thomast73](https://github.com/thomast73) | Excited about GEDCOM X!
 [Daniel Polanco](http://blazingaddles.com) | [UCD](http://www.ucdenver.edu/anschutz/) | [DanTheColoradan](https://github.com/DanTheColoradan) | Woohoo! A more modern standard!
 Brandon Plewe | [Brigham Young University](http://carto.byu.edu/) | [bplewe](https://github.com/bplewe) | Hoping GedcomX can help online databases talk to each other.
+Michael Mealling | n/a | [mmealling](https://github.com/mmealling) | starting [gedcomxjs](https://github.com/mmealling/gedcomxjs), data vis, mobile apps, hacking GEDCOMX into Ancestry through custom events
