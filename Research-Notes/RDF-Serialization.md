@@ -11,6 +11,15 @@ This page is intended to post ideas about how to serialize the GEDCOMX data mode
 * Conversion code
 * An example serialization web service using the FamilySearch API
 
+## Developing the Ontology
+
+* Either RDF/XML or RDFa will be the _canonical_ definition.
+  * Where will the markup live? Separate GH project? Or here in the wiki (not secure)?
+* If RDF/XML is chosen, then there must be an RDFa representation, too, so humans can read it comfortably.
+* A JSON-LD _context_ will also be provided so GEDCOM-X JSON files can reference it.
+* The ontology will conform to one of the recipes recommended by [Best Practice Recipes for Publishing RDF Vocabularies](http://www.w3.org/TR/swbp-vocab-pub/)
+* See [How to Publish Linked Data](http://wifo5-03.informatik.uni-mannheim.de/bizer/pub/LinkedDataTutorial/#recipes) for additional advice.
+
 ## Questions to be answered:
 * Should the ontology be self-sufficient, with pure GEDCOMX vocabulary?
   * A linked ontology? (equivalencies and subtype relationships to FOAF, BIO, DC, REL, etc.)
@@ -27,7 +36,7 @@ This page is intended to post ideas about how to serialize the GEDCOMX data mode
 * Should the serialization spec dictate a particular RDF serialization (RDF/XML, Turtle, TriG, N-TRIPLES, etc.) or only specify the abstract triple/quad structure and expect implementers to be able to handle different formats?
 
 ## Crosswalks
-Create a table of GEDCOMX elements and equivalent elements of **major** existing vocabularies 
+Create a table of GEDCOMX elements and equivalent elements of **major** existing vocabularies
 * [foaf:](http://xmlns.com/foaf/0.1/) People, especially their online presence
 * [dc:](http://purl.org/dc/terms/) Documents and physical resources (what might be found in a library)
 * [bio:](http://purl.org/vocab/bio/0.1/) Personal histories and events
