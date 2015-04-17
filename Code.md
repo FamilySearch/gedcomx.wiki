@@ -8,7 +8,7 @@ The following resources are available to help you get started developing.
 The reference implementation for GEDCOM X is being developed in Java. The Java
 project is located at [FamilySearch/gedcomx-java](https://github.com/FamilySearch/gedcomx-java).
 
-### C#
+### C Sharp
 
 We've got some C# code available at [FamilySearch/gedcomx-csharp](https://github.com/FamilySearch/gedcomx-csharp).
 
