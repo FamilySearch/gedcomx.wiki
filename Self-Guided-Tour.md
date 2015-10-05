@@ -68,12 +68,7 @@ details of the model, check out the [conceptual model specification](https://git
 To explore how these concepts are represented in XML, explore the [XML media type](https://github.com/FamilySearch/gedcomx/blob/master/specifications/xml-format-specification.md).
 To explore how these concepts are represented in JSON, explore the [JSON media type](https://github.com/FamilySearch/gedcomx/blob/master/specifications/json-format-specification.md).
 
-The official specifications of these media types provide the canonical definitions, but there is also some non-normative
-documentation that is generated from the [Java implementation of the GEDCOM X specifications](https://github.com/FamilySearch/gedcomx-java).
-You can see this documentation at the [data formats index](http://www.gedcomx.org/data-formats.html), where you can see how
-GEDCOM X data is represented in XML and/or JSON. As you descend into this documentation, you'll find the documentation for
-each data type. For example, the [person XML type](http://www.gedcomx.org/gx_Person_xml.html) provides some details about
-how a `Person` is serialized to XML. There is similar documentation for the [person JSON type](http://www.gedcomx.org/gx_Person_json.html).
+There are also [some semantic definitions](schemas.html) of the GEDCOM X conceptual model for use in structured data (e.g. RDFa, Microdata, JSON-LD, etc.).
 
 We'd like you to note any inconsistencies, rough edges, or missing pieces to each model and
 report it, either via the [forum](https://groups.google.com/forum/?fromgroups#!forum/gedcomx) or by

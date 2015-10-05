@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="An open project for genealogical data communications.">
+  <meta name="author" content="">
+
+  <title>GEDCOM X: Schemas</title>
+
+  <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.4/css/bootstrap.min.css">
+  <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.4/css/bootstrap-theme.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/prettify/r298/prettify.css" type="text/css">
+</head>
+
+<body>
+
+<div class="navbar navbar-inverse" role="navigation">
+  <div class="navbar-header">
+    <button type="button" class="navbar-toggle" data-toggle="collapse" data-target="#gxsubmenu">
+      <span class="sr-only">Toggle navigation</span>
+      <span class="icon-bar"></span>
+      <span class="icon-bar"></span>
+      <span class="icon-bar"></span>
+    </button>
+    <a href="#">
+      <ul class="nav navbar-nav">
+        <li><img src="http://www.gedcomx.org/gxlogo.png"></li>
+        <li class="navbar-brand">GEDCOM <span class="text-primary">X</span></li>
+      </ul>
+    </a>
+  </div>
+  <div class="navbar-collapse collapse" id="gxsubmenu">
+    <ul class="nav navbar-nav">
+      <li id="nav-about"><a href="http://www.gedcomx.org/About.html">About</a></li>
+      <li id="nav-specs"><a href="http://www.gedcomx.org/Specifications.html">Specs</a></li>
+      <li id="nav-docs"><a href="http://www.gedcomx.org/Documentation.html">Documentation</a></li>
+      <li id="nav-code"><a href="http://www.gedcomx.org/Code.html">Code</a></li>
+      <li id="nav-community"><a href="http://www.gedcomx.org/Community.html">Community</a></li>
+      <li id="nav-faq"><a href="http://www.gedcomx.org/FAQ.html">FAQ</a></li>
+    </ul>
+  </div><!--/.nav-collapse -->
+</div>
+
+<div class="container">
+  <div class="row">
+    <div class="col-md-10 col-md-offset-1">
+      <div class="page-header">
+        <h1>GEDCOM X: Schemas</h1>
+      </div>
+
+      <table class="table">
+        <thead>
+        <tr>
+          <th>type</th>
+          <th>description</th>
+        </tr>
+        </thead>
+        <tbody>
+        <tr>
+          <td><a href="v1/Address">Address</a></td>
+          <td>An address.</td>
+        </tr>
+        <tr>
+          <td><a href="v1/Agent">Agent</a></td>
+          <td>An agent, e.g. person, organization, or group. In genealogical research, an agent often
+takes the role of a contributor.</td>
+        </tr>
+        <tr>
+          <td><a href="v1/Attribution">Attribution</a></td>
+          <td>Attribution for genealogical information. Attribution is used to model <strong>who</strong> is contributing/modifying
+information, <strong>when</strong> they contributed it, and <strong>why</strong> they are making the
+contribution/modification.</td>
+        </tr>
+        <tr>
+          <td><a href="v1/CitationField">CitationField</a></td>
+          <td>Represents a citation field -- its name and value.</td>
+        </tr>
+        <tr>
+          <td><a href="v1/Conclusion">Conclusion</a></td>
+          <td>A genealogical conclusion.</td>
+        </tr>
+        <tr>
+          <td><a href="v1/Date">Date</a></td>
+          <td>A concluded genealogical date.</td>
+        </tr>
+        <tr>
+          <td><a href="v1/Document">Document</a></td>
+          <td>An abstract document that contains derived (conclusionary) text -- for example, a transcription or researcher analysis.</td>
+        </tr>
+        <tr>
+          <td><a href="v1/Event">Event</a></td>
+          <td>A historical event.</td>
+        </tr>
+        <tr>
+          <td><a href="v1/EventRole">EventRole</a></td>
+          <td>A role that a specific person plays in an event.</td>
+        </tr>
+        <tr>
+          <td><a href="v1/EvidenceReference">EvidenceReference</a></td>
+          <td>A reference to a resource that is being used as evidence.</td>
+        </tr>
+        <tr>
+          <td><a href="v1/Fact">Fact</a></td>
+          <td>A conclusion about a fact applicable to a person or relationship.</td>
+        </tr>
+        <tr>
+          <td><a href="v1/Gender">Gender</a></td>
+          <td>A gender conclusion.</td>
+        </tr>
+        <tr>
+          <td><a href="v1/Identifier">Identifier</a></td>
+          <td>An identifier for a resource.</td>
+        </tr>
+        <tr>
+          <td><a href="v1/Name">Name</a></td>
+          <td>A name conclusion.</td>
+        </tr>
+        <tr>
+          <td><a href="v1/NameForm">NameForm</a></td>
+          <td>A form of a name.</td>
+        </tr>
+        <tr>
+          <td><a href="v1/NamePart">NamePart</a></td>
+          <td>A part of a name.</td>
+        </tr>
+        <tr>
+          <td><a href="v1/Note">Note</a></td>
+          <td>A note about a genealogical resource (e.g. conclusion or source).</td>
+        </tr>
+        <tr>
+          <td><a href="v1/OnlineAccount">OnlineAccount</a></td>
+          <td>An online account for a web application.</td>
+        </tr>
+        <tr>
+          <td><a href="v1/Person">Person</a></td>
+          <td>A person.</td>
+        </tr>
+        <tr>
+          <td><a href="v1/PlaceDescription">PlaceDescription</a></td>
+          <td>A PlaceDescription is used to describe the details of a place in terms of its name
+and possibly its type, time period, and/or a geospatial description -- a description
+of a place as a snapshot in time.</td>
+        </tr>
+        <tr>
+          <td><a href="v1/PlaceReference">PlaceReference</a></td>
+          <td>A reference to genealogical place.</td>
+        </tr>
+        <tr>
+          <td><a href="v1/Qualifier">Qualifier</a></td>
+          <td>A data qualifier. Qualifiers are used to "qualify" certain data elements to provide additional context, information, or details.</td>
+        </tr>
+        <tr>
+          <td><a href="v1/Relationship">Relationship</a></td>
+          <td>A relationship between two or more persons.</td>
+        </tr>
+        <tr>
+          <td><a href="v1/ResourceReference">ResourceReference</a></td>
+          <td>A generic reference to a resource.</td>
+        </tr>
+        <tr>
+          <td><a href="v1/SourceCitation">SourceCitation</a></td>
+          <td>Represents a source citation.</td>
+        </tr>
+        <tr>
+          <td><a href="v1/SourceDescription">SourceDescription</a></td>
+          <td>Represents a description of a source.</td>
+        </tr>
+        <tr>
+          <td><a href="v1/SourceReference">SourceReference</a></td>
+          <td>An attributable reference to a description of a source.</td>
+        </tr>
+        <tr>
+          <td><a href="v1/Subject">Subject</a></td>
+          <td>The <tt>Subject</tt> data type defines the abstract concept of a genealogical <em>subject</em>. A <em>subject</em> is something with a unique and
+intrinsic identity, e.g., a person, a location on the surface of the earth. We identify that <em>subject</em> in time and space using various supporting
+<em>conclusions</em>, e.g. for a person: things like name, birth date, age, address, etc. We aggregate these supporting <em>conclusions</em> to form an
+apparently-unique identity by which we can distinguish our <em>subject</em> from all other possible <em>subjects</em>.</td>
+        </tr>
+        <tr>
+          <td><a href="v1/TextValue">TextValue</a></td>
+          <td>An element representing a text value that may be in a specific language.</td>
+        </tr>
+        </tbody>
+      </table>
+
+      <div class="well text-center">
+        <p><small>Copyright &copy; <script type="text/javascript" language="javascript">d = new Date;document.write(d.getFullYear());</script> <span xmlns:cc="http://creativecommons.org/ns#" property="cc:attributionName">Intellectual Reserve, Inc.</span></small></p>
+        <p><small>Licensed under a <a rel="license" href="http://creativecommons.org/licenses/by-sa/3.0/">Creative Commons Attribution-ShareAlike 3.0 Unported License</a>.</small></p>
+        <p><img src="http://www.cloudbees.com/sites/default/files/Button-Powered-by-CB.png" width="96"/></p>
+      </div>
+    </div>
+  </div>
+</div> <!--! end of #container -->
+
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/1.11.2/jquery.min.js"></script>
+<script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.4/js/bootstrap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/prettify/r298/run_prettify.js" type="text/javascript"></script>
+
+<!-- mathiasbynens.be/notes/async-analytics-snippet Change UA-XXXXX-X to be your site's ID -->
+<script>
+  var _gaq=[["_setAccount","UA-11976408-2"],["_trackPageview"]];
+  (function(d,t){var g=d.createElement(t),s=d.getElementsByTagName(t)[0];g.async=1;
+    g.src=("https:"==location.protocol?"//ssl":"//www")+".google-analytics.com/ga.js";
+    s.parentNode.insertBefore(g,s)}(document,"script"));
+</script>
+
+</body>
+</html>

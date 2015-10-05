@@ -14,6 +14,8 @@ If you are interested in how GEDCOM X relates to the genealogical research proce
 
 If you've got a question that starts with "How does GEDCOM X handle...", try browsing through the [[Recipe Book]].
 
+If you're interested in the semantic schema definitions (e.g. RDFa, Microdata, JSON-LD, etc.), see [Schemas](schemas.html).
+
 The Formal Specifications
 -------------------------
 

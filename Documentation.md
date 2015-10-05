@@ -32,6 +32,8 @@ data from the genealogical research process.
 # Code
 
 There might be some code that you could use to start development. And as you develop, we'd love you to contribute your
-tools and libraries back to the community. Visit [[Code]] for more information. There is also some
-[non-normative reference documentation available](http://www.gedcomx.org/data-formats.html) that has been generated from the
-[`gedcomx-java`](https://github.com/FamilySearch/gedcomx-java) code.
+tools and libraries back to the community. Visit [[Code]] for more information.
+
+# Schemas
+
+GEDCOM X provides [some semantic definitions](schemas.html) of the GEDCOM X conceptual model for use in structured data (e.g. RDFa, Microdata, JSON-LD, etc.).
