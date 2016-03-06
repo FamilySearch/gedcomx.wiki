@@ -59,8 +59,8 @@ Use a [`Document`](https://github.com/FamilySearch/gedcomx/blob/master/specifica
 
 If you are not familiar with the genealogical research process as it has been touched upon here, you might consider the following resources for a more in-depth study of the topic:
 * Jones, Thomas W. _Mastering Genealogical Proof_. Arlington, VA: National Genealogical Society, 2013.
+* Board for Certification of Genealogists. _Genealogy Standards_. 50th Anniversary Ed. Nashville, Tennessee: Ancestry.com, 2014. 
 * Rose, Christine. _Genealogical Proof Standard: Building a Solid Case_. 3rd revised edition. San Jose, California: CR Publications, 2009.
-* Board for Certification of Genealogists. _BCG Genealogical Standards Manual_. Orem, Utah: Ancestry Publishing, 2000.
 
 
 ----
