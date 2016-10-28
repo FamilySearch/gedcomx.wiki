@@ -1,35 +1,42 @@
 <?xml version="1.0"?>
-<enunciate xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://enunciate.codehaus.org/schemas/enunciate-1.22.xsd"
-    label="gedcomx-all-namespaces">
+<enunciate xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+           xsi:noNamespaceSchemaLocation="http://enunciate.webcohesion.com/schemas/enunciate-2.6.0.xsd"
+           slug="gedcomx">
 
-  <api-import pattern="org.gedcomx.**"/>
+  <title>GEDCOM X - Reference</title>
+  <description>
+    &lt;h1>GEDCOM X &lt;small>Reference&lt;/small>&lt;/h1>
+    &lt;p>This documentation provides a non-normative reference to the GEDCOM X data types.&lt;/p>
+    &lt;p>The GEDCOM X specifications provide the official definitions:&lt;/p>
+    &lt;ul>
+      &lt;li>&lt;a href="https://github.com/FamilySearch/gedcomx/blob/master/specifications/json-format-specification.md">GEDCOM X JSON&lt;/a>&lt;/li>
+      &lt;li>&lt;a href="https://github.com/FamilySearch/gedcomx/blob/master/specifications/xml-format-specification.md">GEDCOM X XML&lt;/a>&lt;/li>
+    &lt;/ul>
+  </description>
+
+  <api-classes>
+    <include pattern="org.gedcomx.**"/>
+    <exclude pattern="org.gedcomx.rt.**"/>
+    <exclude pattern="com.fasterxml.**"/>
+  </api-classes>
 
   <facets>
     <exclude name="http://rs.gedcomx.org/"/>
     <exclude name="http://record.gedcomx.org/"/>
     <exclude name="http://citation.gedcomx.org/"/>
   </facets>
+  
+  <namespaces>
+    <namespace id="g" uri="http://gedcomx.org/"/>
+    <namespace id="gx" uri="http://gedcomx.org/v1/"/>
+  </namespaces>
 
   <modules>
     <!--disable the standard docs module, we're using the gedcomx-support module to generate docs.-->
-    <docs disabled="true"/>
-
-    <gedcomx disableProcessing="false">
-      <nav>
-        <a href="/About.html">About</a>
-        <a href="/Specifications.html">Specs</a>
-        <a href="/Documentation.html">Documentation</a>
-        <a href="/Code.html">Code</a>
-        <a href="/Community.html">Community</a>
-        <a href="/FAQ.html">FAQ</a>
-      </nav>
-    </gedcomx>
-
-    <c forceEnable="true"/>
-    <obj-c forceEnable="true"/>
-    <java-client generateJsonJar="true"/>
-    <csharp disableCompile="true"/>
-    <ruby forceEnable="true"/>
+    <docs indexPageName="code.html"/>
+    <jaxb datatype-detection="aggressive"/>
+    <jackson disabled="false" datatype-detection="aggressive"/>
+    <jackson1 disabled="true"/>
   </modules>
 
 </enunciate>

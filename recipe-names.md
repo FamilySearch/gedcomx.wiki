@@ -1,3 +1,8 @@
+---
+layout: default
+title: GEDCOM X Representation of Names of Persons
+---
+
 # GEDCOM X Representation of Names of Persons
 
 ## Summary

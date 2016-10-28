@@ -1,3 +1,8 @@
+---
+layout: default
+title: GEDCOM X Representation of Marriage-Like Information
+---
+
 # GEDCOM X Representation of Marriage-Like Information
 
 ## Summary
@@ -19,7 +24,7 @@ The following is a digital image of the record:
 
 The source is described with the following information:
 
-<table class="table table-striped table-condensed">
+<table class="table table-condensed">
 <thead>
   <tr>
     <th>name</th>
@@ -79,7 +84,7 @@ No. 86.
 
 The transcription of the digital image is also described as a source with the following information:
 
-<table class="table table-striped table-condensed">
+<table class="table table-condensed">
 <thead>
   <tr>
     <th>name</th>
@@ -125,7 +130,7 @@ The transcription of the digital image is also described as a source with the fo
 
 The researcher extracts the following information from the translation:
 
-<table class="table table-striped table-condensed">
+<table class="table table-condensed">
 <thead>
   <tr>
     <th>description</th>

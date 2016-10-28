@@ -1,22 +1,16 @@
-#### Quick Links
-
-* [[Primer]]
-* [[Specifications]]
-* [[Recipe Book]]
-* [[Code]]
-
-# Introduction
-
-Welcome. This developers guide is intended to help you get started using GEDCOM X to exchange genealogical data.
+---
+layout: default
+title: GEDCOM X Documentation
+---
 
 # The Primer
 
-The [[GEDCOM X Primer|Primer]] is being developed to provide an overview of GEDCOM X and how it can be used to represent genealogical data.
+The [GEDCOM X Primer](Primer.html) is being developed to provide an overview of GEDCOM X and how it can be used to represent genealogical data.
 
 # The Specifications
 
 GEDCOM X is really just a set of specifications, so the first thing you have to do is identify which ones
-you care about. For the complete specification set, refer to [[Specifications]], but here are some of
+you care about. For the complete specification set, refer to [Specifications](Specifications.html), but here are some of
 the most relevant to developers:
 
 * [The GEDCOM X Conceptual Model](https://github.com/FamilySearch/gedcomx/blob/master/specifications/conceptual-model-specification.md) specifies an abstract conceptual model for genealogical data, independent of any serialization format.
@@ -26,13 +20,13 @@ the most relevant to developers:
 
 # Recipe Book
 
-The [[GEDCOM X Recipe Book|Recipe Book]] provides a set of practical examples that demonstrate how GEDCOM X can be used to capture
+The [GEDCOM X Recipe Book](Recipe-Book.html) provides a set of practical examples that demonstrate how GEDCOM X can be used to capture
 data from the genealogical research process.
 
 # Code
 
 There might be some code that you could use to start development. And as you develop, we'd love you to contribute your
-tools and libraries back to the community. Visit [[Code]] for more information.
+tools and libraries back to the community. Visit [Code](Code.html) for more information.
 
 # Schemas
 

@@ -1,20 +1,25 @@
-Available Libraries
------------------
+---
+layout: default
+title: GEDCOM X Libraries
+---
+
+# Libraries
 
 The following resources are available to help you get started developing.
 
 ### Java
 
-The reference implementation for GEDCOM X is being developed in Java. The Java
-project is located at [FamilySearch/gedcomx-java](https://github.com/FamilySearch/gedcomx-java).
+The reference implementation for GEDCOM X is being developed in Java.
+
+<a href="https://github.com/FamilySearch/gedcomx-java" class="btn btn-default btn-lg"><i class="fa fa-github fa-fw"></i> <span class="network-name">FamilySearch/gedcomx-java</span></a>
 
 ### C Sharp
 
-We've got some C# code available at [FamilySearch/gedcomx-csharp](https://github.com/FamilySearch/gedcomx-csharp).
+<a href="https://github.com/FamilySearch/gedcomx-csharp" class="btn btn-default btn-lg"><i class="fa fa-github fa-fw"></i> <span class="network-name">FamilySearch/gedcomx-csharp</span></a>
 
 ### PHP
 
-We've got some PHP code available at [FamilySearch/gedcomx-php](https://github.com/FamilySearch/gedcomx-php).
+<a href="https://github.com/FamilySearch/gedcomx-php" class="btn btn-default btn-lg"><i class="fa fa-github fa-fw"></i> <span class="network-name">FamilySearch/gedcomx-php</span></a>
 
 ### Generated Libraries
 
@@ -24,8 +29,4 @@ platforms. The functionality of the generated libraries is limited to defining t
 structures (classes, structs, etc.) and providing a way to serialize and deserialize the structures to/from XML
 or JSON.
 
-We're making those libraries available for download
-
-<div class="get-started column span-20 first last">
-  <a href="http://www.gedcomx.org/code.html">Get started...</a>
-</div>
+<a href="http://www.gedcomx.org/code.html" class="btn btn-default btn-lg">Generated Libraries</a>

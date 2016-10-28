@@ -1,3 +1,8 @@
+---
+layout: default
+title: GEDCOM X Representation of Birth Information
+---
+
 # GEDCOM X Representation of Birth Information
 
 ## Summary
@@ -14,7 +19,7 @@ A researcher receives a copy of a birth record from the General Registry Office 
 
 The record is described as a source with the following information:
 
-<table class="table table-striped table-condensed">
+<table class="table table-condensed">
 <thead>
   <tr>
     <th>name</th>
@@ -60,7 +65,7 @@ The record is described as a source with the following information:
 
 The researcher extracts the following information from the source:
 
-<table class="table table-striped table-condensed">
+<table class="table table-condensed">
 <thead>
   <tr>
     <th>description</th>

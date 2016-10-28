@@ -1,3 +1,8 @@
+---
+layout: default
+title: GEDCOM X Specifications
+---
+
 # The Specifications
 
 The GEDCOM X specification set is comprised of the following specifications, some of which build on others. The
@@ -25,6 +30,8 @@ formal specifications are maintained in a version-controlled and access-controll
 * [GEDCOM X Atom Extensions](https://github.com/FamilySearch/gedcomx-rs/blob/master/specifications/atom-model-specification.md)
 * [GEDCOM X RS](https://github.com/FamilySearch/gedcomx-rs/blob/master/specifications/rs-specification.md)
 
+-------------------------------
+
 ## Core Specifications
 
 ### The GEDCOM X Date Format
@@ -32,13 +39,7 @@ formal specifications are maintained in a version-controlled and access-controll
 The GEDCOM X date format specifies a mechanism for representing dates, with specific attention given to the
 need to represent genealogical dates.
 
-<div class="get-started column span-20 first last">
-  <a href="https://github.com/FamilySearch/gedcomx/blob/master/specifications/date-format-specification.md">The GEDCOM X Date Format</a>
-</div>
-
-&nbsp;
-
--------------------------------
+<a class="btn btn-default btn-lg" href="https://github.com/FamilySearch/gedcomx/blob/master/specifications/date-format-specification.md">The GEDCOM X Date Format</a>
 
 ### The GEDCOM X Conceptual Model
 
@@ -46,39 +47,21 @@ The GEDCOM X conceptual model is a specification of formal concepts and data typ
 genealogical data. Genealogical data is represented using data types such as persons, relationships, and
 sources.
 
-<div class="get-started column span-20 first last">
-  <a href="https://github.com/FamilySearch/gedcomx/blob/master/specifications/conceptual-model-specification.md">The GEDCOM X Conceptual Model</a>
-</div>
-
-&nbsp;
-
--------------------------------
+<a class="btn btn-default btn-lg" href="https://github.com/FamilySearch/gedcomx/blob/master/specifications/conceptual-model-specification.md">The GEDCOM X Conceptual Model</a>
 
 ### The GEDCOM X XML Serialization Format
 
 The GEDCOM X XML Serialization Format is a specification that defines the way that the GEDCOM X Conceptual Model is serialized to
 and deserialized from [XML](http://www.w3.org/TR/REC-xml/).
 
-<div class="get-started column span-20 first last">
-  <a href="https://github.com/FamilySearch/gedcomx/blob/master/specifications/xml-format-specification.md">The GEDCOM X XML Format</a>
-</div>
-
-&nbsp;
-
--------------------------------
+<a class="btn btn-default btn-lg" href="https://github.com/FamilySearch/gedcomx/blob/master/specifications/xml-format-specification.md">The GEDCOM X XML Format</a>
 
 ### The GEDCOM X JSON Serialization Format
 
 The GEDCOM X JSON Serialization Format is a specification that defines the way that the GEDCOM X Conceptual Model is serialized to
 and deserialized from [JSON](http://json.org).
 
-<div class="get-started column span-20 first last">
-  <a href="https://github.com/FamilySearch/gedcomx/blob/master/specifications/json-format-specification.md">The GEDCOM X JSON Format</a>
-</div>
-
-&nbsp;
-
--------------------------------
+<a class="btn btn-default btn-lg" href="https://github.com/FamilySearch/gedcomx/blob/master/specifications/json-format-specification.md">The GEDCOM X JSON Format</a>
 
 ### The GEDCOM X Standard Header Set
 
@@ -94,13 +77,7 @@ of this kind of metadata include:
 The GEDCOM X Standard Header Set specifies the set of metadata terms that are
 recognized for genealogical resources and the mechanism for providing that metadata.
 
-<div class="get-started column span-20 first last">
-  <a href="https://github.com/FamilySearch/gedcomx/blob/master/specifications/standard-header-set-specification.md">The GEDCOM X Standard Header Set</a>
-</div>
-
-&nbsp;
-
--------------------------------
+<a class="btn btn-default btn-lg" href="https://github.com/FamilySearch/gedcomx/blob/master/specifications/standard-header-set-specification.md">The GEDCOM X Standard Header Set</a>
 
 ### The GEDCOM X File Format
 
@@ -110,50 +87,28 @@ The GEDCOM X File Format defines a mechanism to bundle all of these resources in
 and defines a mechanism whereby each resource within the bundle may refer to other resources within
 the same file.
 
-<div class="get-started column span-20 first last">
-  <a href="https://github.com/FamilySearch/gedcomx/blob/master/specifications/file-format-specification.md">The GEDCOM X File Format</a>
-</div>
-
-&nbsp;
-
--------------------------------
+<a class="btn btn-default btn-lg" href="https://github.com/FamilySearch/gedcomx/blob/master/specifications/file-format-specification.md">The GEDCOM X File Format</a>
 
 ### GEDCOM X Event Types
 
 The GEDCOM X Event Types specification provides a set of enumerated values that identify common event types that are relevant to
 genealogical research.
 
-<div class="get-started column span-20 first last">
-  <a href="https://github.com/FamilySearch/gedcomx/blob/master/specifications/event-types-specification.md">GEDCOM X Event Types</a>
-</div>
-
-&nbsp;
-
--------------------------------
+<a class="btn btn-default btn-lg" href="https://github.com/FamilySearch/gedcomx/blob/master/specifications/event-types-specification.md">GEDCOM X Event Types</a>
 
 ### GEDCOM X Fact Types
 
 The GEDCOM X Fact Types specification provides a set of enumerated values that identify common fact types that are relevant to
 genealogical research.
 
-<div class="get-started column span-20 first last">
-  <a href="https://github.com/FamilySearch/gedcomx/blob/master/specifications/fact-types-specification.md">GEDCOM X Fact Types</a>
-</div>
-
-&nbsp;
-
--------------------------------
+<a class="btn btn-default btn-lg" href="https://github.com/FamilySearch/gedcomx/blob/master/specifications/fact-types-specification.md">GEDCOM X Fact Types</a>
 
 ### GEDCOM X Name Part Qualifiers
 
 The GEDCOM X Name Part Qualifiers specification provides a set of enumerated values that identify common qualifiers of name parts that
 are relevant to genealogical research.
 
-<div class="get-started column span-20 first last">
-  <a href="https://github.com/FamilySearch/gedcomx/blob/master/specifications/name-part-qualifiers-specification.md">GEDCOM X Name Part Qualifiers</a>
-</div>
-
-&nbsp;
+<a class="btn btn-default btn-lg" href="https://github.com/FamilySearch/gedcomx/blob/master/specifications/name-part-qualifiers-specification.md">GEDCOM X Name Part Qualifiers</a>
 
 -------------------------------
 
@@ -164,23 +119,13 @@ are relevant to genealogical research.
 The GEDCOM X Record Extensions specification provides a set of extensions to GEDCOM X for providing a mechanism to exchange 
 field-based genealogical record data.
 
-<div class="get-started column span-20 first last">
-  <a href="https://github.com/FamilySearch/gedcomx-record/blob/master/specifications/record-specification.md">GEDCOM X Record Extensions</a>
-</div>
-
-&nbsp;
-
--------------------------------
+<a class="btn btn-default btn-lg" href="https://github.com/FamilySearch/gedcomx-record/blob/master/specifications/record-specification.md">GEDCOM X Record Extensions</a>
 
 ### GEDCOM X Field Types
 
 The GEDCOM X Field Types specification enumerates a set of field types for use in exchanging field-based genealogical record data.
 
-<div class="get-started column span-20 first last">
-  <a href="https://github.com/FamilySearch/gedcomx-record/blob/master/specifications/field-types-specification.md">GEDCOM X Field Types</a>
-</div>
-
-&nbsp;
+<a class="btn btn-default btn-lg" href="https://github.com/FamilySearch/gedcomx-record/blob/master/specifications/field-types-specification.md">GEDCOM X Field Types</a>
 
 -------------------------------
 
@@ -190,22 +135,10 @@ The GEDCOM X Field Types specification enumerates a set of field types for use i
 
 The GEDCOM X Atom Extensions specification specifies a set of genealogical data extensions to RFC 4287, The Atom Syndication Format.
 
-<div class="get-started column span-20 first last">
-  <a href="https://github.com/FamilySearch/gedcomx-rs/blob/master/specifications/atom-model-specification.md">GEDCOM X Atom Extensions</a>
-</div>
-
-&nbsp;
-
--------------------------------
+<a class="btn btn-default btn-lg" href="https://github.com/FamilySearch/gedcomx-rs/blob/master/specifications/atom-model-specification.md">GEDCOM X Atom Extensions</a>
 
 ### GEDCOM X RS
 
 The GEDCOM X RS specification defines a standard interface for a genealogical data application on the World Wide Web.
 
-<div class="get-started column span-20 first last">
-  <a href="https://github.com/FamilySearch/gedcomx-rs/blob/master/specifications/rs-specification.md">GEDCOM X RS</a>
-</div>
-
-&nbsp;
-
--------------------------------
+<a href="https://github.com/FamilySearch/gedcomx-rs/blob/master/specifications/rs-specification.md">GEDCOM X RS</a>

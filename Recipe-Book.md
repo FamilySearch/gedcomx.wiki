@@ -1,3 +1,8 @@
+---
+layout: default
+title: GEDCOM X Recipe Book
+---
+
 Recipe Book
 ------------
 
@@ -16,8 +21,8 @@ the [Users and Developers Forum](https://groups.google.com/forum/?fromgroups#!fo
 
 #### Index of Recipes
 
-* [[Birth Information|recipe-birth-information]]
-* [[Death Information|recipe-death-information]]
-* [[Marriage Information|recipe-marriage-information]]
-* [[Names of Persons|recipe-names]]
-* [[Miscellaneous Facts and Events|recipe-misc-facts-events]]
+* [Birth Information](recipe-birth-information.html)
+* [Death Information](recipe-death-information.html)
+* [Marriage Information](recipe-marriage-information.html)
+* [Names of Persons](recipe-names.html)
+* [Miscellaneous Facts and Events](recipe-misc-facts-events.html)

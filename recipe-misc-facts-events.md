@@ -1,11 +1,16 @@
+---
+layout: default
+title: GEDCOM X Representation of Miscellaneous Facts and Events
+---
+
 # GEDCOM X Representation of Miscellaneous Facts and Events
 
 This guide is intended to supplement the information presented in the other guides regarding
-[[birth-like information|recipe-birth-information]], [[death-like information|recipe-death-information]],
-[[marriage-like information|recipe-marriage-information]], and [[personal names|recipe-names]] by providing a high-level
+[birth-like information](recipe-birth-information.html), [death-like information](recipe-death-information.html),
+[marriage-like information](recipe-marriage-information.html), and [personal names](recipe-names.html) by providing a high-level
 overview of the other types of facts and events that are able to be represented using GEDCOM X. In an effort to align with the genealogical
-research process, the guides about [[birth-like|recipe-birth-information]], [[death-like|recipe-death-information]],
-and [[marriage-like|recipe-marriage-information]] information each follow a particular pattern for capturing genealogical research:
+research process, the guides about [birth-like](recipe-birth-information.html), [death-like](recipe-death-information.html),
+and [marriage-like](recipe-marriage-information.html) information each follow a particular pattern for capturing genealogical research:
 
 1. Describe the source.
 2. Extract the information from the source.
@@ -1065,7 +1070,7 @@ In other words, users may be allowed to provide a description of a specific even
 the event. For example, a marriage record might record witnesses and perhaps an officiator without providing any data about their relationship
 to the bride or groom. In such a case, it may be useful to capture information about the event outside the context of the persons that
 participated in the event. An example of such a case is provided in the
-[[guide to marriage-like information|recipe-marriage-information]].
+[guide to marriage-like information](recipe-marriage-information.html).
 
 GEDCOM X defines an [`Event` data type](https://github.com/FamilySearch/gedcomx/blob/master/specifications/conceptual-model-specification.md#event)
 that can be used to capture event-centric information. In addition to a date and place, the `Event` provides a list of instances of the
@@ -1081,7 +1086,7 @@ type | description
 `http://gedcomx.org/Witness`| A witness of the event.
 
 For an example in both XML and JSON of an `Event`, see the
-[[guide to marriage-like information|recipe-marriage-information]]
+[guide to marriage-like information](recipe-marriage-information.html)
 
 ## Code Examples
 

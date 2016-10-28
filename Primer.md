@@ -1,3 +1,8 @@
+---
+layout: default
+title: GEDCOM X Primer
+---
+
 This document is designed to provide an overview of GEDCOM X and how it can be used to represent genealogical data.
 
 # Table of Contents

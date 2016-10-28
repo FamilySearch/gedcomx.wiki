@@ -1,9 +1,9 @@
-#### Quick Links
+---
+layout: default
+title: GEDCOM X Extensions
+---
 
-* [GEDCOM X Web Services Extension](https://github.com/FamilySearch/gedcomx-rs)
-
-GEDCOM X Extensions
--------------------
+# GEDCOM X Extensions
 
 GEDCOM X is designed from ground up to be extensible in order for the community to use the data in a wide variety of applications.
 Here are some of the known GEDCOM X extensions:

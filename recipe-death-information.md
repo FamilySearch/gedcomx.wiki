@@ -1,3 +1,8 @@
+---
+layout: default
+title: GEDCOM X Representation of Death and Burial Information (Chinese Example)
+---
+
 # GEDCOM X Representation of Death and Burial Information (Chinese Example)
 
 ## Summary
@@ -14,7 +19,7 @@ A researcher visits the Manoa Chinese Cemetery (a.k.a. Lin Yee Chung Cemetery) i
 
 The marker itself is described as a source with the following information:
 
-<table class="table table-striped table-condensed">
+<table class="table table-condensed">
 <thead>
   <tr>
     <th>name</th>
@@ -55,7 +60,7 @@ The marker itself is described as a source with the following information:
 
 The digital image of the grave marker is also described as a source with the following information:
 
-<table class="table table-striped table-condensed">
+<table class="table table-condensed">
 <thead>
   <tr>
     <th>name</th>
@@ -109,7 +114,7 @@ NOV. 22, 1848 – AUG. 3, 1920
 
 The transcription of the digital image is also described as a source with the following information:
 
-<table class="table table-striped table-condensed">
+<table class="table table-condensed">
 <thead>
   <tr>
     <th>name</th>
@@ -163,7 +168,7 @@ Deceased father avoid [mention of] Lo Yau also known as Young Hong Wong [noble]r
 
 The translation of the transcription is also described as a source with the following information:
 
-<table class="table table-striped table-condensed">
+<table class="table table-condensed">
 <thead>
   <tr>
     <th>name</th>
@@ -204,7 +209,7 @@ The translation of the transcription is also described as a source with the foll
 
 The researcher extracts the following information from the translation:
 
-<table class="table table-striped table-condensed">
+<table class="table table-condensed">
 <thead>
   <tr>
     <th>description</th>
@@ -215,7 +220,7 @@ The researcher extracts the following information from the translation:
   <tr>
     <td>Events</td>
     <td>
-      <table class="table table-condensed">
+      <table class="table-condensed">
       <thead>
         <tr>
           <th>type</th>
