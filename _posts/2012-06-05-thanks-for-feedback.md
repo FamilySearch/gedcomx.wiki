@@ -6,7 +6,7 @@ author: Ryan Heaton
 ---
 
 We just wanted to express our thanks to everybody who participated in the
-[informal survey](http://familysearch.github.com/gedcomx/feedback/2012-03-23.html)
+[informal survey](http://www.gedcomx.org/feedback/2012-03-23.html)
 we made available a few months ago, and we thought we'd share with you
 some of the things that came out of that feedback.
 
@@ -49,5 +49,5 @@ enough to anybody who doesn't know Java.
 It's true. We hear you. We've been working on a big set of documentation
 that we're hoping will get us closer to where we need to be.
 
-More to come on that in the [next post](http://familysearch.github.com/gedcomx//2012/06/05/specs-diagrams-and-tools.html).
+More to come on that in the [next post](http://www.gedcomx.org/2012/06/05/specs-diagrams-and-tools.html).
 

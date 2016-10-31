@@ -7,7 +7,7 @@ title: GEDCOM X Community
 
 * [Home](http://www.gedcomx.org/)
 * [Official Repository](https://github.com/FamilySearch/gedcomx)
-* [Blog](http://familysearch.github.com/gedcomx/) ([Feed](http://familysearch.github.com/gedcomx/atom.xml))
+* [Blog](http://www.gedcomx.org/blog.html) ([Feed](http://www.gedcomx.org/feed.xml))
 * [Wiki](https://github.com/FamilySearch/gedcomx/wiki)
 * [Issue Tracker](https://github.com/FamilySearch/gedcomx/issues)
 
@@ -17,7 +17,7 @@ The GEDCOM X project is developed and maintained at [Github](https://github.com)
 collaboration features that Github provides. Github has accumulated a lot of great resources on how to get started at
 [github:help](http://help.github.com/).
 
-The project has [a blog](http://familysearch.github.com/gedcomx/) to which news, announcements, and other articles
+The project has [a blog](http://www.gedcomx.org/blog.html) to which news, announcements, and other articles
 are posted.
 
 Got a question? You're welcome to use the [GEDCOM X Users and Developers Forum](https://groups.google.com/forum/?fromgroups#!forum/gedcomx).

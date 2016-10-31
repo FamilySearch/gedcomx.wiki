@@ -88,4 +88,4 @@ to fill out a brief feedback form? We're just asking for three things:
 
 That won't take too long, will it?
 
-[Click here to fill out the form.](http://familysearch.github.com/gedcomx/feedback/2012-03-23.html) And thank you!
+[Click here to fill out the form.](http://www.gedcomx.org/feedback/2012-03-23.html) And thank you!

@@ -29,7 +29,7 @@ Diagrams and Illustrations
 --------------------------
 
 We've had some [requests for UML diagrams](https://github.com/FamilySearch/gedcomx/issues/114). 
-We're maintaining [a UML diagram](http://familysearch.github.com/gedcomx/uml/conceptual-model.png)
+We're maintaining [a UML diagram](http://www.gedcomx.org/uml/conceptual-model.png)
 of the [GEDCOM X conceptual model](https://github.com/FamilySearch/gedcomx/blob/master/specifications/conceptual-model-specification.md) 
 using [ArgoUML](http://argouml.tigris.org/). The ArgoUML project is 
 [checked into version control](https://github.com/FamilySearch/gedcomx/blob/master/specifications/support/gedcomx.zargo),
@@ -39,9 +39,9 @@ Community member [CMEliasz-Solomon](https://github.com/CMEliasz-Solomon) suggest
 [Graphic Syntax Diagrams](http://en.wikipedia.org/wiki/Syntax_diagram) were a good way to 
 illustrate GEDCOM X. So we thought we'd give it a try:
 
-* [Conclusion Model](http://familysearch.github.com/gedcomx/rr/conclusion/index.html)
-* [Source Model](http://familysearch.github.com/gedcomx/rr/sources/index.html)
-* [Contributor Model](http://familysearch.github.com/gedcomx/rr/contributor/index.html)
+* [Conclusion Model](http://www.gedcomx.org/rr/conclusion/index.html)
+* [Source Model](http://www.gedcomx.org/rr/sources/index.html)
+* [Contributor Model](http://www.gedcomx.org/rr/contributor/index.html)
 
 These were generated from some [EBNF](http://en.wikipedia.org/wiki/Extended_Backus%E2%80%93Naur_Form) documents 
 using a tool called [Clapham](http://sourceforge.net/projects/clapham/). We've 

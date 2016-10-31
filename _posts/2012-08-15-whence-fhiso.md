@@ -42,7 +42,7 @@ further the noble work of genealogical research. Maybe someday in the future, an
 will be developed that we can all get behind, and FamilySearch will evaluate how and when to 
 adopt and apply it according to their own business needs and objectives.
 
-Understandably, FHISO doesn't feel like the [GEDCOM X requirements](http://familysearch.github.com/gedcomx/2012/08/14/requirements.html)
+Understandably, FHISO doesn't feel like the [GEDCOM X requirements](http://www.gedcomx.org/2012/08/14/requirements.html)
 should constrain their work. I don't think so either. To be honest, I have no idea how FHISO
 wants to proceed. Maybe they just want to start from scratch and define entirely new models
 and media types. Maybe they want to take parts and pieces from other models and media types
