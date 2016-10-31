@@ -13,7 +13,7 @@ During research for Emma Bocock (born 1843, daughter of William and Sarah Bocock
 
 A researcher receives a copy of a birth record from the General Registry Office at Southport, England. The following is a partial digital image of the record, smudged to avoid copyright issues:
 
-![Birth Record, Emma Bocock, GRO](http://familysearch.github.io/gedcomx/img/gro-birth-record-emma-bocock.png)
+![Birth Record, Emma Bocock, GRO](http://www.gedcomx.org/img/gro-birth-record-emma-bocock.png)
 
 #### Describing the Source
 

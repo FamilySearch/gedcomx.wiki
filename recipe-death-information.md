@@ -13,7 +13,7 @@ During research for WONG Aloiau (born 1848, Guangdong, China, son of WONG Hin Ta
 
 A researcher visits the Manoa Chinese Cemetery (a.k.a. Lin Yee Chung Cemetery) in Honolulu, Hawaii and takes a photograph of the grave marker for WONG Aloiau. The following is the digital image of the marker:
 
-![Grave Marker, WONG Aloiau, Manoa Chinese Cemetery, Honolulu, Hawaii](http://familysearch.github.io/gedcomx/img/grave-marker-wong-aloiau.jpg)
+![Grave Marker, WONG Aloiau, Manoa Chinese Cemetery, Honolulu, Hawaii](http://www.gedcomx.org/img/grave-marker-wong-aloiau.jpg)
 
 #### Describing the Source
 

@@ -24,3 +24,6 @@ footer: Intellectual Reserve, Inc.
 social:
   - title: github
     url: https://github.com/FamilySearch/gedcomx
+
+gems:
+  - jekyll-feed

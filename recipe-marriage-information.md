@@ -18,7 +18,7 @@ other records to aggregate what is presumed to be known about Samuel Ham.
 A researcher visits the Family History Library at Salt Lake City, Utah and takes a finds a copy of a parish register from Wilton, Somerset, England.
 The following is a digital image of the record:
 
-![Parish Register, Wilton, Somerset, England](http://familysearch.github.io/gedcomx/img/fhl-parish-register-samuel-ham.png)
+![Parish Register, Wilton, Somerset, England](http://www.gedcomx.org/img/fhl-parish-register-samuel-ham.png)
 
 #### Describing the Source
 
