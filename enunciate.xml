@@ -21,7 +21,6 @@
   </api-classes>
 
   <facets>
-    <exclude name="http://rs.gedcomx.org/"/>
     <exclude name="http://record.gedcomx.org/"/>
     <exclude name="http://citation.gedcomx.org/"/>
   </facets>
@@ -35,7 +34,16 @@
     <!--disable the standard docs module, we're using the gedcomx-support module to generate docs.-->
     <docs indexPageName="code.html"/>
     <jaxb datatype-detection="aggressive"/>
-    <jackson disabled="false" datatype-detection="aggressive"/>
+    <jackson disabled="false" datatype-detection="aggressive">
+      <mixin target="org.gedcomx.records.Collection" source="org.gedcomx.util.HasIdentifiersMixin"/>
+      <mixin target="org.gedcomx.agent.Agent" source="org.gedcomx.util.HasIdentifiersMixin"/>
+      <mixin target="org.gedcomx.conclusion.Subject" source="org.gedcomx.util.HasIdentifiersMixin"/>
+      <mixin target="org.gedcomx.source.SourceDescription" source="org.gedcomx.util.HasIdentifiersMixin"/>
+
+      <mixin target="org.gedcomx.links.HypermediaEnabledData" source="org.gedcomx.util.HasLinksMixin"/>
+      <mixin target="org.gedcomx.atom.Feed" source="org.gedcomx.util.HasLinksMixin"/>
+      <mixin target="org.gedcomx.atom.Entry" source="org.gedcomx.util.HasLinksMixin"/>
+    </jackson>
     <jackson1 disabled="true"/>
   </modules>
 
