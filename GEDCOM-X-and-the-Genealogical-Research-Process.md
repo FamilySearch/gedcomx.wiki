@@ -25,7 +25,7 @@ If a sole _hypothesis_ passes testing and all conflicting _evidence_ can be reso
 
 #### Proof Explained
 
-If the researcher goes on to explain his _conclusion_ by demonstrating the five [GPS](http://www.bcgcertification.org/resources/standard.html) elements, the _conclusion_ becomes _proven_.
+If the researcher goes on to explain his _conclusion_ by demonstrating the five [GPS](https://www.familysearch.org/wiki/en/Genealogical_Proof_Standard) elements, the _conclusion_ becomes _proven_.
 
 # Essential Data Concepts from the Genealogical Research Process
 
@@ -40,7 +40,7 @@ The GEDCOM X project identifies the following as the essential data concepts fro
 * __*Analysis*__ &mdash; notes or narrative text about the result of two processes: _(a)_ recognizing the _Information_ items a _Source_ contains that are likely to answer a research question; _(b)_ considering the characteristics, purpose, and history of a _Source_ and its relevant _Information_ items in order to determine their likely accuracy<sup><a name="footnoteref5"/><a href="#footnote5">5</a></sup>
 * __*Hypothesis*__ &mdash; a tentative _Answer_ to a research _Question_ resulting from correlating two or more independent items of _Evidence_
 * __*Conclusion*__ &mdash; an accepted _Answer_ to a research _Question_; a _Hypothesis_ that has passed testing and for which conflicts can be resolved
-* __*Proof*__ &mdash; a _Conclusion_ **explained** in writing; an explanation that demonstrates the five [GPS](http://www.bcgcertification.org/resources/standard.html) elements
+* __*Proof*__ &mdash; a _Conclusion_ **explained** in writing; an explanation that demonstrates the five [GPS](https://www.familysearch.org/wiki/en/Genealogical_Proof_Standard) elements
 
 
 # Modeling Data Concepts from the Genealogical Research Process in GEDCOM X
