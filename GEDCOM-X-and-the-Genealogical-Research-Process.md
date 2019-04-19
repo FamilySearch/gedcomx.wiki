@@ -13,7 +13,7 @@ The research process begins with a focused research _question_.
 
 #### Information Gathering
 
-Armed with an appropriate _question_, a researcher creates a search plan.  This plan identifies all of _sources_ that need to be searched to satisfy the "reasonably exhaustive search" [Genealogical Proof Standard (GPS)](http://www.bcgcertification.org/resources/standard.html) requirement&mdash;i.e., all of the _sources_ that may contain _information_ suggesting answer(s) to the research _question_.  As the researcher executes this search plan, he should avoid forming _answers_ to the _question_ (i.e., no _hypotheses_), focusing only on potential _evidence_ (i.e., _information_ suggesting _tentative answers_ to the research _question_).
+Armed with an appropriate _question_, a researcher creates a search plan.  This plan identifies all of _sources_ that need to be searched to satisfy the "reasonably exhaustive search" [Genealogical Proof Standard (GPS)](https://www.familysearch.org/wiki/en/Genealogical_Proof_Standard) requirement&mdash;i.e., all of the _sources_ that may contain _information_ suggesting answer(s) to the research _question_.  As the researcher executes this search plan, he should avoid forming _answers_ to the _question_ (i.e., no _hypotheses_), focusing only on potential _evidence_ (i.e., _information_ suggesting _tentative answers_ to the research _question_).
 
 #### Hypothesis Testing
 
