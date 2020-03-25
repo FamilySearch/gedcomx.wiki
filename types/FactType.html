@@ -33,6 +33,16 @@ title: http://gedcomx.org/FactType
       <td property="rdfs:comment"> A fact of a person's amnesty.
       </td>
     </tr>
+    <tr resource="http://gedcomx.org/AncestralHall">
+      <td property="rdfs:subClassOf" resource="http://gedcomx.org/FactType"><code>http://gedcomx.org/AncestralHall</code></td>
+      <td property="rdfs:comment"> A fact of a person's ancestral hall. An ancestral hall refers to a location where the early ancestors of the person originated. It may also refer to the name of an early ancestor. Family clans are often distinguished one from another by the ancestral hall. Clans that cannot prove direct relationships to other clans with the same surname can assume a direct relationship if they share the same ancestral hall.
+      </td>
+    </tr>
+    <tr resource="http://gedcomx.org/AncestralPoem">
+      <td property="rdfs:subClassOf" resource="http://gedcomx.org/FactType"><code>http://gedcomx.org/AncestralPoem</code></td>
+      <td property="rdfs:comment"> A fact of a person's ancestral poem. An ancestral poem (or generation poem) is composed of the "generation characters" that are to be used when choosing names for the members of different generations of an extended family. Ancestral poems are prominent in Asian countries, particularly China.
+      </td>
+    </tr>
     <tr resource="http://gedcomx.org/Apprenticeship">
       <td property="rdfs:subClassOf" resource="http://gedcomx.org/FactType"><code>http://gedcomx.org/Apprenticeship</code></td>
       <td property="rdfs:comment"> A fact of a person's apprenticeship.
@@ -71,6 +81,11 @@ title: http://gedcomx.org/FactType
     <tr resource="http://gedcomx.org/Blessing">
       <td property="rdfs:subClassOf" resource="http://gedcomx.org/FactType"><code>http://gedcomx.org/Blessing</code></td>
       <td property="rdfs:comment"> A fact of an official blessing received by a person, such as at the hands of a clergy member or at another religious rite.
+      </td>
+    </tr>
+    <tr resource="http://gedcomx.org/Branch">
+      <td property="rdfs:subClassOf" resource="http://gedcomx.org/FactType"><code>http://gedcomx.org/Branch</code></td>
+      <td property="rdfs:comment"> A fact of a person's branch within an extended clan.
       </td>
     </tr>
     <tr resource="http://gedcomx.org/Burial">
@@ -161,6 +176,11 @@ title: http://gedcomx.org/FactType
     <tr resource="http://gedcomx.org/GenderChange">
       <td property="rdfs:subClassOf" resource="http://gedcomx.org/FactType"><code>http://gedcomx.org/GenderChange</code></td>
       <td property="rdfs:comment"> A fact of a person's gender change.
+      </td>
+    </tr>
+    <tr resource="http://gedcomx.org/GenerationNumber">
+      <td property="rdfs:subClassOf" resource="http://gedcomx.org/FactType"><code>http://gedcomx.org/GenerationNumber</code></td>
+      <td property="rdfs:comment"> A fact of a person's generation number, indicating the number of generations the person is removed from a known "first" ancestor.
       </td>
     </tr>
     <tr resource="http://gedcomx.org/Graduation">
@@ -284,6 +304,11 @@ title: http://gedcomx.org/FactType
     <tr resource="http://gedcomx.org/Occupation">
       <td property="rdfs:subClassOf" resource="http://gedcomx.org/FactType"><code>http://gedcomx.org/Occupation</code></td>
       <td property="rdfs:comment"> A fact of a person's occupation or employment.
+      </td>
+    </tr>
+    <tr resource="http://gedcomx.org/OfficialPosition">
+      <td property="rdfs:subClassOf" resource="http://gedcomx.org/FactType"><code>http://gedcomx.org/OfficialPosition</code></td>
+      <td property="rdfs:comment"> A fact of a person's official (government) position.
       </td>
     </tr>
     <tr resource="http://gedcomx.org/Ordination">
@@ -434,6 +459,21 @@ title: http://gedcomx.org/FactType
     <tr resource="http://gedcomx.org/BiologicalParent">
       <td property="rdfs:subClassOf" resource="http://gedcomx.org/FactType"><code>http://gedcomx.org/BiologicalParent</code></td>
       <td property="rdfs:comment"> A fact the biological relationship between a parent and a child.
+      </td>
+    </tr>
+    <tr resource="http://gedcomx.org/ChildOrder">
+      <td property="rdfs:subClassOf" resource="http://gedcomx.org/FactType"><code>http://gedcomx.org/ChildOrder</code></td>
+      <td property="rdfs:comment"> A fact about the child order between a parent and a child.
+      </td>
+    </tr>
+    <tr resource="http://gedcomx.org/EnteringHeir">
+      <td property="rdfs:subClassOf" resource="http://gedcomx.org/FactType"><code>http://gedcomx.org/EnteringHeir</code></td>
+      <td property="rdfs:comment"> A fact about an entering heir relationship between a parent and a child. An entering heir is received from another parent as an "exiting heir" for designation of inheritance.
+      </td>
+    </tr>
+    <tr resource="http://gedcomx.org/ExitingHeir">
+      <td property="rdfs:subClassOf" resource="http://gedcomx.org/FactType"><code>http://gedcomx.org/ExitingHeir</code></td>
+      <td property="rdfs:comment"> A fact about an exiting heir relationship between a parent and a child. An exiting heir is given as an "entering heir" to another parent for designation of inheritance.
       </td>
     </tr>
     <tr resource="http://gedcomx.org/FosterParent">

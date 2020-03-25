@@ -62,6 +62,16 @@ title: http://gedcomx.org/v1/SourceDescription
       <td><a property="rdfs:range" href="./ResourceReference">ResourceReference</a></td>
       <td property="rdfs:comment">A reference to the entity that mediates access to the described source.</td>
     </tr>
+    <tr typeof="rdfs:Property" resource="http://gedcomx.org/v1/SourceDescription#author">
+      <td property="rdfs:label">publisher</td>
+      <td><a property="rdfs:range" href="./ResourceReference">ResourceReference</a></td>
+      <td property="rdfs:comment">A reference to the entity responsible for making the described source available.</td>
+    </tr>
+    <tr typeof="rdfs:Property" resource="http://gedcomx.org/v1/SourceDescription#author">
+      <td property="rdfs:label">author</td>
+      <td><a property="rdfs:range" href="./ResourceReference">ResourceReference</a></td>
+      <td property="rdfs:comment">A reference to the entity that authored the described source.</td>
+    </tr>
     <tr typeof="rdfs:Property" resource="http://gedcomx.org/v1/SourceDescription#source">
       <td property="rdfs:label">source</td>
       <td><a property="rdfs:range" href="./SourceReference">SourceReference</a></td>
@@ -117,10 +127,20 @@ title: http://gedcomx.org/v1/SourceDescription
       <td property="rdfs:range" resource="xsd:string">string</td>
       <td property="rdfs:comment">The list of resources that this resource replaces.</td>
     </tr>
-    <tr typeof="rdfs:Property" resource="http://gedcomx.org/v1/SourceDescription#status">
-      <td property="rdfs:label">status</td>
-      <td property="rdfs:range" resource="xsd:string">string</td>
-      <td property="rdfs:comment">The list of status types for the source.</td>
+    <tr typeof="rdfs:Property" resource="http://gedcomx.org/v1/SourceDescription#created">
+      <td property="rdfs:label">created</td>
+      <td property="rdfs:range" resource="xsd:dateTime">timestamp</td>
+      <td property="rdfs:comment">When the resource being described was created.</td>
+    </tr>
+    <tr typeof="rdfs:Property" resource="http://gedcomx.org/v1/SourceDescription#modified">
+      <td property="rdfs:label">modified</td>
+      <td property="rdfs:range" resource="xsd:dateTime">timestamp</td>
+      <td property="rdfs:comment">When the resource being described was last modified.</td>
+    </tr>
+    <tr typeof="rdfs:Property" resource="http://gedcomx.org/v1/SourceDescription#published">
+      <td property="rdfs:label">published</td>
+      <td property="rdfs:range" resource="xsd:dateTime">timestamp</td>
+      <td property="rdfs:comment">When the resource being described was last published.</td>
     </tr>
     </tbody>
   </table>
